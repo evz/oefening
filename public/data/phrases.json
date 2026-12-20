@@ -1,0 +1,2203 @@
+[
+ {
+  "id": "p-open-geopend",
+  "nl": "open, geopend",
+  "en": [
+   "OPEN"
+  ],
+  "category": "Phrase list"
+ },
+ {
+  "id": "p-wc-toiletten",
+  "nl": "WC, toiletten",
+  "en": [
+   "TOILET"
+  ],
+  "category": "Phrase list"
+ },
+ {
+  "id": "p-heren-mannen",
+  "nl": "heren, mannen",
+  "en": [
+   "MEN"
+  ],
+  "category": "Phrase list"
+ },
+ {
+  "id": "p-dames-vrouwen",
+  "nl": "dames, vrouwen",
+  "en": [
+   "WOMEN"
+  ],
+  "category": "Phrase list"
+ },
+ {
+  "id": "p-hoe-maakt-u-het",
+  "nl": "Hoe maakt u het?",
+  "en": [
+   "How are you?"
+  ],
+  "category": "Basics"
+ },
+ {
+  "id": "p-hoe-gaat-het",
+  "nl": "Hoe gaat het?",
+  "en": [
+   "How are you?"
+  ],
+  "category": "Basics",
+  "note": "informal, used in almost every situation"
+ },
+ {
+  "id": "p-goed-dank-u",
+  "nl": "Goed, dank u.",
+  "en": [
+   "Fine, thank you."
+  ],
+  "category": "Basics"
+ },
+ {
+  "id": "p-goed-dank-je",
+  "nl": "Goed, dank je.",
+  "en": [
+   "Fine, thank you."
+  ],
+  "category": "Basics",
+  "note": "informal"
+ },
+ {
+  "id": "p-hoe-heet-u",
+  "nl": "Hoe heet u?",
+  "en": [
+   "What is your name?"
+  ],
+  "category": "Basics"
+ },
+ {
+  "id": "p-hoe-heet-je",
+  "nl": "Hoe heet je?",
+  "en": [
+   "What is your name?"
+  ],
+  "category": "Basics",
+  "note": "informal"
+ },
+ {
+  "id": "p-wat-is-jouw-naam",
+  "nl": "Wat is jouw naam?",
+  "en": [
+   "What is your name?"
+  ],
+  "category": "Basics",
+  "note": "informal"
+ },
+ {
+  "id": "p-aangenaam-kennis-te-maken",
+  "nl": "Aangenaam kennis te maken.",
+  "en": [
+   "Nice to meet you."
+  ],
+  "category": "Basics"
+ },
+ {
+  "id": "p-dank-u",
+  "nl": "Dank u.",
+  "en": [
+   "Thank you."
+  ],
+  "category": "Basics",
+  "note": "formal"
+ },
+ {
+  "id": "p-dank-je",
+  "nl": "Dank je.",
+  "en": [
+   "Thank you."
+  ],
+  "category": "Basics",
+  "note": "informal"
+ },
+ {
+  "id": "p-graag-gedaan",
+  "nl": "Graag gedaan.",
+  "en": [
+   "You're welcome."
+  ],
+  "category": "Basics"
+ },
+ {
+  "id": "p-geen-probleem",
+  "nl": "Geen probleem.",
+  "en": [
+   "No problem."
+  ],
+  "category": "Basics"
+ },
+ {
+  "id": "p-mag-ik-even-uw-aandacht",
+  "nl": "Mag ik even uw aandacht?",
+  "en": [
+   "Excuse me."
+  ],
+  "category": "Basics"
+ },
+ {
+  "id": "p-het-spijt-me",
+  "nl": "Het spijt me.",
+  "en": [
+   "I'm sorry."
+  ],
+  "category": "Basics"
+ },
+ {
+  "id": "p-tot-ziens",
+  "nl": "Tot ziens.",
+  "en": [
+   "Goodbye"
+  ],
+  "category": "Basics"
+ },
+ {
+  "id": "p-ik-spreek-geen-nederlands",
+  "nl": "Ik spreek geen Nederlands.",
+  "en": [
+   "I can't speak Dutch."
+  ],
+  "category": "Basics"
+ },
+ {
+  "id": "p-ik-spreek-niet-goed-nederlands",
+  "nl": "Ik spreek niet goed Nederlands.",
+  "en": [
+   "I can't speak Dutch well."
+  ],
+  "category": "Basics"
+ },
+ {
+  "id": "p-ik-spreek-alleen-maar-engels",
+  "nl": "Ik spreek alleen maar Engels.",
+  "en": [
+   "I only speak English."
+  ],
+  "category": "Basics"
+ },
+ {
+  "id": "p-spreekt-u-engels",
+  "nl": "Spreekt u Engels?",
+  "en": [
+   "Do you speak English?"
+  ],
+  "category": "Basics"
+ },
+ {
+  "id": "p-spreekt-hier-iemand-engels",
+  "nl": "Spreekt hier iemand Engels?",
+  "en": [
+   "Is there someone here who speaks English?"
+  ],
+  "category": "Basics"
+ },
+ {
+  "id": "p-slaap-lekker",
+  "nl": "Slaap lekker.",
+  "en": [
+   "Good night"
+  ],
+  "category": "Basics"
+ },
+ {
+  "id": "p-ik-begrijp-het-niet",
+  "nl": "Ik begrijp het niet.",
+  "en": [
+   "I don't understand."
+  ],
+  "category": "Basics"
+ },
+ {
+  "id": "p-waar-is-het-toilet",
+  "nl": "Waar is het toilet?",
+  "en": [
+   "Where is the toilet?"
+  ],
+  "category": "Basics"
+ },
+ {
+  "id": "p-laat-me-met-rust",
+  "nl": "Laat me met rust.",
+  "en": [
+   "Leave me alone."
+  ],
+  "category": "Problems"
+ },
+ {
+  "id": "p-blijf-van-me-af",
+  "nl": "Blijf van me af!",
+  "en": [
+   "Don't touch me!"
+  ],
+  "category": "Problems"
+ },
+ {
+  "id": "p-ik-roep-de-politie",
+  "nl": "Ik roep de politie.",
+  "en": [
+   "I'll call the police."
+  ],
+  "category": "Problems"
+ },
+ {
+  "id": "p-stop-dief",
+  "nl": "Stop! Dief!",
+  "en": [
+   "Stop! Thief!"
+  ],
+  "category": "Problems"
+ },
+ {
+  "id": "p-ik-heb-uw-hulp-nodig",
+  "nl": "Ik heb uw hulp nodig.",
+  "en": [
+   "I need your help."
+  ],
+  "category": "Problems"
+ },
+ {
+  "id": "p-het-is-een-noodgeval",
+  "nl": "Het is een noodgeval.",
+  "en": [
+   "It's an emergency."
+  ],
+  "category": "Problems"
+ },
+ {
+  "id": "p-ik-ben-verdwaald",
+  "nl": "Ik ben verdwaald.",
+  "en": [
+   "I'm lost."
+  ],
+  "category": "Problems"
+ },
+ {
+  "id": "p-ik-heb-mijn-bagage-verloren",
+  "nl": "Ik heb mijn bagage verloren.",
+  "en": [
+   "I lost my bag."
+  ],
+  "category": "Problems"
+ },
+ {
+  "id": "p-ik-heb-mijn-portemonnee-verloren",
+  "nl": "Ik heb mijn portemonnee verloren.",
+  "en": [
+   "I lost my wallet."
+  ],
+  "category": "Problems"
+ },
+ {
+  "id": "p-ik-ben-ziek",
+  "nl": "Ik ben ziek.",
+  "en": [
+   "I'm sick."
+  ],
+  "category": "Problems"
+ },
+ {
+  "id": "p-ik-ben-gewond",
+  "nl": "Ik ben gewond.",
+  "en": [
+   "I'm injured."
+  ],
+  "category": "Problems"
+ },
+ {
+  "id": "p-ik-heb-een-dokter-nodig",
+  "nl": "Ik heb een dokter nodig.",
+  "en": [
+   "I need a doctor."
+  ],
+  "category": "Problems"
+ },
+ {
+  "id": "p-mag-ik-uw-telefoon-gebruiken",
+  "nl": "Mag ik uw telefoon gebruiken?",
+  "en": [
+   "Can I use your phone?"
+  ],
+  "category": "Problems"
+ },
+ {
+  "id": "p-er-is-brand-uhr-is-brahnt",
+  "nl": "(Er is) brand! ((uhr is) BRAHNT!)",
+  "en": [
+   "(There's a) fire!"
+  ],
+  "category": "Problems"
+ },
+ {
+  "id": "p-een-uur",
+  "nl": "een uur",
+  "en": [
+   "one o'clock"
+  ],
+  "category": "Clock time",
+  "note": "when AM/PM are obvious"
+ },
+ {
+  "id": "p-twee-uur",
+  "nl": "twee uur",
+  "en": [
+   "two o'clock"
+  ],
+  "category": "Clock time",
+  "note": "when AM/PM are obvious"
+ },
+ {
+  "id": "p-een-uur-s-nachts",
+  "nl": "een uur 's nachts",
+  "en": [
+   "one o'clock AM"
+  ],
+  "category": "Clock time",
+  "note": "up to five"
+ },
+ {
+  "id": "p-zes-uur-s-ochtends",
+  "nl": "zes uur 's ochtends",
+  "en": [
+   "six o'clock AM"
+  ],
+  "category": "Clock time",
+  "note": "up to eleven"
+ },
+ {
+  "id": "p-tussen-de-middag",
+  "nl": "tussen de middag",
+  "en": [
+   "noon"
+  ],
+  "category": "Clock time"
+ },
+ {
+  "id": "p-een-uur-s-middags",
+  "nl": "een uur 's middags",
+  "en": [
+   "one o'clock PM"
+  ],
+  "category": "Clock time",
+  "note": "up to five"
+ },
+ {
+  "id": "p-zes-uur-s-avonds",
+  "nl": "zes uur 's avonds",
+  "en": [
+   "six o'clock PM"
+  ],
+  "category": "Clock time",
+  "note": "up to eleven"
+ },
+ {
+  "id": "p-nowiki-15-kwart-over-twee",
+  "nl": "</nowiki>15) : kwart over twee",
+  "en": [
+   "a quarter past two (2<nowiki>"
+  ],
+  "category": "Clock time"
+ },
+ {
+  "id": "p-nowiki-45-kwart-voor-vier",
+  "nl": "</nowiki>45) : kwart voor vier",
+  "en": [
+   "a quarter to four (3<nowiki>"
+  ],
+  "category": "Clock time"
+ },
+ {
+  "id": "p-nowiki-30-abbr-title-translates-back-as-",
+  "nl": "</nowiki>30) : <abbr title=\"Translates back as 'Half to ten'\">half tien</abbr>",
+  "en": [
+   "half past nine (9<nowiki>"
+  ],
+  "category": "Clock time"
+ },
+ {
+  "id": "p-enkele-reis-graag",
+  "nl": "Enkele reis, graag.",
+  "en": [
+   "A one-way ticket, please."
+  ],
+  "category": "Bus and Train"
+ },
+ {
+  "id": "p-flanders-heen-en-terug-graag",
+  "nl": "{Flanders} Heen-en-terug, graag",
+  "en": [
+   "A round trip, please."
+  ],
+  "category": "Bus and Train"
+ },
+ {
+  "id": "p-netherlands-een-retourtje-graag",
+  "nl": "{Netherlands} Een retourtje, graag",
+  "en": [
+   "A round trip, please."
+  ],
+  "category": "Bus and Train"
+ },
+ {
+  "id": "p-waar-gaat-deze-trein-bus-heen",
+  "nl": "Waar gaat deze trein/bus heen?",
+  "en": [
+   "Where does this train/bus go?"
+  ],
+  "category": "Bus and Train"
+ },
+ {
+  "id": "p-hoe-kom-ik-bij",
+  "nl": "Hoe kom ik bij ... ?",
+  "en": [
+   "How do I get to ... ?"
+  ],
+  "category": "Directions"
+ },
+ {
+  "id": "p-waar-zijn-er-veel",
+  "nl": "Waar zijn er veel ...",
+  "en": [
+   "Where are there a lot of ..."
+  ],
+  "category": "Directions"
+ },
+ {
+  "id": "p-kunt-u-mij-dat-op-de-kaart-tonen",
+  "nl": "Kunt u mij dat op de kaart tonen?",
+  "en": [
+   "Can you show me on the map?"
+  ],
+  "category": "Directions"
+ },
+ {
+  "id": "p-sla-links-af",
+  "nl": "Sla links af.",
+  "en": [
+   "Turn left."
+  ],
+  "category": "Directions"
+ },
+ {
+  "id": "p-sla-rechts-af",
+  "nl": "Sla rechts af.",
+  "en": [
+   "Turn right."
+  ],
+  "category": "Directions"
+ },
+ {
+  "id": "p-netherlands-rotonde",
+  "nl": "{Netherlands} rotonde",
+  "en": [
+   "roundabout"
+  ],
+  "category": "Directions"
+ },
+ {
+  "id": "p-flanders-rondpunt",
+  "nl": "{Flanders} rondpunt",
+  "en": [
+   "roundabout"
+  ],
+  "category": "Directions"
+ },
+ {
+  "id": "p-breng-me-erheen-alstublieft",
+  "nl": "Breng me erheen, alstublieft.",
+  "en": [
+   "Take me there, please."
+  ],
+  "category": "Taxi"
+ },
+ {
+  "id": "p-heeft-u-kamers-vrij",
+  "nl": "Heeft u kamers vrij?",
+  "en": [
+   "Do you have any rooms available?"
+  ],
+  "category": "Lodging"
+ },
+ {
+  "id": "p-hoeveel-kost-een-eenpersoonskamer-tweepe",
+  "nl": "Hoeveel kost een eenpersoonskamer/tweepersoonskamer?",
+  "en": [
+   "How much is a room for one person/two people?"
+  ],
+  "category": "Lodging"
+ },
+ {
+  "id": "p-zijn-er-lakens-in-de-kamer",
+  "nl": "Zijn er lakens in de kamer?",
+  "en": [
+   "Does the room come with bedsheets"
+  ],
+  "category": "Lodging"
+ },
+ {
+  "id": "p-is-er-een-in-de-kamer",
+  "nl": "Is er een ... in de kamer?",
+  "en": [
+   "Does the room come with..."
+  ],
+  "category": "Lodging"
+ },
+ {
+  "id": "p-mag-ik-de-kamer-eerst-zien",
+  "nl": "Mag ik de kamer eerst zien?",
+  "en": [
+   "May I see the room first?"
+  ],
+  "category": "Lodging"
+ },
+ {
+  "id": "p-heeft-u-iets-rustigers",
+  "nl": "Heeft u iets rustigers?",
+  "en": [
+   "Do you have anything quieter?"
+  ],
+  "category": "Lodging"
+ },
+ {
+  "id": "p-heeft-u-een-grotere-kamer",
+  "nl": "Heeft u een grotere kamer?",
+  "en": [
+   "Do you have anything bigger?"
+  ],
+  "category": "Lodging"
+ },
+ {
+  "id": "p-heeft-u-een-schonere-kamer",
+  "nl": "Heeft u een schonere kamer?",
+  "en": [
+   "Do you have anything cleaner?"
+  ],
+  "category": "Lodging"
+ },
+ {
+  "id": "p-heeft-u-een-goedkopere-kamer",
+  "nl": "Heeft u een goedkopere kamer?",
+  "en": [
+   "Do you have anything cheaper?"
+  ],
+  "category": "Lodging"
+ },
+ {
+  "id": "p-goed-ik-neem-deze",
+  "nl": "Goed, ik neem deze.",
+  "en": [
+   "OK, I'll take it."
+  ],
+  "category": "Lodging"
+ },
+ {
+  "id": "p-kan-u-mij-een-ander-hotel-aanraden",
+  "nl": "Kan u mij een ander hotel aanraden?",
+  "en": [
+   "Can you suggest another hotel?"
+  ],
+  "category": "Lodging"
+ },
+ {
+  "id": "p-heeft-u-een-kluis",
+  "nl": "Heeft u een kluis?",
+  "en": [
+   "Do you have a safe?"
+  ],
+  "category": "Lodging"
+ },
+ {
+  "id": "p-is-het-ontbijt-avondeten-inbegrepen",
+  "nl": "Is het ontbijt/avondeten inbegrepen?",
+  "en": [
+   "Is breakfast/supper included?"
+  ],
+  "category": "Lodging"
+ },
+ {
+  "id": "p-hoe-laat-is-het-ontbijt-avondeten",
+  "nl": "Hoe laat is het ontbijt/avondeten?",
+  "en": [
+   "What time is breakfast/supper?"
+  ],
+  "category": "Lodging"
+ },
+ {
+  "id": "p-kunt-u-mijn-kamer-schoonmaken",
+  "nl": "Kunt u mijn kamer schoonmaken?",
+  "en": [
+   "Please clean my room."
+  ],
+  "category": "Lodging"
+ },
+ {
+  "id": "p-ik-wil-vertrekken",
+  "nl": "Ik wil vertrekken.",
+  "en": [
+   "I want to check out."
+  ],
+  "category": "Lodging"
+ },
+ {
+  "id": "p-ik-wil-uitchecken",
+  "nl": "Ik wil uitchecken.",
+  "en": [
+   "I want to check out."
+  ],
+  "category": "Lodging"
+ },
+ {
+  "id": "p-kan-ik-met-amerikaanse-australische-cana",
+  "nl": "Kan ik met Amerikaanse/Australische/Canadese dollars betalen?",
+  "en": [
+   "Do you accept American/Australian/Canadian dollars?"
+  ],
+  "category": "Money"
+ },
+ {
+  "id": "p-kan-ik-met-britse-ponden-betalen",
+  "nl": "Kan ik met Britse ponden betalen?",
+  "en": [
+   "Do you accept British pounds?"
+  ],
+  "category": "Money"
+ },
+ {
+  "id": "p-flanders-kan-ik-met-een-kredietkaart-bet",
+  "nl": "{Flanders} Kan ik met een kredietkaart betalen?",
+  "en": [
+   "Do you accept credit cards?"
+  ],
+  "category": "Money"
+ },
+ {
+  "id": "p-netherlands-kan-ik-met-een-credit-card-b",
+  "nl": "{Netherlands} Kan ik met een credit card betalen?",
+  "en": [
+   "Do you accept credit cards?"
+  ],
+  "category": "Money"
+ },
+ {
+  "id": "p-kan-u-geld-wisselen",
+  "nl": "Kan u geld wisselen?",
+  "en": [
+   "Can you change money for me?"
+  ],
+  "category": "Money"
+ },
+ {
+  "id": "p-waar-kan-ik-geld-wisselen",
+  "nl": "Waar kan ik geld wisselen?",
+  "en": [
+   "Where can I get money changed?"
+  ],
+  "category": "Money"
+ },
+ {
+  "id": "p-kan-u-een-traveller-s-check-wisselen",
+  "nl": "Kan u een traveller's check wisselen?",
+  "en": [
+   "Can you change a traveler's cheque for me?"
+  ],
+  "category": "Money"
+ },
+ {
+  "id": "p-waar-kan-ik-een-traveller-s-check-wissel",
+  "nl": "Waar kan ik een traveller's check wisselen?",
+  "en": [
+   "Where can I get a traveler's cheque changed?"
+  ],
+  "category": "Money"
+ },
+ {
+  "id": "p-wat-is-de-wisselkoers",
+  "nl": "Wat is de wisselkoers?",
+  "en": [
+   "What is the exchange rate?"
+  ],
+  "category": "Money"
+ },
+ {
+  "id": "p-waar-vind-ik-een-geldautomaat",
+  "nl": "Waar vind ik een geldautomaat?",
+  "en": [
+   "Where is an automatic teller machine (ATM)?"
+  ],
+  "category": "Money"
+ },
+ {
+  "id": "p-netherlands-waar-kan-ik-geld-abbr-title-",
+  "nl": "{Netherlands} Waar kan ik geld <abbr title=\"Verb made after PIN-code of bank card\">pinnen</abbr> / opnemen?",
+  "en": [
+   "Where is an automatic teller machine (ATM)?"
+  ],
+  "category": "Money"
+ },
+ {
+  "id": "p-netherlands-waar-is-hier-ergens-een-abbr",
+  "nl": "{Netherlands} Waar is hier ergens een <abbr title=\"Band name for Dutch ATM machines\">Geldmaat</abbr>?",
+  "en": [
+   "Where is an automatic teller machine (ATM)?"
+  ],
+  "category": "Money"
+ },
+ {
+  "id": "p-flanders-is-hier-ergens-een-abbr-title-b",
+  "nl": "{Flanders} Is hier ergens een <abbr title=\"Band name for Belgian ATM machines\">BancContact MisterCash</abbr>?",
+  "en": [
+   "Where is an automatic teller machine (ATM)?"
+  ],
+  "category": "Money"
+ },
+ {
+  "id": "p-een-tafel-voor-een-twee-alstublieft",
+  "nl": "Een tafel voor een/twee alstublieft.",
+  "en": [
+   "A table for one person/two people, please."
+  ],
+  "category": "Eating"
+ },
+ {
+  "id": "p-mag-ik-het-menu-alstublieft",
+  "nl": "Mag ik het menu, alstublieft?",
+  "en": [
+   "Can I look at the menu, please?"
+  ],
+  "category": "Eating"
+ },
+ {
+  "id": "p-mag-ik-de-keuken-zien-alstublieft",
+  "nl": "Mag ik de keuken zien, alstublieft?",
+  "en": [
+   "Can I look in the kitchen?"
+  ],
+  "category": "Eating"
+ },
+ {
+  "id": "p-is-er-een-specialiteit-van-het-huis",
+  "nl": "Is er een specialiteit van het huis?",
+  "en": [
+   "Is there a house specialty?"
+  ],
+  "category": "Eating"
+ },
+ {
+  "id": "p-serveert-u-streekgerechten",
+  "nl": "Serveert u streekgerechten?",
+  "en": [
+   "Is there a local specialty?"
+  ],
+  "category": "Eating"
+ },
+ {
+  "id": "p-ik-ben-vegetari-r-veganist",
+  "nl": "Ik ben vegetariër/veganist.",
+  "en": [
+   "I'm a vegetarian/vegan."
+  ],
+  "category": "Eating"
+ },
+ {
+  "id": "p-ik-eet-geen-varkensvlees",
+  "nl": "Ik eet geen varkensvlees.",
+  "en": [
+   "I don't eat pork."
+  ],
+  "category": "Eating"
+ },
+ {
+  "id": "p-ik-eet-alleen-koosjer-voedsel",
+  "nl": "Ik eet alleen koosjer voedsel.",
+  "en": [
+   "I only eat kosher food."
+  ],
+  "category": "Eating"
+ },
+ {
+  "id": "p-een-licht-gerecht-alstublieft",
+  "nl": "Een licht gerecht, alstublieft?",
+  "en": [
+   "Can you make it \"lite\", please?"
+  ],
+  "category": "Eating"
+ },
+ {
+  "id": "p-la-carte",
+  "nl": "à la carte",
+  "en": [
+   "à la carte"
+  ],
+  "category": "Eating"
+ },
+ {
+  "id": "p-verse-groenten-vehr-suh-groon-tun",
+  "nl": "(verse) groenten ((VEHR-suh) GROON-tun)",
+  "en": [
+   "(fresh) vegetables"
+  ],
+  "category": "Eating"
+ },
+ {
+  "id": "p-vers-fruit-vehrs-fruyt",
+  "nl": "(vers) fruit ((vehrs) fruyt)",
+  "en": [
+   "(fresh) fruit"
+  ],
+  "category": "Eating"
+ },
+ {
+  "id": "p-rijst-raiyst",
+  "nl": "rijst (raiyst)",
+  "en": [
+   "rice"
+  ],
+  "category": "Eating"
+ },
+ {
+  "id": "p-bonen-bow-nun",
+  "nl": "bonen (BOW-nun):",
+  "en": [
+   "beans"
+  ],
+  "category": "Eating"
+ },
+ {
+  "id": "p-rode-witte-wijn",
+  "nl": "rode/witte wijn",
+  "en": [
+   "red/white wine"
+  ],
+  "category": "Eating"
+ },
+ {
+  "id": "p-ik-ben-klaar",
+  "nl": "Ik ben klaar.",
+  "en": [
+   "I'm finished."
+  ],
+  "category": "Eating"
+ },
+ {
+  "id": "p-het-was-heel-lekker",
+  "nl": "Het was heel lekker.",
+  "en": [
+   "It was delicious."
+  ],
+  "category": "Eating"
+ },
+ {
+  "id": "p-kan-u-afruimen",
+  "nl": "Kan u afruimen.",
+  "en": [
+   "Please clear the plates."
+  ],
+  "category": "Eating"
+ },
+ {
+  "id": "p-de-rekening-alstublieft",
+  "nl": "De rekening, alstublieft.",
+  "en": [
+   "The check, please."
+  ],
+  "category": "Eating"
+ },
+ {
+  "id": "p-serveert-u-alcohol",
+  "nl": "Serveert u alcohol?",
+  "en": [
+   "Do you serve alcohol?"
+  ],
+  "category": "Bars"
+ },
+ {
+  "id": "p-heeft-u-bediening-aan-tafel",
+  "nl": "Heeft u bediening aan tafel?",
+  "en": [
+   "Is there table service?"
+  ],
+  "category": "Bars"
+ },
+ {
+  "id": "p-e-n-bier-twee-bier-alstublieft",
+  "nl": "Eén bier/twee bier, alstublieft.",
+  "en": [
+   "A beer/two beers, please."
+  ],
+  "category": "Bars"
+ },
+ {
+  "id": "p-een-glas-rode-witte-wijn-alstublieft",
+  "nl": "Een glas rode/witte wijn, alstublieft.",
+  "en": [
+   "A glass of red/white wine, please."
+  ],
+  "category": "Bars"
+ },
+ {
+  "id": "p-een-pintje-alstublieft",
+  "nl": "Een pintje, alstublieft.",
+  "en": [
+   "A pint, please."
+  ],
+  "category": "Bars"
+ },
+ {
+  "id": "p-een-fles-alstublieft",
+  "nl": "Een fles, alstublieft.",
+  "en": [
+   "A bottle, please."
+  ],
+  "category": "Bars"
+ },
+ {
+  "id": "p-heeft-u-snacks",
+  "nl": "Heeft u snacks?",
+  "en": [
+   "Do you have any bar snacks?"
+  ],
+  "category": "Bars"
+ },
+ {
+  "id": "p-nog-eentje-alstublieft",
+  "nl": "Nog eentje, alstublieft.",
+  "en": [
+   "One more, please."
+  ],
+  "category": "Bars"
+ },
+ {
+  "id": "p-nog-een-rondje-alstublieft",
+  "nl": "Nog een rondje, alstublieft.",
+  "en": [
+   "Another round, please."
+  ],
+  "category": "Bars"
+ },
+ {
+  "id": "p-hoe-laat-is-de-sluitingstijd",
+  "nl": "Hoe laat is de sluitingstijd?",
+  "en": [
+   "When is closing time?"
+  ],
+  "category": "Bars"
+ },
+ {
+  "id": "p-wat-doet-een-lief-meisje-lieve-jongen-al",
+  "nl": "Wat doet een lief meisje/lieve jongen als jij op een plaats als deze?",
+  "en": [
+   "What's a sweet girl/guy like you doing in a place like this?"
+  ],
+  "category": "Bars"
+ },
+ {
+  "id": "p-bij-mij-thuis-of-bij-jou",
+  "nl": "Bij mij thuis, of bij jou?",
+  "en": [
+   "My place or yours?"
+  ],
+  "category": "Bars"
+ },
+ {
+  "id": "p-heeft-u-dit-in-mijn-maat",
+  "nl": "Heeft u dit in mijn maat?",
+  "en": [
+   "Do you have this in my size?"
+  ],
+  "category": "Shopping"
+ },
+ {
+  "id": "p-hoeveel-kost-dit",
+  "nl": "Hoeveel kost dit?",
+  "en": [
+   "How much is this?"
+  ],
+  "category": "Shopping"
+ },
+ {
+  "id": "p-dat-is-te-duur",
+  "nl": "Dat is te duur.",
+  "en": [
+   "That's too expensive."
+  ],
+  "category": "Shopping"
+ },
+ {
+  "id": "p-dat-kan-ik-niet-betalen",
+  "nl": "Dat kan ik niet betalen.",
+  "en": [
+   "I can't afford it."
+  ],
+  "category": "Shopping"
+ },
+ {
+  "id": "p-ik-wil-het-niet",
+  "nl": "Ik wil het niet.",
+  "en": [
+   "I don't want it."
+  ],
+  "category": "Shopping"
+ },
+ {
+  "id": "p-u-bedriegt-me",
+  "nl": "U bedriegt me.",
+  "en": [
+   "You're cheating me."
+  ],
+  "category": "Shopping"
+ },
+ {
+  "id": "p-ik-ben-niet-geinteresseerd",
+  "nl": "Ik ben niet geinteresseerd.",
+  "en": [
+   "I'm not interested."
+  ],
+  "category": "Shopping"
+ },
+ {
+  "id": "p-ok-ik-neem-het",
+  "nl": "OK, Ik neem het.",
+  "en": [
+   "OK, I'll take it."
+  ],
+  "category": "Shopping"
+ },
+ {
+  "id": "p-heeft-u-een-zakje-voor-mij",
+  "nl": "Heeft u een zakje voor mij?",
+  "en": [
+   "Can I have a bag?"
+  ],
+  "category": "Shopping"
+ },
+ {
+  "id": "p-doet-u-leveringen-naar-het-buitenland-do",
+  "nl": "Doet u leveringen (naar het buitenland)? (doot uu LAY-vuh-ring-un (nahr hut BUY-tun-lahnt))",
+  "en": [
+   "Do you ship (overseas)?"
+  ],
+  "category": "Shopping"
+ },
+ {
+  "id": "p-ik-heb-nodig",
+  "nl": "Ik heb ... nodig.",
+  "en": [
+   "I need..."
+  ],
+  "category": "Shopping"
+ },
+ {
+  "id": "p-ik-wil-een-auto-huren",
+  "nl": "Ik wil een auto huren.",
+  "en": [
+   "I want to rent a car."
+  ],
+  "category": "Driving"
+ },
+ {
+  "id": "p-kan-ik-een-verzekering-krijgen",
+  "nl": "kan ik een verzekering krijgen?",
+  "en": [
+   "Can I get insurance?"
+  ],
+  "category": "Driving"
+ },
+ {
+  "id": "p-geef-voorrang",
+  "nl": "geef voorrang",
+  "en": [
+   "yield"
+  ],
+  "category": "Driving"
+ },
+ {
+  "id": "p-niet-parkeren",
+  "nl": "niet parkeren",
+  "en": [
+   "no parking"
+  ],
+  "category": "Driving"
+ },
+ {
+  "id": "p-ik-heb-niks-verkeerd-gedaan",
+  "nl": "Ik heb niks verkeerd gedaan.",
+  "en": [
+   "I haven't done anything wrong."
+  ],
+  "category": "Authority"
+ },
+ {
+  "id": "p-het-was-een-misverstand",
+  "nl": "Het was een misverstand.",
+  "en": [
+   "It was a misunderstanding."
+  ],
+  "category": "Authority"
+ },
+ {
+  "id": "p-waar-brengt-u-me-heen",
+  "nl": "Waar brengt u me heen?",
+  "en": [
+   "Where are you taking me?"
+  ],
+  "category": "Authority"
+ },
+ {
+  "id": "p-sta-ik-onder-arrest",
+  "nl": "Sta ik onder arrest?",
+  "en": [
+   "Am I under arrest?"
+  ],
+  "category": "Authority"
+ },
+ {
+  "id": "p-ik-ben-een-amerikaans-australisch-brits-",
+  "nl": "Ik ben een Amerikaans/Australisch/Brits/Canadees staatsburger.",
+  "en": [
+   "I am an American/Australian/British/Canadian citizen."
+  ],
+  "category": "Authority"
+ },
+ {
+  "id": "p-ik-wil-met-de-het-amerikaanse-australisc",
+  "nl": "Ik wil met de/het Amerikaanse/Australische/Britse/Canadese ambassade/consulaat spreken.",
+  "en": [
+   "I want to talk to the American/Australian/British/Canadian embassy/consulate."
+  ],
+  "category": "Authority"
+ },
+ {
+  "id": "p-ik-wil-een-advocaat-spreken",
+  "nl": "Ik wil een advocaat spreken.",
+  "en": [
+   "I want to talk to a lawyer."
+  ],
+  "category": "Authority"
+ },
+ {
+  "id": "p-kan-ik-gewoon-nu-een-boete-betalen",
+  "nl": "Kan ik gewoon nu een boete betalen?",
+  "en": [
+   "Can I just pay a fine now?"
+  ],
+  "category": "Authority"
+ },
+ {
+  "id": "p-afscheid-nemen",
+  "nl": "afscheid nemen",
+  "en": [
+   "to say goodbye"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-al-die",
+  "nl": "al die",
+  "en": [
+   "all those"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-al-lang",
+  "nl": "al lang",
+  "en": [
+   "for a long time"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-van-alles",
+  "nl": "van alles",
+  "en": [
+   "everything",
+   "all sorts of things"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-s-avonds",
+  "nl": "’s avonds",
+  "en": [
+   "in the evening",
+   "evenings"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-bang-zijn-voor",
+  "nl": "bang zijn voor",
+  "en": [
+   "to be afraid of",
+   "to be scared of"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-baseren-op",
+  "nl": "baseren op",
+  "en": [
+   "to base on"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-begane-grond",
+  "nl": "begane grond",
+  "en": [
+   "ground floor",
+   "first floor"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-voor-jezelf-beginnen",
+  "nl": "voor jezelf beginnen",
+  "en": [
+   "to start your own business"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-in-een-bestuur-zitten",
+  "nl": "in een bestuur zitten",
+  "en": [
+   "to be on the board"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-bezig-zijn",
+  "nl": "bezig zijn",
+  "en": [
+   "to be busy"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-bij-ons",
+  "nl": "bij ons",
+  "en": [
+   "at our place",
+   "at our house"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-blauwe-bes",
+  "nl": "blauwe bes",
+  "en": [
+   "blueberry"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-boodschappen-doen",
+  "nl": "boodschappen doen",
+  "en": [
+   "to do the shopping",
+   "to shop"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-cultureel-centrum",
+  "nl": "cultureel centrum",
+  "en": [
+   "cultural centre",
+   "arts centre"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-dank-je-wel",
+  "nl": "dank je (wel)",
+  "en": [
+   "thank you",
+   "thanks"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-dank-u-wel",
+  "nl": "dank u (wel)",
+  "en": [
+   "thank you",
+   "thanks"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-dorst-hebben",
+  "nl": "dorst hebben",
+  "en": [
+   "to be thirsty"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-echt-waar",
+  "nl": "echt waar",
+  "en": [
+   "really",
+   "for real",
+   "seriously"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-eerlijk-gezegd",
+  "nl": "eerlijk gezegd",
+  "en": [
+   "to be honest",
+   "actually"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-eet-smakelijk",
+  "nl": "eet smakelijk",
+  "en": [
+   "bon appétit"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-en-zo",
+  "nl": "en zo",
+  "en": [
+   "and so on",
+   "and such"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-ervandoor-moeten",
+  "nl": "ervandoor moeten",
+  "en": [
+   "to have to go",
+   "to have to leave"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-feliciteren-met",
+  "nl": "feliciteren met",
+  "en": [
+   "to congratulate on"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-een-fooi-geven",
+  "nl": "een fooi geven",
+  "en": [
+   "to tip",
+   "to give a tip"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-ge-nteresseerd-zijn-in",
+  "nl": "geïnteresseerd zijn (in)",
+  "en": [
+   "to be interested (in)"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-gek-zijn-op",
+  "nl": "gek zijn op",
+  "en": [
+   "to be crazy about"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-gelijk-hebben",
+  "nl": "gelijk hebben",
+  "en": [
+   "to be right"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-graag-willen",
+  "nl": "graag willen",
+  "en": [
+   "would like",
+   "to like to"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-groeten-doen-aan",
+  "nl": "groeten doen aan",
+  "en": [
+   "to give regards to",
+   "to say hello to"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-hartstikke-leuk",
+  "nl": "hartstikke leuk",
+  "en": [
+   "really fun",
+   "great",
+   "terrific"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-gaat-wel",
+  "nl": "gaat wel",
+  "en": [
+   "it's okay",
+   "so-so",
+   "not bad"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-spijt-me",
+  "nl": "spijt me",
+  "en": [
+   "I'm sorry"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-honger-hebben",
+  "nl": "honger hebben",
+  "en": [
+   "to be hungry"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-houden-van",
+  "nl": "houden van",
+  "en": [
+   "to love",
+   "to like"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-onder-de-indruk-zijn",
+  "nl": "onder de indruk zijn",
+  "en": [
+   "to be impressed"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-in-elkaar-zitten",
+  "nl": "in elkaar zitten",
+  "en": [
+   "to be put together",
+   "to be organised"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-in-en-bij-het-huis",
+  "nl": "in en bij het huis",
+  "en": [
+   "in and around the house"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-in-orde-maken",
+  "nl": "in orde maken",
+  "en": [
+   "to fix",
+   "to sort out"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-ja-hoor",
+  "nl": "ja hoor",
+  "en": [
+   "yes",
+   "sure",
+   "yes of course"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-jaren-70",
+  "nl": "jaren ’70",
+  "en": [
+   "the seventies",
+   "the 70s"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-jarig-zijn",
+  "nl": "jarig zijn",
+  "en": [
+   "to have your birthday",
+   "to have a birthday"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-in-n-keer",
+  "nl": "in één keer",
+  "en": [
+   "at once",
+   "in one go"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-nog-een-keer",
+  "nl": "nog een keer",
+  "en": [
+   "once more",
+   "one more time",
+   "again"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-kijken-naar",
+  "nl": "kijken naar",
+  "en": [
+   "to look at",
+   "to watch"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-korte-broek",
+  "nl": "korte broek",
+  "en": [
+   "pair of shorts"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-korte-mouw",
+  "nl": "korte mouw",
+  "en": [
+   "short sleeve"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-kwijt-zijn",
+  "nl": "kwijt zijn",
+  "en": [
+   "to have lost",
+   "to be lost"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-lange-mouw",
+  "nl": "lange mouw",
+  "en": [
+   "long sleeve"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-last-hebben-van",
+  "nl": "last hebben van",
+  "en": [
+   "to be bothered or irritated"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-laten-zien",
+  "nl": "laten zien",
+  "en": [
+   "to show"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-lid-worden",
+  "nl": "lid worden",
+  "en": [
+   "to become a member",
+   "to join"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-lijken-op",
+  "nl": "lijken op",
+  "en": [
+   "look like",
+   "to resemble"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-luie-stoel",
+  "nl": "luie stoel",
+  "en": [
+   "comfortable chair"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-op-die-manier",
+  "nl": "op die manier",
+  "en": [
+   "in that way",
+   "like that"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-s-middags",
+  "nl": "’s middags",
+  "en": [
+   "in the afternoon",
+   "afternoons"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-misselijk-zijn",
+  "nl": "misselijk zijn",
+  "en": [
+   "to be nauseous",
+   "to feel sick"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-op-dit-moment",
+  "nl": "op dit moment",
+  "en": [
+   "at the moment",
+   "right now"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-een-momentje",
+  "nl": "een momentje",
+  "en": [
+   "one moment",
+   "just a moment"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-s-morgens",
+  "nl": "’s morgens",
+  "en": [
+   "in the morning",
+   "mornings"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-s-nachts",
+  "nl": "’s nachts",
+  "en": [
+   "at night",
+   "nights"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-niet-echt",
+  "nl": "niet echt",
+  "en": [
+   "not really"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-niets-hebben",
+  "nl": "niets hebben",
+  "en": [
+   "to be fine",
+   "to be unhurt"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-nodig-hebben",
+  "nl": "nodig hebben",
+  "en": [
+   "to need"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-nog-een",
+  "nl": "nog een",
+  "en": [
+   "another",
+   "one more"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-nog-steeds",
+  "nl": "nog steeds",
+  "en": [
+   "still"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-nou-ja",
+  "nl": "nou ja",
+  "en": [
+   "well well well",
+   "delaying filler"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-o-ja",
+  "nl": "o ja",
+  "en": [
+   "oh yes",
+   "oh right"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-s-ochtends",
+  "nl": "’s ochtends",
+  "en": [
+   "in the morning",
+   "mornings"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-omkomen-in",
+  "nl": "omkomen in",
+  "en": [
+   "to be swamped with",
+   "to drown in"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-over-een-half-uur",
+  "nl": "over een half uur",
+  "en": [
+   "in half an hour"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-een-paar",
+  "nl": "een paar",
+  "en": [
+   "a few",
+   "a couple"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-pijn-doen",
+  "nl": "pijn doen",
+  "en": [
+   "to hurt"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-pijn-hebben-in",
+  "nl": "pijn hebben (in)",
+  "en": [
+   "to have pain (in)",
+   "to be in pain"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-van-plan-zijn",
+  "nl": "van plan zijn",
+  "en": [
+   "to intend",
+   "plan"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-in-de-rij-staan",
+  "nl": "in de rij staan",
+  "en": [
+   "to queue",
+   "to stand in line"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-rode-biet",
+  "nl": "rode biet",
+  "en": [
+   "beetroot",
+   "red beet"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-rode-kool",
+  "nl": "rode kool",
+  "en": [
+   "red cabbage"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-sinds-kort",
+  "nl": "sinds kort",
+  "en": [
+   "recently",
+   "for a short while"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-sociale-media",
+  "nl": "sociale media",
+  "en": [
+   "social media"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-spa-rood",
+  "nl": "spa rood",
+  "en": [
+   "sparking mineral water"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-stage-lopen",
+  "nl": "stage lopen",
+  "en": [
+   "to do a work placement",
+   "to do an internship"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-in-de-stemming-komen",
+  "nl": "in de stemming komen",
+  "en": [
+   "to get in the mood",
+   "to warm up"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-bij-de-tandarts",
+  "nl": "bij de tandarts",
+  "en": [
+   "at the dentist"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-tot-dan",
+  "nl": "tot dan",
+  "en": [
+   "see you later"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-tot-de-volgende-les",
+  "nl": "tot de volgende les",
+  "en": [
+   "see you next class",
+   "until the next lesson"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-tot-later",
+  "nl": "tot later",
+  "en": [
+   "see you later"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-tot-morgen",
+  "nl": "tot morgen",
+  "en": [
+   "see you tomorrow"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-tot-straks",
+  "nl": "tot straks",
+  "en": [
+   "see you later"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-tot-ziens-2",
+  "nl": "tot ziens",
+  "en": [
+   "see you",
+   "bye"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-tot-zo",
+  "nl": "tot zo",
+  "en": [
+   "see you later",
+   "see you soon"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-uit-eten-gaan",
+  "nl": "uit eten gaan",
+  "en": [
+   "to go out for dinner",
+   "to go out to eat"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-op-vakantie",
+  "nl": "op vakantie",
+  "en": [
+   "on holiday",
+   "on vacation"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-veel-te-veel",
+  "nl": "veel te veel",
+  "en": [
+   "far too much",
+   "way too much"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-op-je-verjaardag",
+  "nl": "op je verjaardag",
+  "en": [
+   "on your birthday",
+   "to your birthday"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-verkouden-zijn",
+  "nl": "verkouden zijn",
+  "en": [
+   "to have a cold"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-wat-gezellig",
+  "nl": "Wat gezellig!",
+  "en": [
+   "How nice!",
+   "How cosy!",
+   "How pleasant!"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-wat-interessant",
+  "nl": "Wat interessant!",
+  "en": [
+   "How interesting!"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-wat-jammer",
+  "nl": "Wat jammer!",
+  "en": [
+   "What a pity!",
+   "What a shame!"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-wat-lekker",
+  "nl": "Wat lekker!",
+  "en": [
+   "How nice!",
+   "Yummy!",
+   "How tasty!"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-wat-leuk",
+  "nl": "Wat leuk!",
+  "en": [
+   "How nice!",
+   "How fun!"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-wat-toevallig",
+  "nl": "Wat toevallig!",
+  "en": [
+   "What a coincidence!"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-wat-vervelend",
+  "nl": "Wat vervelend!",
+  "en": [
+   "What a nuisance!",
+   "How unpleasant!",
+   "What a shame!"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-wat-voor",
+  "nl": "wat voor",
+  "en": [
+   "what kind of"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-een-weekendje-weg",
+  "nl": "een weekendje weg",
+  "en": [
+   "a weekend away",
+   "a weekend break"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-de-weg-weten",
+  "nl": "de weg weten",
+  "en": [
+   "to know the way"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-op-weg-zijn-naar",
+  "nl": "op weg zijn naar",
+  "en": [
+   "to be on the way to",
+   "to be heading to"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-witte-kool",
+  "nl": "witte kool",
+  "en": [
+   "white cabbage"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-zeer-doen",
+  "nl": "zeer doen",
+  "en": [
+   "to hurt"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-iets-zeker-weten",
+  "nl": "iets zeker weten",
+  "en": [
+   "to know something for sure"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-zich-niet-goed-voelen",
+  "nl": "zich niet goed voelen",
+  "en": [
+   "to not feel well",
+   "to feel ill"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-zich-niet-lekker-voelen",
+  "nl": "zich niet lekker voelen",
+  "en": [
+   "to not feel well",
+   "to feel ill"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-zich-thuis-voelen",
+  "nl": "zich thuis voelen",
+  "en": [
+   "to feel at home"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-zich-verheugen-op",
+  "nl": "zich verheugen op",
+  "en": [
+   "to look forward to"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-zich-voorbereiden-op",
+  "nl": "zich voorbereiden op",
+  "en": [
+   "to get ready for",
+   "to prepare for"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-rijden-als-een-zonnetje",
+  "nl": "rijden als een zonnetje",
+  "en": [
+   "to ride like a dream",
+   "to run smoothly"
+  ],
+  "category": "Course phrases"
+ },
+ {
+  "id": "p-zo-snel-mogelijk",
+  "nl": "zo snel mogelijk",
+  "en": [
+   "as soon as possible"
+  ],
+  "category": "Course phrases"
+ }
+]

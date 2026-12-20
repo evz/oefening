@@ -1,0 +1,327 @@
+# Hand-written fixes for build_vocab.py / build_phrases.py (our own wording).
+#
+# skip: words to drop entirely
+# entries: keyed by "nl" or "nl|article"; supported fields:
+#   en: [..]        accepted English answers (first one is shown as the prompt)
+#   pos: verb|noun|...
+#   article: de|het|de/het
+#   aux: [hebben, zijn]
+#   example: {nl: ..., en: ...}
+#   skip: true
+skip:
+  - diens   # rare, formal
+  - HR      # abbreviation
+  # not useful as drill phrases:
+  - total loss
+  - spaghetti carbonara
+  - een slag in het wiel
+  - niet doen
+  - technische dienst
+  - bij zich hebben
+
+entries:
+  # --- Wiktionary has no (usable) entry: compounds, diminutives, loanwords ---
+  bakje: {en: [small tub, punnet, container]}
+  bandje: {en: [wristband, small band, strap]}
+  benedenwoning: {en: [ground-floor flat, ground-floor apartment]}
+  biertje: {en: [beer, a beer]}
+  bijbaantje: {en: [side job, part-time job]}
+  blouse: {en: [blouse]}
+  boontje: {en: [bean]}
+  bordje: {en: [sign, small plate]}
+  bosje: {en: [bunch, small wood]}
+  bovenwoning: {en: [upstairs flat, upstairs apartment]}
+  buikspierkwartier: {en: [abs workout]}
+  buren: {en: [neighbours, neighbors]}
+  cadeautje: {en: [present, gift]}
+  cardio: {en: [cardio]}
+  challenge: {en: [challenge]}
+  chocola: {en: [chocolate]}
+  daarna: {en: [afterwards, after that, then]}
+  dansfestival: {en: [dance festival]}
+  einde: {en: [end]}
+  etentje: {en: [dinner, meal, dinner date]}
+  familiedag: {en: [family day]}
+  filmcafé: {en: [film cafe, movie cafe]}
+  filosofiegeschiedenis: {en: [history of philosophy]}
+  fitness: {en: [fitness, fitness training]}
+  fototentoonstelling: {en: [photo exhibition]}
+  frietje: {en: [chip, fry, french fry]}
+  gebloemd: {en: [flowered, floral]}
+  gehaktballetje: {en: [meatball]}
+  gemeubileerd: {en: [furnished]}
+  gisteravond: {en: [yesterday evening, last night]}
+  gistermiddag: {en: [yesterday afternoon]}
+  gistermorgen: {en: [yesterday morning]}
+  gisterochtend: {en: [yesterday morning]}
+  grammaticavideo: {en: [grammar video]}
+  groepsles: {en: [group lesson, group class]}
+  hai: {en: [hi]}
+  hiernaast: {en: [next door, next to here]}
+  honderdvierentwintig: {en: [one hundred and twenty-four, '124']}
+  hoodie: {en: [hoodie]}
+  kilo: {en: [kilo, kilogram]}
+  kilometerslang: {en: [miles long, endless, for miles and miles]}
+  koffietentje: {en: [coffee shop, cafe]}
+  krachttraining: {en: [strength training, weight training]}
+  krantenzaal: {en: [newspaper room, reading room]}
+  krullend: {en: [curly]}
+  maandabonnement: {en: [monthly subscription]}
+  mail: {en: [email, mail]}
+  mensen: {en: [people]}
+  mosterdsoep: {en: [mustard soup]}
+  onderzoeksvoorstel: {en: [research proposal]}
+  ongelofelijk: {en: [unbelievable, incredible]}
+  onze: {en: [our]}
+  poosje: {en: [short while, little while]}
+  racketsport: {en: [racket sport, racket sports]}
+  schuurtje: {en: [small shed, shed]}
+  spambox: {en: [spam folder, spam box]}
+  spekje: {en: [bacon cube, small piece of bacon]}
+  sportdrankje: {en: [sports drink]}
+  studievereniging: {en: [student association, study association]}
+  tasje: {en: [bag, small bag, plastic bag]}
+  tentje: {en: [small tent, small cafe, tent]}
+  Thais: {en: [Thai]}
+  theatervoorstelling: {en: [theatre performance, theater performance]}
+  thuiswerken: {pos: verb, en: [to work from home, to work at home]}
+  verkoopmedewerker: {en: [sales assistant, sales associate]}
+  waarnaartoe: {en: [where to]}
+  Wandelbeurs: {en: [walking fair]}
+  wandelreis: {en: [walking tour, hiking trip]}
+  wandelschoen: {en: [walking shoe, hiking shoe]}
+  wegfietsen: {pos: verb, en: [to cycle away, to bike away]}
+  zo’n: {en: [such a, a, a kind of]}
+
+  # --- Wiktionary picked the wrong or an awkward sense ---
+  aan: {en: [on, at, to]}
+  aanzetten: {en: [to turn on, to switch on]}
+  alcoholvrij: {en: [alcohol-free, non-alcoholic]}
+  appartement: {en: [flat, apartment]}
+  bak: {en: [container, tray, tub, crate]}
+  band: {en: [tyre, tire, band]}
+  bang: {en: [afraid, scared, frightened]}
+  beter: {en: [better]}
+  bewegen: {en: [to move, to exercise]}
+  bijlage: {en: [appendix, annex, attachment]}
+  boeiend: {en: [fascinating, captivating]}
+  buik: {en: [belly, stomach]}
+  bult: {en: [lump, bump]}
+  drankje: {en: [drink, potion]}
+  een: {en: [a, an, one]}
+  eens: {en: [once, sometime, just]}
+  effen: {en: [plain, solid, even]}
+  e-mail: {en: [email, e-mail]}
+  eventueel: {en: [possibly, if necessary, optional]}
+  gaaf: {en: [great, cool, fantastic]}
+  gegeven: {en: [data, fact, given]}
+  gemeente: {en: [municipality, local authority]}
+  hardlopen: {en: [to run, to jog]}
+  hoera: {en: [hooray, hurray]}
+  huisarts: {en: [GP, family doctor, general practitioner, doctor]}
+  indienen: {en: [to submit, to file, to hand in, to lodge]}
+  ingaan: {en: [to enter, to go in, to take effect]}
+  intussen: {en: [meanwhile, in the meantime]}
+  kantine: {en: [canteen, cafeteria]}
+  kennismaken: {en: [to get to know, to get acquainted, to meet]}
+  klemmen: {en: [to stick, to jam, to clamp]}
+  kopje: {en: [cup]}
+  les: {en: [lesson, class]}
+  lusten: {en: [to fancy, to like]}
+  meedoen: {en: [to take part, to join in, to participate]}
+  meer: {en: [more]}
+  meteen: {en: [immediately, straight away, at once]}
+  mevrouw: {en: [Mrs, Ms, madam]}
+  model: {en: [model, style]}
+  oefenen: {en: [to practise, to practice, to rehearse]}
+  oma: {en: [grandmother, grandma]}
+  ongezellig: {en: [no fun, unenjoyable, not cosy]}
+  ontzettend: {en: [really, very, awfully]}
+  opa: {en: [grandfather, grandpa]}
+  opzeggen: {en: [to cancel, to terminate]}
+  procent: {en: [percent, per cent]}
+  rooster: {en: [schedule, timetable, grid]}
+  schaatsen: {en: [to skate, to ice skate]}
+  smaak: {en: [taste, flavour, flavor]}
+  storing: {en: [fault, malfunction, disruption]}
+  supergoed: {en: [excellent, super good, very good]}
+  superleuk: {en: [super fun, very nice, great]}
+  toch: {en: [still, yet, nevertheless, anyway]}
+  vanmorgen: {en: [this morning]}
+  vereniging: {en: [association, club]}
+  voorlicht: {en: [front light, headlight]}
+  vorig: {en: [previous, last]}
+  waardeloos: {en: [worthless, rubbish, terrible]}
+  wauw: {en: [wow, amazing]}
+  website: {en: [website, web site]}
+  zijn: {en: [to be, his]}
+  zich omkleden: {en: [to change, to change clothes]}
+  kosten: {en: [costs, expenses]}
+  beginnen: {en: [to begin, to start], aux: [hebben, zijn]}
+  hoor: {en: [you know, indeed]}
+  meubels: {en: [furniture]}
+  naar: {en: [to, towards]}
+  stressen: {en: [to stress, to be stressed]}
+  zelf: {en: [oneself, myself, yourself, itself]}
+
+  # --- Wiktionary only had a definition, or an awkward sense ---
+  "best, (het -)": {en: [best]}
+  "liefst, (het -)": {en: [preferably, rather]}
+  "meest, (het -)": {en: [most]}
+  "minst, (het -)": {en: [least]}
+  wanneer: {en: [when]}
+  daarom: {en: [that is why, therefore, so]}
+  dat: {en: [that]}
+  fietsen: {en: [to cycle, to bike]}
+  gerecht: {en: [dish, meal, course]}
+  lente: {en: [spring]}
+  markt: {en: [market]}
+  meestal: {en: [mostly, usually]}
+  normaal: {en: [normal, normally, usually]}
+  overleg: {en: [consultation, meeting, discussion]}
+  persoon: {en: [person]}
+  plan: {en: [plan]}
+  stuur: {en: [handlebars, steering wheel]}
+  toen: {en: [when, then]}
+  vooral: {en: [especially, particularly, above all]}
+  waar: {en: [where, true]}
+  waargebeurd: {en: [true, based on a true story]}
+  watersport: {en: [water sports, water sport]}
+  wie: {en: [who, whom]}
+  zadel: {en: [saddle, seat]}
+  zich vergissen (in): {en: [to be mistaken, to make a mistake]}
+  Koningsdag: {en: ["King's Day"]}
+  anderhalf: {en: [one and a half]}
+  bad: {en: [bath]}
+  bioscoop: {en: [cinema]}
+  bril: {en: [glasses]}
+  Chinees: {en: [Chinese restaurant]}
+  colbert: {en: [blazer, jacket]}
+  Cuba: {en: [Cuba]}
+  cursus: {en: [course]}
+  fietsenmaker: {en: [bicycle repairman, bike mechanic]}
+  gezin: {en: [family]}
+  groen: {en: [green]}
+  half: {en: [half]}
+  hockey: {en: [hockey]}
+  hoofdrolspeler: {en: [lead actor, main actor]}
+  jaarabonnement: {en: [annual subscription, yearly subscription]}
+  lekker: {en: [tasty, nice, delicious]}
+  maken: {en: [to make, to do]}
+  middag: {en: [afternoon]}
+  muts: {en: [hat, cap, beanie]}
+  paskamer: {en: [fitting room, changing room]}
+  regenen: {en: [to rain]}
+  rondje: {en: [round, round of drinks]}
+  sperzieboon: {en: [green bean, string bean]}
+  staan: {en: [to stand]}
+  stamppot: {en: [mash, stamppot]}
+  station: {en: [station]}
+  theater: {en: [theatre, theater]}
+  vannacht: {en: [tonight, last night]}
+  vanochtend: {en: [this morning]}
+  vies: {en: [dirty, disgusting, nasty]}
+  wandelen: {en: [to walk, to hike]}
+  wat: {en: [what, something]}
+  werken: {en: [to work]}
+  wit: {en: [white]}
+  film: {en: [film, movie]}
+  genieten: {en: [to enjoy, to enjoy oneself]}
+
+# English for multi-word course entries (Dutch side comes from the word list)
+phrases:
+  afscheid nemen: [to say goodbye]
+  al die: [all those]
+  al lang: [for a long time]
+  van alles: [everything, all sorts of things]
+  ’s avonds: [in the evening, evenings]
+  bang zijn voor: [to be afraid of, to be scared of]
+  baseren op: [to base on]
+  voor jezelf beginnen: [to start your own business]
+  in een bestuur zitten: [to be on the board]
+  bezig zijn: [to be busy]
+  bij ons: [at our place, at our house]
+  blauwe bes: [blueberry]
+  cultureel centrum: [cultural centre, arts centre]
+  dank je (wel): [thank you, thanks]
+  dank u (wel): [thank you, thanks]
+  dorst hebben: [to be thirsty]
+  echt waar: [really, for real, seriously]
+  en zo: [and so on, and such]
+  ervandoor moeten: [to have to go, to have to leave]
+  feliciteren met: [to congratulate on]
+  een fooi geven: [to tip, to give a tip]
+  geïnteresseerd zijn (in): [to be interested (in)]
+  gek zijn op: [to be crazy about]
+  graag willen: [would like, to like to]
+  groeten doen aan: [to give regards to, to say hello to]
+  hartstikke leuk: [really fun, great, terrific]
+  gaat wel: [it's okay, so-so, not bad]
+  spijt me: [I'm sorry]
+  honger hebben: [to be hungry]
+  houden van: [to love, to like]
+  onder de indruk zijn: [to be impressed]
+  in elkaar zitten: [to be put together, to be organised]
+  in en bij het huis: [in and around the house]
+  in orde maken: [to fix, to sort out]
+  ja hoor: [yes, sure, yes of course]
+  jaren ’70: [the seventies, the 70s]
+  jarig zijn: [to have your birthday, to have a birthday]
+  in één keer: [at once, in one go]
+  nog een keer: [once more, one more time, again]
+  kijken naar: [to look at, to watch]
+  korte mouw: [short sleeve]
+  kwijt zijn: [to have lost, to be lost]
+  lange mouw: [long sleeve]
+  laten zien: [to show]
+  lid worden: [to become a member, to join]
+  op die manier: [in that way, like that]
+  ’s middags: [in the afternoon, afternoons]
+  misselijk zijn: [to be nauseous, to feel sick]
+  op dit moment: [at the moment, right now]
+  een momentje: [one moment, just a moment]
+  ’s morgens: [in the morning, mornings]
+  ’s nachts: [at night, nights]
+  niet echt: [not really]
+  niets hebben: [to be fine, to be unhurt]
+  nog een: [another, one more]
+  o ja: [oh yes, oh right]
+  ’s ochtends: [in the morning, mornings]
+  omkomen in: [to be swamped with, to drown in]
+  over een half uur: [in half an hour]
+  een paar: [a few, a couple]
+  pijn hebben (in): [to have pain (in), to be in pain]
+  in de rij staan: [to queue, to stand in line]
+  sinds kort: [recently, for a short while]
+  stage lopen: [to do a work placement, to do an internship]
+  in de stemming komen: [to get in the mood, to warm up]
+  bij de tandarts: [at the dentist]
+  tot de volgende les: [see you next class, until the next lesson]
+  tot later: [see you later]
+  uit eten gaan: [to go out for dinner, to go out to eat]
+  op vakantie: [on holiday, on vacation]
+  veel te veel: [far too much, way too much]
+  op je verjaardag: [on your birthday, to your birthday]
+  verkouden zijn: [to have a cold]
+  Wat gezellig!: [How nice!, How cosy!, How pleasant!]
+  Wat interessant!: [How interesting!]
+  Wat jammer!: [What a pity!, What a shame!]
+  Wat lekker!: [How nice!, Yummy!, How tasty!]
+  Wat leuk!: [How nice!, How fun!]
+  Wat toevallig!: [What a coincidence!]
+  Wat vervelend!: [What a nuisance!, How unpleasant!, What a shame!]
+  een weekendje weg: [a weekend away, a weekend break]
+  de weg weten: [to know the way]
+  op weg zijn naar: [to be on the way to, to be heading to]
+  zeer doen: [to hurt]
+  iets zeker weten: [to know something for sure]
+  zich niet goed voelen: [to not feel well, to feel ill]
+  zich niet lekker voelen: [to not feel well, to feel ill]
+  zich thuis voelen: [to feel at home]
+  zich verheugen op: [to look forward to]
+  zich voorbereiden op: [to get ready for, to prepare for]
+  rijden als een zonnetje: [to ride like a dream, to run smoothly]
+  zo snel mogelijk: [as soon as possible]
+
+# Tatoeba sentence ids to leave out of the separable-verb gap exercise (wrong sense of a homograph, idioms)
+separable_exclude: [1101554, 11028577, 10743520, 3045906]

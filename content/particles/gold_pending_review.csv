@@ -1,0 +1,9 @@
+﻿id,particle,sentence,translation,function,note,confidence,why_unsure,split,source,reviewer_correction
+cv:35315:eigenlijk,eigenlijk,Ik weet eigenlijk niet wat erger is.,,eigenlijk.hedge,Softened admission: I don't really know which is worse.,high,,test,cv:35315,
+cv:3908:eigenlijk,eigenlijk,Daarom lijkt dit amendement mij eigenlijk niet nodig.,,eigenlijk.hedge,Softened objection: this amendment doesn't really seem necessary.,high,,train,cv:3908,
+tatoeba:11568666:eigenlijk,eigenlijk,Ik wil eigenlijk niet gaan zwemmen.,I don't really want to go swimming.,eigenlijk.hedge,Softens a refusal: I don't really want to go swimming.,high,,test,tatoeba:11568666,
+tatoeba:9752676:eigenlijk,eigenlijk,"Ik ben zelfs niet boos, eigenlijk ben ik onder de indruk.","I'm not even angry, I'm kind of impressed actually.",eigenlijk.reveal,"Candid truth: actually, I'm impressed.",high,,test,tatoeba:9752676,
+tatoeba:3635254:wel,wel,Dank u wel dat u het geprobeerd hebt.,Thank you for trying.,wel.set_phrase,'Dank u wel' = thank you (fixed phrase).,high,,train,tatoeba:3635254,
+cv:5486:wel,wel,"Dank u wel, het ga u best.",,wel.set_phrase,'Dank u wel' = thank you (fixed phrase).,high,,train,cv:5486,
+tatoeba:7162028:wel,wel,Tom rijdt wel degelijk.,Tom does drive.,wel.set_phrase,'wel degelijk' = certainly / most definitely (fixed phrase).,high,,test,tatoeba:7162028,
+cv:15149:wel,wel,Deze overeenkomst is wel degelijk nog actueel.,,wel.set_phrase,"'wel degelijk' = very much so, certainly.",high,,train,cv:15149,

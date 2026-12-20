@@ -1,0 +1,71 @@
+# Verbs added to the vocabulary beyond the course glossary (common everyday verbs, chosen by usefulness; see the frequency analysis).
+# nl: infinitive; en: accepted answers (first is shown); aux: optional override [hebben, zijn] where Wiktionary is wrong or incomplete.
+# Added words are marked "common" so the default frequent-words filter includes them.
+verbs:
+  # strong / irregular
+  - {nl: slaan, en: [to hit, to strike]}
+  - {nl: breken, en: [to break]}
+  - {nl: liegen, en: [to lie, to tell a lie]}
+  - {nl: bieden, en: [to offer, to bid]}
+  - {nl: springen, en: [to jump], aux: [hebben, zijn]}
+  - {nl: snijden, en: [to cut]}
+  - {nl: houden, en: [to hold, to keep]}
+  - {nl: vechten, en: [to fight]}
+  - {nl: winnen, en: [to win]}
+  - {nl: leiden, en: [to lead]}
+  - {nl: scheiden, en: [to separate, to divorce], aux: [hebben, zijn]}
+  - {nl: schieten, en: [to shoot]}
+  - {nl: vergeven, en: [to forgive]}
+  - {nl: verbergen, en: [to hide]}
+  - {nl: bewijzen, en: [to prove]}
+  - {nl: verlaten, en: [to leave, to abandon]}
+  - {nl: lijden, en: [to suffer]}
+  - {nl: sterven, en: [to die], aux: [zijn]}
+  - {nl: verdwijnen, en: [to disappear], aux: [zijn]}
+  - {nl: bestaan, en: [to exist], aux: [hebben]}
+  - {nl: verbieden, en: [to forbid, to ban]}
+  - {nl: beloven, en: [to promise]}
+  - {nl: bedenken, en: [to think up, to come up with]}
+  # regular, everyday
+  - {nl: praten, en: [to talk, to chat]}
+  - {nl: noemen, en: [to call, to name]}
+  - {nl: vertrouwen, en: [to trust]}
+  - {nl: verwachten, en: [to expect]}
+  - {nl: ontdekken, en: [to discover]}
+  - {nl: bouwen, en: [to build]}
+  - {nl: gooien, en: [to throw]}
+  - {nl: lachen, en: [to laugh]}
+  - {nl: huilen, en: [to cry]}
+  - {nl: duren, en: [to last, to take (time)], aux: [hebben]}
+  - {nl: openen, en: [to open]}
+  - {nl: groeien, en: [to grow], aux: [zijn]}
+  - {nl: roken, en: [to smoke]}
+  - {nl: waarschuwen, en: [to warn]}
+  - {nl: vermissen, en: [to miss]}
+  - {nl: melden, en: [to report, to notify]}
+  - {nl: redden, en: [to save, to rescue]}
+  - {nl: ontsnappen, en: [to escape], aux: [zijn]}
+  - {nl: verdienen, en: [to earn, to deserve]}
+  # separable
+  - {nl: opgeven, en: [to give up]}
+  - {nl: doorgaan, en: [to continue, to go on], aux: [zijn]}
+  - {nl: weggaan, en: [to leave, to go away], aux: [zijn]}
+  - {nl: opnemen, en: [to record, to pick up]}
+  - {nl: opzoeken, en: [to look up, to visit]}
+  - {nl: uitzoeken, en: [to sort out, to choose]}
+  - {nl: aannemen, en: [to assume, to accept]}
+  - {nl: ophouden, en: [to stop]}
+  - {nl: binnenkomen, en: [to come in, to enter], aux: [zijn]}
+  - {nl: toegeven, en: [to admit]}
+  - {nl: vasthouden, en: [to hold on to, to hold]}
+  - {nl: voorbereiden, en: [to prepare]}
+  - {nl: meemaken, en: [to experience, to go through]}
+  - {nl: ophangen, en: [to hang up]}
+  - {nl: weglopen, en: [to run away, to walk away], aux: [zijn]}
+  - {nl: nadenken, en: [to think (about), to reflect]}
+  - {nl: uitleggen, en: [to explain]}
+  - {nl: uitgaan, en: [to go out], aux: [zijn]}
+  - {nl: opruimen, en: [to tidy up, to clear up]}
+  - {nl: terugbellen, en: [to call back]}
+  - {nl: afwassen, en: [to wash up, to do the dishes]}
+  - {nl: thuiskomen, en: [to come home], aux: [zijn]}

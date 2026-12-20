@@ -1,0 +1,694 @@
+even:
+  summary: Makes a request, instruction or announcement sound small and casual, as if it costs hardly any time or effort.
+  functions:
+  - id: even.softener
+    kind: particle
+    label: Softener ("just")
+    description: 'A speech-act softener: makes a request, imperative, refusal, first-person announcement or discourse signpost
+      ("Ik wijs nog even op ...") sound light and unimposing. The speaker is not literally measuring time. Not used for third-person
+      narration of a brief event (that is even.short_time).'
+    cues: imperatives and polite questions (kun je ... even, mag ik ... even, wacht even); first-person announcements (ik
+      ga even ..., nu moet ik even ...); refusals (nu even niet); speaker signposting (ik wijs nog even op ..., ik wil nog
+      even ... onderstrepen)
+    english: just / quickly / for a sec
+    confidence: high
+    why_unsure: ''
+    reviewed: true
+    review_note: 'KEEP & SHARPEN: Strong pragmatic category. Restrict to speech-act softening (requests, imperatives, refusals,
+      1st-person announcements, and speaker discourse signposting like ''Ik wijs nog even op...''). Exclude 3rd-person past
+      narratives of brief events (''kwam even gedag zeggen'' -> even.short_time).'
+  - id: even.short_time
+    kind: adverb
+    label: Short duration
+    description: 'Temporal adverb: for a short while; answers ''how long?''. It can be stressed or degree-modified, and it
+      also covers third-person narration of a brief event (''kwam even gedag zeggen''). The modal particle ''even'' cannot
+      take ''heel''. Discourse ''nog even'' (''nog even iets over ...'') belongs to even.softener.'
+    cues: heel even, maar even, voor even, even later, nog even wachten/blijven; third-person past narration of a brief event
+    english: for a moment / a little while
+    confidence: medium
+    why_unsure: ''
+    reviewed: true
+    review_note: 'KEEP & FIX CUES: Valid adverb category. Syntactic test: temporal ''even'' can be stressed or degree-modified
+      (''heel even'', ''maar even'', ''voor even'', ''even later'', durative ''nog even wachten/blijven'') and answers ''how
+      long?''; modal particle ''even'' cannot take ''heel''. Remove ''even geduld'' from cues (polite softener) and note that
+      discourse ''nog even'' (''nog even iets over...'') belongs in even.softener.'
+  - id: even.equal
+    kind: not_particle
+    label: Equal degree
+    description: 'even + adjective/adverb (+ als) means ''equally'': the same degree, not a particle at all.'
+    cues: even groot (als), even oud, even vaak
+    english: equally / just as
+    confidence: high
+    why_unsure: ''
+    reviewed: true
+  - id: even.other
+    kind: not_particle
+    label: Other / unclear
+    description: Fixed expression, fragment, or a use that fits none of the functions above.
+    cues: ''
+    english: ''
+    confidence: high
+    why_unsure: ''
+    reviewed: true
+eens:
+  summary: In requests it invites the listener to do something as a small, casual one-off; elsewhere it is an ordinary adverb
+    (once, ever, even).
+  functions:
+  - id: eens.invite_soften
+    kind: particle
+    label: Casual invitation / softener
+    description: 'In imperatives and suggestions it presents the action as a small, friendly, one-off thing: go on, have a
+      look.'
+    cues: 'imperative or request: kijk eens, vertel eens, probeer het eens, laten we eens kijken, zou je eens ...'
+    english: just / why not / go on
+    confidence: high
+    why_unsure: ''
+    reviewed: true
+  - id: eens.impatient
+    kind: particle
+    label: Impatience / reproach
+    description: Together with toch or nou, urges the listener to finally do what they should have done long ago; or reproaches.
+    cues: toch/nou + eens + imperative or complaint; eindelijk eens in complaints and wishes ('hopelijk zien we dat nu eindelijk
+      eens in'); prohibitive or pointed imperatives without toch/nou ('Stop eens', 'Hou eens op', 'Concentreer u eens op ...')
+    english: come on, finally / for once
+    confidence: medium
+    why_unsure: The boundary with invite_soften depends on register and context.
+    reviewed: true
+    review_note: 'KEEP & SHARPEN: Valid pedagogical category (''for once / come on already''). Broaden cues beyond ''toch/nou/eindelijk
+      + imperative'' to include (a) complaints/wishes with ''eindelijk eens'' (''Hopelijk zien we dat nu eindelijk eens in'')
+      and (b) prohibitive or pointed imperatives without toch/nou (''Stop eens'', ''Hou eens op'', ''Concentreer u eens op...'').'
+  - id: eens.ever_sometime
+    kind: adverb
+    label: Once / formerly / ever / sometime
+    description: 'At an unspecified time: once (upon a time), formerly (''zoals ik eens was''), ever (''ooit al eens''), sometime.
+      Includes ''wel eens'' (ever / sometimes), where ''wel'' only reinforces ''eens''. (Not: ''zou wel eens willen weten''
+      = modal wel + particle eens; see wel.would_like.)'
+    cues: past or future time, often with ooit, wel, al; 'er was eens'
+    english: once / ever / sometime
+    confidence: medium
+    why_unsure: ''
+    reviewed: true
+    review_note: 'KEEP MERGED: Linguistically defensible as one indefinite-time adverb sense (''at an unspecified time: once/formerly/ever/sometime'').
+      Do not split; just update label/description to explicitly include ''formerly / once in the past'' (''zoals ik eens was'').
+      Note cross-particle convention: ''wel eens'' is tagged wel.set_phrase for ''wel'' and eens.ever_sometime for ''eens''.'
+  - id: eens.again
+    kind: adverb
+    label: Once more (nog eens)
+    description: nog eens = once more, again.
+    cues: nog eens
+    english: once more / again
+    confidence: high
+    why_unsure: ''
+    reviewed: true
+    review_note: 'FIX CUES: Remove ''nog een keer'' from cues (it is a synonym, not a surface cue containing ''eens'').'
+  - id: eens.not_even
+    kind: adverb
+    label: Not even (niet eens)
+    description: niet eens = not even; marks an extreme case.
+    cues: niet eens, zelfs niet eens
+    english: not even
+    confidence: high
+    why_unsure: ''
+    reviewed: true
+  - id: eens.agree
+    kind: not_particle
+    label: Agree (het eens zijn)
+    description: het eens zijn (met) = to agree. A different word 'eens' (adjective) in a fixed expression.
+    cues: ik ben het (er) mee eens
+    english: agree
+    confidence: high
+    why_unsure: ''
+    reviewed: true
+  - id: eens.other
+    kind: not_particle
+    label: Other / unclear
+    description: Fixed expression, fragment, or a use that fits none of the functions above.
+    cues: ''
+    english: ''
+    confidence: high
+    why_unsure: ''
+    reviewed: true
+maar:
+  summary: 'Beyond ''but'': tells the listener to go ahead, signals resignation or ''might as well'', means ''only'', or ''on
+    and on''.'
+  functions:
+  - id: maar.go_ahead
+    kind: particle
+    label: Go ahead / encouragement
+    description: 'Hearer-directed: permission, encouragement, a casual order (''Doe me maar een biertje'') or a challenge
+      (''Geef het maar toe'', ''Laat het geld maar komen''). The speaker lets or urges the listener to just do it.'
+    cues: 'imperative + maar: ga maar, zeg het maar, neem maar, geef het maar toe, doe me maar ...'
+    english: go ahead / just / feel free
+    confidence: high
+    why_unsure: ''
+    reviewed: true
+    review_note: 'KEEP & BROADEN: Do NOT split ''Doe me maar een biertje'' into a separate function; casual ordering is the
+      same casual-directive use. Add ''casual order or challenge'' (''Doe me maar...'', ''Geef het maar toe'', ''Laat het
+      geld maar komen'') to description to cover all hearer-directed cases.'
+  - id: maar.resigned
+    kind: particle
+    label: Resignation / 'might as well'
+    description: 'Speaker-directed: the speaker settles for a default or second-best, or stops resisting: ''dan ... maar'',
+      ''wij gaan maar'', ''laten we maar ...'', ''laat ze maar kletsen'', ''laat maar''. Boundary with go_ahead: go_ahead
+      is directed at the hearer (permission, encouragement, order, challenge); resigned is the speaker''s own acceptance.'
+    cues: dan ... maar, laat maar, we gaan maar, laat ze maar
+    english: might as well / never mind / let them
+    confidence: medium
+    why_unsure: ''
+    reviewed: true
+    review_note: 'KEEP & SHARPEN: Real Dutch distinction (berustend vs. toestaand maar). Boundary rule: maar.go_ahead = hearer-directed
+      permission, encouragement, casual order, or challenge; maar.resigned = speaker settles for a default/second-best or
+      stops resisting (''dan ... maar'', ''wij gaan maar'', ''laten we maar...'', ''laat ze maar kletsen'', ''laat maar'').'
+  - id: maar.only_small
+    kind: adverb
+    label: Only / just (downplaying)
+    description: maar + number or small thing = only, just; makes it small.
+    cues: maar één, maar een beetje, alleen maar, het is maar ...
+    english: only / just
+    confidence: high
+    why_unsure: ''
+    reviewed: true
+  - id: maar.keep_on
+    kind: adverb
+    label: Keep on (without stopping)
+    description: 'Repeated or unending action: on and on, always.'
+    cues: altijd maar, bleef maar + verb, het gaat maar door
+    english: on and on / keep ...ing
+    confidence: high
+    why_unsure: ''
+    reviewed: true
+  - id: maar.if_only
+    kind: particle
+    label: Wish (if only)
+    description: 'In a wish: if only. Usually with a past-tense wish.'
+    cues: (was/had) ... maar (past-tense wish); als ... maar ('Als hij maar op tijd komt!'); often with nou/toch
+    english: if only
+    confidence: high
+    why_unsure: ''
+    reviewed: true
+    review_note: 'MINOR CUE ADDITION: Add ''als ... maar'' (e.g. ''Als hij maar op tijd komt!'') alongside past-tense ''(was/had)
+      ... maar''.'
+  - id: maar.but
+    kind: not_particle
+    label: But (conjunction)
+    description: 'The conjunction ''but'': not a particle.'
+    cues: after a comma or starting a clause
+    english: but
+    confidence: high
+    why_unsure: ''
+    reviewed: true
+  - id: maar.better
+    kind: particle
+    label: Had better (maar beter)
+    description: 'Fixed advice construction: recommends the better of the options (''je kunt maar beter ...'' = you had better
+      ...).'
+    cues: je kunt/kan/gaat/moet maar beter + verb
+    english: had better
+    confidence: medium
+    why_unsure: Added after the bulk review; few examples so far.
+    reviewed: false
+  - id: maar.free_choice
+    kind: adverb
+    label: Free choice (wanneer/wie … maar)
+    description: 'After a wh-word: any choice is fine (''wanneer je maar wilt'' = whenever you like; ''wie je maar wilt''
+      = whoever you like).'
+    cues: wanneer/wie/wat/waar/hoe ... maar (wilt / uitkomt)
+    english: whenever / whoever / however
+    confidence: medium
+    why_unsure: Added after the bulk review; few examples so far.
+    reviewed: false
+  - id: maar.other
+    kind: not_particle
+    label: Other / unclear
+    description: Fixed expression, fragment, or a use that fits none of the functions above.
+    cues: ''
+    english: ''
+    confidence: high
+    why_unsure: ''
+    reviewed: true
+toch:
+  summary: Appeals to what should already be clear or shared, expresses urging or exasperation, or means 'nevertheless'.
+  functions:
+  - id: toch.urge
+    kind: particle
+    label: Urging / impatience / reproach
+    description: 'In imperatives and exclamations: urges, pleads or reproaches. The speaker finds it obvious the listener
+      should act or stop.'
+    cues: 'imperative + toch, often with eens (toch eens) or negated (toch niet): wees toch niet zo ..., kom toch, laat ons
+      toch niet ...'
+    english: come on / do ... already / don't be so ...
+    confidence: high
+    why_unsure: ''
+    reviewed: true
+    review_note: 'MINOR TYPO IN CUES: Replace Dutch ''soms'' with English ''sometimes'' in ''(soms toch eens, toch niet)''.'
+  - id: toch.confirm_tag
+    kind: particle
+    label: Seeking confirmation
+    description: Seeks confirmation of the speaker's assumed polarity, which can be positive or negative ('Zij hebben toch
+      geen zoon?' expects 'no, they don't'). At the end ('..., toch?') or inside a question.
+    cues: '''..., toch?'' at the end; toch inside a yes/no question with the facts assumed'
+    english: right? / isn't it? / don't they?
+    confidence: high
+    why_unsure: ''
+    reviewed: true
+    review_note: 'FIX DESCRIPTION: Does not always expect ''yes'' — with a negative host clause (''Zij hebben toch geen zoon?''),
+      it expects confirmation of the negative (''no, they don''t''). Change ''Expects a yes'' to ''Expects confirmation of
+      the speaker''s assumed polarity (yes or no)''.'
+  - id: toch.surely_obvious
+    kind: particle
+    label: Surely / appeal to the obvious
+    description: 'Rhetorical protest or pushing back: the speaker appeals to what should be obvious or shared and cannot believe
+      otherwise. Boundary: an epistemic check is confirm_tag; a rhetorical protest is surely_obvious. Positive reminders and
+      objections (''Dat weet je toch!'') belong here too.'
+    cues: 'negative rhetorical question or protest: dat kan toch niet, u denkt toch niet dat ..., dat is toch niet eerlijk;
+      positive reminder: dat weet je toch'
+    english: surely ... not / you can't possibly ...
+    confidence: high
+    why_unsure: Overlaps with confirm_tag when the question is negative; I called it surely_obvious when the speaker is objecting.
+    reviewed: true
+    review_note: 'SHARPEN: Good boundary with confirm_tag (epistemic check = confirm_tag; rhetorical protest / pushing back
+      = surely_obvious). Note that positive reminders/objections (''Dat weet je toch!'') also belong here, not only negative
+      statements/questions.'
+  - id: toch.wh_exclaim
+    kind: particle
+    label: Puzzlement / admiration in wh- and exclamations
+    description: 'In how/why-questions and ''wat ... toch'' exclamations: expresses wonder, frustration or admiration; ''how
+      on earth'', ''what a ...''.'
+    cues: hoe/waarom/wat ... toch; wat een ... toch
+    english: how on earth / what a ...
+    confidence: high
+    why_unsure: ''
+    reviewed: true
+  - id: toch.nevertheless
+    kind: adverb
+    label: Nevertheless / after all
+    description: 'Contrast with what was expected: all the same, even so, yet.'
+    cues: en toch, maar toch, toch nog, Toch + verb at the start
+    english: yet / still / nevertheless / after all
+    confidence: high
+    why_unsure: ''
+    reviewed: true
+  - id: toch.other
+    kind: not_particle
+    label: Other / unclear
+    description: Fixed expression, fragment, or a use that fits none of the functions above.
+    cues: ''
+    english: ''
+    confidence: high
+    why_unsure: ''
+    reviewed: true
+wel:
+  summary: Stresses that something does hold (against expectation), or reassures, softens a wish, concedes a little, or appears
+    in fixed phrases.
+  functions:
+  - id: wel.contrast
+    kind: particle
+    label: It does hold (contrast with a negative)
+    description: 'Stressed ''wel'' affirms the positive side against a negative expectation or contrast: ''I did ...'', ''but
+      it is ...''. Typical frames: ''niet X, maar wel Y'', or a fronted element that is picked out (''Naar die show kijkt
+      hij wel'': that show he does watch).'
+    cues: 'stress on wel; contrast: niet X maar wel Y; ik heb het wel gedaan'
+    english: do/does/did (stressed) / but it is
+    confidence: high
+    why_unsure: Stress is not visible in writing, so some sentences are ambiguous.
+    reviewed: true
+  - id: wel.reassure_suppose
+    kind: particle
+    label: Unstressed epistemic / reassuring wel
+    description: 'Unstressed: probably / may well / don''t worry / settled certainty. Covers reassurance (''dat komt wel goed'',
+      ''ik doe het wel''), supposition (''het zal wel'', ''misschien vinden we wel iets'', ''het kan wel even duren'') and
+      ironic settled certainty (''een schadevergoeding kunt u wel vergeten''). Use it only for calm reassurance (don''t worry)
+      or epistemic probability (probably / may well / knew all along); ''wel leuk'', ''wel vaak'' and ''ik begrijp wel'' are
+      moderate_concession instead.'
+    cues: het zal wel, dat komt wel goed, ik doe het wel, misschien ... wel, het kan wel even duren, kunt u wel vergeten
+    english: it'll be fine / I'll manage / probably
+    confidence: medium
+    why_unsure: ''
+    reviewed: true
+    review_note: 'KEEP & BROADEN: Unify as unstressed epistemic/reassuring ''wel'' (''probably / may well / don''t worry /
+      settled certainty''). This cleanly covers reassurance (''dat komt wel goed'', ''ik doe het wel''), hopeful/epistemic
+      supposition (''het zal wel'', ''misschien vinden we wel iets'', ''het kan wel even duren''), and ironic settled certainty
+      (''kunt u wel vergeten'').'
+  - id: wel.would_like
+    kind: particle
+    label: '''Wouldn''t mind'' (zou wel ...)'
+    description: 'With zou/kan: a mild, indirect wish or willingness: I wouldn''t mind / I''d quite like.'
+    cues: ik zou wel ..., dat lust ik wel; 'zou wel eens willen weten/zien' is modal wel + the particle eens, not the fixed
+      phrase 'wel eens' (ever/sometimes = wel.set_phrase)
+    english: I wouldn't mind / I'd like
+    confidence: high
+    why_unsure: ''
+    reviewed: true
+  - id: wel.moderate_concession
+    kind: particle
+    label: Moderate affirmation / concession
+    description: 'Unstressed ''wel'' that moderates or hedges a claim or grants partial agreement: pretty / quite / fairly
+      / to some extent (''wel leuk'', ''best wel'', ''ergens wel'', ''toch wel genoeg''). Contrast with wel.contrast, which
+      is stressed (''wél'') and contradicts a negative. Typical frames: concessive ''wel X, maar Y'' (weliswaar: admittedly
+      X, but Y); unstressed ''wel'' with a gradable adjective or a frequency word (''wel leuk'', ''wel vaak''); and with verbs
+      of understanding (''ik begrijp wel waarom'').'
+    cues: 'wel leuk, best wel, ergens wel, toch wel genoeg, ''dat kan wel'' (concession). Note: ''het kan wel even duren''
+      is epistemic = reassure_suppose; wel X, maar Y; wel + adjective or frequency word; ik begrijp/snap wel'
+    english: quite / to some extent / I do admit
+    confidence: medium
+    why_unsure: Stress is invisible in writing, so some sentences stay ambiguous.
+    reviewed: true
+    review_note: 'KEEP SEPARATE FROM wel.contrast: Do NOT merge. Prosodic/semantic boundary: wel.contrast is stressed (''wél'')
+      and contradicts a negative (''I DID warn them'', ''niet X maar wel Y''); wel.moderate_concession is unstressed and moderates/hedges
+      a claim or grants partial agreement (''pretty/quite/fairly/to some extent'': ''wel leuk'', ''best wel'', ''ergens wel'',
+      ''toch wel genoeg''). Clarify cue ''kan wel'' -> ''dat kan wel'' (concession) vs. ''het kan wel even duren'' (epistemic
+      -> reassure_suppose).'
+  - id: wel.of_wel_tag
+    kind: particle
+    label: Tag after a negative (…, of wel?)
+    description: 'Tag question after a negative statement, expecting the speaker''s doubt to be confirmed: ''..., of wel?''.'
+    cues: '..., of wel? at the end'
+    english: '..., do you / does she?'
+    confidence: high
+    why_unsure: ''
+    reviewed: true
+  - id: wel.set_phrase
+    kind: not_particle
+    label: Fixed phrases (dank u wel, wel degelijk)
+    description: 'Part of a fixed expression: dank je/u wel (thank you), wel degelijk (certainly). ''wel eens'' (ever / sometimes)
+      is classified under eens.ever_sometime, because there ''eens'' is the word to learn.'
+    cues: dank u wel, wel degelijk
+    english: thanks / certainly
+    confidence: high
+    why_unsure: ''
+    reviewed: true
+    review_note: 'FIX CUES: Remove ''welke'' — it is a completely different word (''which''), not a phrase with ''wel''.'
+  - id: wel.doubt_question
+    kind: particle
+    label: Doubt in a question (…wel…?)
+    description: In yes/no questions, unstressed 'wel' expresses doubt or skepticism about whether something is so, or even
+      possible ('Kan je het wel verstaan?' = can you even understand it?; 'Is dat wel zo slim?' = is that really so smart?).
+      Not stressed contrast.
+    cues: 'yes/no question with wel: kan je het wel ..., is dat wel zo ..., weet je wel ..., zou je ... wel ...?'
+    english: even / really / actually (doubting)
+    confidence: medium
+    why_unsure: Added after the bulk review; few examples so far.
+    reviewed: false
+  - id: wel.other
+    kind: not_particle
+    label: Other / unclear
+    description: 'Everything else: Flemish/literary sentence-initial ''Wel, ...'' (Well, ...), scalar ''wel + number'' (''wel
+      tien keer''), fragments. Real modal-particle uses (for example ''kunt u wel vergeten'') belong in reassure_suppose,
+      not here.'
+    cues: ''
+    english: ''
+    confidence: high
+    why_unsure: ''
+    reviewed: true
+    review_note: 'MINOR NOTE: Good catch-all for Flemish/literary sentence-initial ''Wel, ...'' (''Well, ...'') and scalar
+      ''wel + number'' (''wel tien keer''). Keep true modal particle uses like ''kunt u wel vergeten'' in wel.reassure_suppose
+      instead of wel.other (kind=not_particle).'
+nou:
+  summary: 'Colloquial ''well'' and ''now'': opens a reply, marks resignation, or turns a question or command into something
+    pressing or exasperated.'
+  functions:
+  - id: nou.well_opener
+    kind: particle
+    label: Well, … (discourse opener)
+    description: 'Sentence-initial: signals a reply, hesitation, transition, or emphatic agreement.'
+    cues: Nou, ... at the start
+    english: well / so
+    confidence: high
+    why_unsure: ''
+    reviewed: true
+  - id: nou.nou_ja
+    kind: particle
+    label: Nou ja (oh well)
+    description: Fixed expression of resignation or shrugging acceptance. It can also soften or hedge a disagreement ('Nou
+      ja, dat zou ik niet willen zeggen' = well, I wouldn't say that).
+    cues: nou ja
+    english: oh well / well then
+    confidence: high
+    why_unsure: ''
+    reviewed: true
+  - id: nou.pressing_question
+    kind: particle
+    label: Pressing / rhetorical question
+    description: 'In direct or embedded questions: makes the question engaged, pressing, exasperated or rhetorical (so ...
+      really / on earth). Covers genuine pressing questions (''Wat vind jij er nou van?''), yes/no rhetorical questions (''Denk
+      je nou echt ...'') and embedded wh-questions (''Ik snap niet wat je nou ...'').'
+    cues: 'wh-questions and yes/no questions with nou: wie ... nou, wat ... nou, hoe kom je daar nou bij, denk je nou echt
+      ...'
+    english: on earth / really / then
+    confidence: high
+    why_unsure: ''
+    reviewed: true
+    review_note: 'FIX DESCRIPTION: Too narrow to say the expected answer is always ''nobody/nothing/nonsense''. Broaden to:
+      ''In direct or embedded questions, makes the question engaged, pressing, exasperated, or rhetorical (so ... really /
+      on earth)''. This cleanly covers genuine pressing questions (''Wat vind jij er nou van?'', ''Wat is nou belangrijker?''),
+      yes/no rhetorical questions (''Denk je nou echt...''), and embedded wh-questions (''Ik snap niet wat je nou...'').'
+  - id: nou.impatient
+    kind: particle
+    label: Impatience / 'come on'
+    description: 'In imperatives and demands: urges or pleads, implying the listener should stop or decide.'
+    cues: doe nou niet zo, kom nou, wil je nou ... of niet
+    english: come on / now stop / make up your mind
+    confidence: high
+    why_unsure: ''
+    reviewed: true
+  - id: nou.emphasis
+    kind: particle
+    label: Emphasis (nou net, nou maar)
+    description: 'Declarative focus or pointing ''nou'': ''dat is nou net/juist/precies/typisch/jammer'', and wish-intensifying
+      ''nou maar'' (''was je nou maar eerder gekomen''). Embedded wh-questions (''ik snap niet wat je nou ...'') are nou.pressing_question.'
+    cues: nou net, nou juist, was ... nou maar
+    english: precisely / just
+    confidence: medium
+    why_unsure: ''
+    reviewed: true
+    review_note: 'KEEP & SHARPEN: Keep as a distinct declarative category for focal/pointing ''nou'' (''dat is nou net/juist/precies/typisch/jammer'')
+      and wish-intensifying ''nou maar'' (''was je nou maar...''). Move embedded wh-questions (''ik snap niet wat je nou...'')
+      to nou.pressing_question.'
+  - id: nou.now_temporal
+    kind: adverb
+    label: Now (colloquial nu)
+    description: 'Colloquial ''nu'': at this moment, as things stand.'
+    cues: sentence-initial Nou with verb-second inversion ('Nou zijn we ...', 'Nou ga ik ...'); tot nou toe; vanaf nou; ik
+      ga nou weg. Without inversion ('Nou, ik ga ...') it is nou.well_opener
+    english: now
+    confidence: medium
+    why_unsure: ''
+    reviewed: true
+    review_note: 'KEEP & SHARPEN CUES: Valid colloquial adverb (''nu''). Reliable syntactic cue: sentence-initial ''Nou''
+      WITH V2 verb inversion (''Nou zijn we...'', ''Nou ga ik...'') is temporal; without inversion (''Nou, ik ga...'') is
+      nou.well_opener. Replace borderline ''ben je nou al ...'' cue with ''tot nou toe'', ''vanaf nou'', ''ik ga nou weg''.'
+  - id: nou.other
+    kind: not_particle
+    label: Other / unclear
+    description: Fixed expression, fragment, or a use that fits none of the functions above.
+    cues: ''
+    english: ''
+    confidence: high
+    why_unsure: ''
+    reviewed: true
+hoor:
+  summary: 'Sentence-final ''hoor'' adds friendliness or insistence: reassures, warns or gently contradicts. Otherwise it
+    is just the verb horen.'
+  functions:
+  - id: hoor.assert_reassure
+    kind: particle
+    label: Friendly assertion / reassurance / pushing back
+    description: 'Default for warm assertions, offers, reassurances (including negative ones: ''niet nodig hoor'', ''geeft
+      niet hoor''), announcements and admiration (''Nou, jij durft hoor!''). Also covers gently defending oneself or correcting
+      a mistaken assumption or accusation (''Het is niet mijn schuld, hoor'', ''Het regent niet hoor''). Final ''hoor'' has
+      one core meaning: take note, I mean it personally.'
+    cues: 'sentence-final hoor, often after a comma: offers, reassurance, mild emphatic statements, announcements; self-defence
+      or correction of an assumption or accusation'
+    english: you know / I assure you / don't worry
+    confidence: medium
+    why_unsure: Merged from assert_reassure + protest_correct after review (too few protest examples to keep separate).
+    reviewed: true
+    review_note: 'KEEP & SHARPEN (OR CONSIDER 2-WAY MERGE): Final ''hoor'' has one core Dutch meaning (''take note, I mean
+      it personally''); the 3-way split classifies the host speech act. Make assert_reassure the default for warm assertions,
+      offers, reassurances (including negative reassurances like ''niet nodig hoor'', ''geeft niet hoor''), announcements,
+      and admiration (''Nou, jij durft hoor!''). For ML training, consider merging protest_correct (only 2 train, 0 test rows)
+      into assert_reassure.'
+  - id: hoor.warn_remind
+    kind: particle
+    label: Warning / insistent reminder
+    description: 'Action-oriented: warnings, prohibitions, conditional consequences (''als ... dan ... hoor''), insistent
+      reminders (''vertel het niemand hoor'') and alerts that prompt action (''het stoplicht sprong op groen hoor''). Playful
+      or general statements of fact are assert_reassure.'
+    cues: als je ..., dan ... hoor; vertel het niemand hoor
+    english: mind you / remember
+    confidence: medium
+    why_unsure: ''
+    reviewed: true
+    review_note: 'KEEP & SHARPEN: Restrict to action-oriented warnings, prohibitions, conditional consequences (''als ...
+      dan ... hoor''), insistent reminders (''vertel het niemand hoor''), and alerts prompting action (''het stoplicht sprong
+      op groen hoor''). Exclude playful/general statements of fact (''Meisje moet slapen, hoor'' -> assert_reassure).'
+  - id: hoor.verb
+    kind: not_particle
+    label: The verb horen (hear / ought / belong)
+    description: 'Not a particle: ''hoor'' is a form of the verb horen.'
+    cues: ik hoor, hoor eens, ik hoor bij, ik hoor te
+    english: hear / ought to
+    confidence: high
+    why_unsure: ''
+    reviewed: true
+    review_note: 'FIX CUES: Replace ''hoort bij'' (wrong inflection) with ''ik hoor bij / hoor te''.'
+  - id: hoor.other
+    kind: not_particle
+    label: Other / unclear
+    description: Fixed expression, fragment, or a use that fits none of the functions above.
+    cues: ''
+    english: ''
+    confidence: high
+    why_unsure: ''
+    reviewed: true
+gewoon:
+  summary: '''Just'', ''simply'': plays something down as simple, or insists that something is plainly so.'
+  functions:
+  - id: gewoon.just_simply
+    kind: particle
+    label: Just / simply (no fuss)
+    description: 'Minimizing, uncomplicated ''gewoon'': downplays or removes the fuss. Covers imperatives and suggestions
+      (''doe gewoon'', ''laten we maar gewoon''), restrictive statements (''ik wil gewoon'', ''gewoon vrienden'', ''gewoon
+      een woordspeling'') and matter-of-fact states (''hij staat er gewoon''). Substitution test: just / only / simply (no
+      fuss).'
+    cues: doe gewoon, ik wil gewoon, ik wou je gewoon zeggen, gewoon vrienden
+    english: just / simply
+    confidence: high
+    why_unsure: ''
+    reviewed: true
+    review_note: 'SHARPEN BOUNDARY: Minimizing / uncomplicated ''gewoon'' (pragmatic direction = downplay or remove fuss).
+      Covers imperatives/suggestions (''doe gewoon'', ''laten we maar gewoon''), restrictive/minimizing statements (''ik wil
+      gewoon'', ''gewoon vrienden'', ''gewoon een woordspeling''), and matter-of-fact states (''hij staat er gewoon''). Substitution
+      test: ''just / only / simply (no fuss)''.'
+  - id: gewoon.plainly_really
+    kind: particle
+    label: Plainly / really (emphatic)
+    description: 'Intensifying, blunt-reality ''gewoon'': the speaker insists. Covers strong judgments (''gewoon de max'',
+      ''gewoon niet goed genoeg'', ''gewoon een klucht'', ''gewoon lawaai'') and blunt persistence against expectation (''de
+      repressie gaat gewoon door''). Substitution test: plainly / downright / flat-out (where ''only/merely'' fails).'
+    cues: is gewoon + noun/adjective; strong judgments
+    english: simply / plain / really / just
+    confidence: medium
+    why_unsure: ''
+    reviewed: true
+    review_note: 'KEEP & SHARPEN BOUNDARY: Intensifying / blunt-reality ''gewoon'' (pragmatic direction = insist). Covers
+      strong evaluative judgments (''is gewoon'' + strong positive/negative predicate: ''gewoon de max'', ''gewoon niet goed
+      genoeg'', ''gewoon een klucht'', ''gewoon lawaai'') and blunt persistence countering expectation (''Integendeel, de
+      repressie gaat gewoon door''). Substitution test: ''plainly / downright / flat-out'' (where ''only/merely'' fails).'
+  - id: gewoon.ordinary
+    kind: not_particle
+    label: Ordinary / usual (adjective)
+    description: 'The adjective: ordinary, normal, usual; also ''gewoon zijn te'' = to be used to.'
+    cues: een gewoon mens, heel gewoon, gewoon om te
+    english: ordinary / usual
+    confidence: high
+    why_unsure: ''
+    reviewed: true
+  - id: gewoon.other
+    kind: not_particle
+    label: Other / unclear
+    description: Fixed expression, fragment, or a use that fits none of the functions above.
+    cues: ''
+    english: ''
+    confidence: high
+    why_unsure: ''
+    reviewed: true
+eigenlijk:
+  summary: '''Actually'': reveals the real situation or a softer truth, or turns a question into an ''anyway'' question.'
+  functions:
+  - id: eigenlijk.reveal
+    kind: particle
+    label: Actually (revealing the real situation)
+    description: Points to what is really true, often against appearances or expectation, or gently corrects an assumption.
+    cues: 'in statements: dat is eigenlijk ..., eigenlijk heb ik ... nooit ...'
+    english: actually / in fact / as a matter of fact
+    confidence: high
+    why_unsure: ''
+    reviewed: true
+  - id: eigenlijk.question_anyway
+    kind: particle
+    label: Anyway (in questions)
+    description: 'In questions: ''anyway / in fact''; asks the thing that should have been asked, often with mild challenge
+      or a topic shift.'
+    cues: wie/wat/hoe ... eigenlijk?
+    english: anyway / actually / by the way
+    confidence: high
+    why_unsure: ''
+    reviewed: true
+  - id: eigenlijk.hedge
+    kind: particle
+    label: Hedge ('not really', 'ideally')
+    description: 'Softens or tones down a refusal, lack or obligation: ''not really'' in ''ik hoef eigenlijk niet'', ''we
+      weten eigenlijk niks''; ''strictly speaking / ideally ... but'' in ''eigenlijk zou ik ... moeten, maar''. Boundary with
+      reveal: reveal corrects a false assumption or discloses a candid truth (''heeft dat eigenlijk niet alleen gedaan'',
+      ''eigenlijk heb ik je nooit gemogen''). Hedge fits gradable or quantifiable negatives (''not really any / much''); a
+      binary fact (''Ik heb eigenlijk geen pistool'') discloses the actual state of affairs and is reveal.'
+    cues: ik hoef eigenlijk niet, eigenlijk zou ik ... moeten
+    english: not really / to be honest / ideally
+    confidence: medium
+    why_unsure: ''
+    reviewed: true
+    review_note: 'KEEP & SHARPEN BOUNDARY: Separate from reveal in negative sentences by pragmatic function: hedge = softening/toning
+      down a refusal, lack, or obligation (''not really'' in ''ik hoef eigenlijk niet'', ''we weten eigenlijk niks''; ''strictly
+      speaking / ideally ... but'' in ''eigenlijk zou ik ... moeten, maar''); reveal = correcting a false assumption or disclosing
+      a candid truth (''in fact / contrary to appearances'' in ''heeft dat eigenlijk niet alleen gedaan'', ''eigenlijk heb
+      ik je nooit gemogen'').'
+  - id: eigenlijk.other
+    kind: not_particle
+    label: Other / unclear
+    description: Fixed expression, fragment, or a use that fits none of the functions above.
+    cues: ''
+    english: ''
+    confidence: high
+    why_unsure: ''
+    reviewed: true
+hè:
+  summary: 'Tag-question ''hè?'': invites the listener to agree. Also an interjection (huh? / phew).'
+  functions:
+  - id: hè.tag_agree
+    kind: particle
+    label: 'Tag: seeking agreement'
+    description: At the end of a statement, invites agreement or confirmation, like 'isn't it?', 'don't you?'. Sentence-final
+      'hè' also attaches to friendly reminders and imperatives ('Doe voorzichtig, hè!').
+    cues: ', hè? at the end of a statement'
+    english: isn't it? / right? / don't you?
+    confidence: high
+    why_unsure: ''
+    reviewed: true
+    review_note: 'MINOR NOTE: Solid. For future data, note that sentence-final ''hè'' also attaches to friendly reminders/imperatives
+      (''Doe voorzichtig, hè!'').'
+  - id: hè.huh_what
+    kind: particle
+    label: Huh? / what? (surprise or request to repeat)
+    description: 'Standalone interjection with high rising pitch: confusion, surprise, or asking to repeat (''Hè? / Hè?!'').
+      Punctuation and position separate it from relief_annoyance.'
+    cues: Hè? as a separate utterance
+    english: huh? / what?
+    confidence: medium
+    why_unsure: ''
+    reviewed: true
+    review_note: 'KEEP SEPARATE FROM relief_annoyance: Distinct Dutch interjection — high rising pitch, standalone question
+      (''Hè? / Hè?!'') expressing confusion, surprise, or asking to repeat. Punctuation/position cleanly separates it from
+      relief_annoyance.'
+  - id: hè.relief_annoyance
+    kind: particle
+    label: Relief / annoyance (hè, hè!)
+    description: 'Falling, sighing sentence-initial interjection, not a question: relief or annoyance (''Hè, lekker!'', ''Hè
+      hè!'', ''Hè bah!'', ''Hè, wat vervelend!'').'
+    cues: Hè, ...; hè hè
+    english: phew / ugh
+    confidence: medium
+    why_unsure: No gold coverage yet; harvest dialogue examples before relying on it.
+    reviewed: true
+    review_note: 'KEEP IN INVENTORY (0 GOLD COVERAGE): Distinct falling/sighing sentence-initial interjection (''Hè, lekker!'',
+      ''Hè hè!'', ''Hè bah!'', ''Hè, wat vervelend!''), not a question. Currently has 0 rows in gold.csv; harvest spoken/dialogue
+      examples before training/evaluating a classifier.'
+  - id: hè.other
+    kind: not_particle
+    label: Other / unclear
+    description: Fixed expression, fragment, or a use that fits none of the functions above.
+    cues: ''
+    english: ''
+    confidence: high
+    why_unsure: ''
+    reviewed: true

@@ -1,0 +1,298 @@
+- id: even-1
+  a: Kun je de deur dichtdoen?
+  b: Kun je de deur even dichtdoen?
+  confidence: high
+  why_unsure: ''
+  questions:
+  - q: Which version makes the request sound light, as if it costs almost no effort?
+    answer: b
+    function: even.softener
+    explanation: '''even'' presents the request as small and casual: could you just close the door.'
+- id: even-2
+  a: Ik wacht.
+  b: Ik wacht even.
+  confidence: medium
+  why_unsure: '''Ik wacht'' alone can also mean ''I''m waiting (now)''.'
+  questions:
+  - q: Which version says the waiting will only be brief?
+    answer: b
+    function: even.short_time
+    explanation: '''even'' here is the temporal adverb: for a short while.'
+- id: eens-1
+  a: Vertel me over je weekend.
+  b: Vertel me eens over je weekend.
+  confidence: high
+  why_unsure: ''
+  questions:
+  - q: Which version sounds like a friendly invitation rather than a bare command?
+    answer: b
+    function: eens.invite_soften
+    explanation: '''eens'' turns the command into a casual invitation: go on, tell me.'
+- id: eens-2
+  a: Schiet op!
+  b: Schiet toch eens op!
+  confidence: high
+  why_unsure: ''
+  questions:
+  - q: 'Which version shows impatience: ''come on, hurry up already''?'
+    answer: b
+    function: eens.impatient
+    explanation: '''toch eens'' adds impatience: the listener should have done this long ago.'
+- id: maar-1
+  a: Ik heb twee euro.
+  b: Ik heb maar twee euro.
+  confidence: high
+  why_unsure: ''
+  questions:
+  - q: Which version stresses that two euros is very little?
+    answer: b
+    function: maar.only_small
+    explanation: '''maar'' + number = only: it makes the amount small.'
+- id: maar-2
+  a: Neem een koekje.
+  b: Neem maar een koekje.
+  confidence: high
+  why_unsure: ''
+  questions:
+  - q: 'Which version is an encouraging offer: ''go ahead, take one''?'
+    answer: b
+    function: maar.go_ahead
+    explanation: '''maar'' with an imperative gives permission or encouragement.'
+- id: toch-1
+  a: Dat is niet eerlijk.
+  b: Dat is toch niet eerlijk?
+  confidence: high
+  why_unsure: ''
+  questions:
+  - q: Which version protests, as if the speaker can't accept it?
+    answer: b
+    function: toch.surely_obvious
+    explanation: '''toch'' appeals to what should be obvious: surely that''s not fair.'
+- id: toch-2
+  a: Hij komt vanavond.
+  b: Hij komt vanavond, toch?
+  confidence: high
+  why_unsure: ''
+  questions:
+  - q: Which version asks the listener to confirm?
+    answer: b
+    function: toch.confirm_tag
+    explanation: A tag 'toch?' seeks confirmation of what the speaker assumes.
+- id: wel-1
+  a: Ik heb het gedaan.
+  b: Ik heb het wél gedaan.
+  confidence: medium
+  why_unsure: Stress is shown by the accent; in plain text 'wel' is ambiguous.
+  questions:
+  - q: 'Which version pushes back against a doubt: ''I DID do it''?'
+    answer: b
+    function: wel.contrast
+    explanation: Stressed 'wél' affirms against an expectation of the opposite.
+- id: wel-2
+  a: Dat komt goed.
+  b: Dat komt wel goed.
+  confidence: high
+  why_unsure: ''
+  questions:
+  - q: Which version sounds more reassuring, 'it'll be fine'?
+    answer: b
+    function: wel.reassure_suppose
+    explanation: 'Unstressed ''wel'' adds calm confidence: don''t worry.'
+- id: nou-1
+  a: Wat is dat?
+  b: Wat is dat nou?
+  confidence: high
+  why_unsure: ''
+  questions:
+  - q: Which version sounds exasperated?
+    answer: b
+    function: nou.pressing_question
+    explanation: '''nou'' makes the question pressing or exasperated: what on earth is that?'
+- id: nou-2
+  a: Doe niet zo vervelend!
+  b: Doe nou niet zo vervelend!
+  confidence: high
+  why_unsure: ''
+  questions:
+  - q: Which version sounds like 'come on, stop it'?
+    answer: b
+    function: nou.impatient
+    explanation: '''nou'' in an imperative urges or pleads.'
+- id: hoor-1
+  a: Ik kom morgen.
+  b: Ik kom morgen, hoor.
+  confidence: high
+  why_unsure: ''
+  questions:
+  - q: 'Which version reassures or insists in a friendly way: ''I''ll be there, you know''?'
+    answer: b
+    function: hoor.assert_reassure
+    explanation: 'Final ''hoor'' says: take note, I mean it.'
+- id: hoor-2
+  a: Het is niet erg.
+  b: Het is niet erg, hoor.
+  confidence: high
+  why_unsure: ''
+  questions:
+  - q: Which version reassures the listener?
+    answer: b
+    function: hoor.assert_reassure
+    explanation: '''hoor'' turns a plain statement into a warm reassurance.'
+- id: gewoon-1
+  a: Vraag het hem.
+  b: Vraag het hem gewoon.
+  confidence: high
+  why_unsure: ''
+  questions:
+  - q: Which version says 'just ask him, it's simple'?
+    answer: b
+    function: gewoon.just_simply
+    explanation: '''gewoon'' removes the fuss: just do it.'
+- id: gewoon-2
+  a: Dat is niet goed genoeg!
+  b: Dat is gewoon niet goed genoeg!
+  confidence: high
+  why_unsure: ''
+  questions:
+  - q: Which version is blunter, insisting flat-out?
+    answer: b
+    function: gewoon.plainly_really
+    explanation: '''gewoon'' intensifies: plainly, simply not good enough.'
+- id: eigenlijk-1
+  a: Ik wil niet gaan.
+  b: Ik wil eigenlijk niet gaan.
+  confidence: high
+  why_unsure: ''
+  questions:
+  - q: Which version softens the refusal ('not really')?
+    answer: b
+    function: eigenlijk.hedge
+    explanation: '''eigenlijk'' tones the refusal down.'
+- id: eigenlijk-2
+  a: Hoe oud ben je?
+  b: Hoe oud ben je eigenlijk?
+  confidence: high
+  why_unsure: ''
+  questions:
+  - q: Which version adds 'anyway' curiosity, as if it should have been asked earlier?
+    answer: b
+    function: eigenlijk.question_anyway
+    explanation: '''eigenlijk'' in a question: how old are you, anyway?'
+- id: he-1
+  a: Het is mooi weer.
+  b: Het is mooi weer, hè?
+  confidence: high
+  why_unsure: ''
+  questions:
+  - q: Which version invites the listener to agree?
+    answer: b
+    function: hè.tag_agree
+    explanation: 'Tag ''hè?'' asks for agreement: isn''t it nice weather.'
+- id: he-2
+  a: Doe voorzichtig!
+  b: Doe voorzichtig, hè!
+  confidence: medium
+  why_unsure: Friendly-reminder use is less common in my data.
+  questions:
+  - q: Which version adds a friendly reminder?
+    answer: b
+    function: hè.tag_agree
+    explanation: '''hè'' on an imperative makes it a friendly reminder: mind you''re careful.'
+- id: cross-maar-toch
+  a: Ga maar naar huis.
+  b: Ga toch naar huis.
+  confidence: medium
+  why_unsure: '''Ga toch naar huis'' is natural, but the contrast depends on intonation.'
+  questions:
+  - q: Which one gives permission or encouragement ('go ahead')?
+    answer: a
+    function: maar.go_ahead
+    explanation: '''maar'' is hearer-directed permission.'
+  - q: Which one urges the listener, with a hint of impatience?
+    answer: b
+    function: toch.urge
+    explanation: '''toch'' in an imperative urges or reproaches.'
+- id: cross-toch-wel
+  a: Hij komt toch?
+  b: Hij komt wel.
+  confidence: high
+  why_unsure: ''
+  questions:
+  - q: Which one asks for confirmation?
+    answer: a
+    function: toch.confirm_tag
+    explanation: '''toch'' inside a question seeks confirmation.'
+  - q: Which one reassures that he will come?
+    answer: b
+    function: wel.reassure_suppose
+    explanation: 'Unstressed ''wel'' adds confidence: he''ll come, don''t worry.'
+- id: cross-eigenlijk-gewoon
+  a: Ik wil eigenlijk niet.
+  b: Ik wil gewoon niet.
+  confidence: medium
+  why_unsure: '''gewoon niet'' could also be read as emphatic.'
+  questions:
+  - q: Which one softens the refusal ('not really')?
+    answer: a
+    function: eigenlijk.hedge
+    explanation: '''eigenlijk'' tones it down.'
+  - q: 'Which one gives no further reason: ''I just don''t want to''?'
+    answer: b
+    function: gewoon.just_simply
+    explanation: '''gewoon'' removes any complication: just so.'
+- id: cross-nou-eigenlijk
+  a: Wat is dat nou?
+  b: Wat is dat eigenlijk?
+  confidence: high
+  why_unsure: ''
+  questions:
+  - q: Which one sounds exasperated?
+    answer: a
+    function: nou.pressing_question
+    explanation: '''nou'' makes the question pressing.'
+  - q: 'Which one is curious: ''what is that, actually?'''
+    answer: b
+    function: eigenlijk.question_anyway
+    explanation: '''eigenlijk'' adds ''anyway / actually''.'
+- id: cross-even-nou
+  a: Kom even hier.
+  b: Kom nou hier.
+  confidence: medium
+  why_unsure: '''Kom nou hier'' is a bit unusual without a following clause.'
+  questions:
+  - q: Which one is a light, casual request?
+    answer: a
+    function: even.softener
+    explanation: '''even'' makes the request small.'
+  - q: 'Which one sounds impatient: ''come on, over here''?'
+    answer: b
+    function: nou.impatient
+    explanation: '''nou'' in an imperative urges.'
+- id: cross-hoor-he
+  a: Dat is lekker, hoor.
+  b: Dat is lekker, hè?
+  confidence: high
+  why_unsure: ''
+  questions:
+  - q: Which one asserts something warmly ('I'm telling you')?
+    answer: a
+    function: hoor.assert_reassure
+    explanation: Final 'hoor' = take note, I mean it.
+  - q: Which one asks the listener to agree?
+    answer: b
+    function: hè.tag_agree
+    explanation: Tag 'hè?' seeks agreement.
+- id: cross-eens-maar
+  a: Probeer het eens.
+  b: Probeer het maar.
+  confidence: medium
+  why_unsure: Very close in meaning; context decides.
+  questions:
+  - q: 'Which one invites the listener to try something small: ''why not try it once''?'
+    answer: a
+    function: eens.invite_soften
+    explanation: '''eens'' = a casual one-off invitation.'
+  - q: 'Which one gives permission: ''go ahead and try''?'
+    answer: b
+    function: maar.go_ahead
+    explanation: '''maar'' = permission or encouragement.'

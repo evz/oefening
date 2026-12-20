@@ -1,0 +1,324 @@
+- id: deur
+  confidence: high
+  why_unsure: ''
+  variants:
+  - id: none
+    text: Doe de deur dicht.
+    gloss: a plain command
+  - id: even
+    text: Doe de deur even dicht.
+    gloss: a light, casual request
+    function: even.softener
+  - id: maar
+    text: Doe de deur maar dicht.
+    gloss: go ahead and close it
+    function: maar.go_ahead
+  - id: nou
+    text: Doe nou de deur dicht!
+    gloss: come on, close it
+    function: nou.impatient
+  questions:
+  - q: Which version is a light, casual request?
+    answer: even
+    explanation: '''even'' makes the request small: just close the door.'
+  - q: 'Which version gives the go-ahead: ''fine, close it''?'
+    answer: maar
+    explanation: '''maar'' lets or encourages the listener to do it.'
+  - q: 'Which version sounds impatient: ''come on, close the door''?'
+    answer: nou
+    explanation: '''nou'' in an imperative urges the listener.'
+- id: weer
+  confidence: high
+  why_unsure: ''
+  variants:
+  - id: none
+    text: Het is mooi weer.
+    gloss: a plain statement
+  - id: he
+    text: Het is mooi weer, hè?
+    gloss: invites the listener to agree
+    function: hè.tag_agree
+  - id: hoor
+    text: Het is mooi weer, hoor.
+    gloss: 'a warm assertion: ''I''m telling you'''
+    function: hoor.assert_reassure
+  - id: eigenlijk
+    text: Het is eigenlijk mooi weer.
+    gloss: points out the real situation, against what was assumed
+    function: eigenlijk.reveal
+  questions:
+  - q: Which version invites the listener to agree?
+    answer: he
+    explanation: Tag 'hè?' asks for agreement.
+  - q: Which version is a warm, friendly assertion ('I'm telling you')?
+    answer: hoor
+    explanation: 'Final ''hoor'': take note, I mean it.'
+  - q: Which version points out the real situation, against what was assumed?
+    answer: eigenlijk
+    explanation: '''eigenlijk'' = actually / in fact.'
+- id: gaan
+  confidence: high
+  why_unsure: ''
+  variants:
+  - id: none
+    text: Ik wil niet gaan.
+    gloss: a plain refusal
+  - id: eigenlijk
+    text: Ik wil eigenlijk niet gaan.
+    gloss: 'a softened refusal: not really'
+    function: eigenlijk.hedge
+  - id: gewoon
+    text: Ik wil gewoon niet gaan.
+    gloss: 'no particular reason: I just don''t want to'
+    function: gewoon.just_simply
+  - id: hoor
+    text: Ik wil niet gaan, hoor.
+    gloss: 'friendly but firm: take note'
+    function: hoor.assert_reassure
+  questions:
+  - q: Which version softens the refusal ('not really')?
+    answer: eigenlijk
+    explanation: '''eigenlijk'' tones the refusal down.'
+  - q: 'Which version gives no further reason: ''I just don''t want to''?'
+    answer: gewoon
+    explanation: '''gewoon'' removes any complication: simply so.'
+  - q: Which version is friendly but firm, 'mind you, I'm not going'?
+    answer: hoor
+    explanation: 'Final ''hoor'' says: take note, I mean it.'
+- id: wat
+  confidence: high
+  why_unsure: ''
+  variants:
+  - id: none
+    text: Wat is dat?
+    gloss: a plain question
+  - id: nou
+    text: Wat is dat nou?
+    gloss: 'exasperated: what on earth is that?'
+    function: nou.pressing_question
+  - id: eigenlijk
+    text: Wat is dat eigenlijk?
+    gloss: 'curious: what is that, anyway?'
+    function: eigenlijk.question_anyway
+  questions:
+  - q: Which version sounds exasperated?
+    answer: nou
+    explanation: '''nou'' makes the question pressing or exasperated.'
+  - q: 'Which version is curious: ''what is that, actually?'''
+    answer: eigenlijk
+    explanation: '''eigenlijk'' adds ''anyway / actually''.'
+- id: later
+  confidence: medium
+  why_unsure: The maar and gewoon readings depend on context and intonation.
+  variants:
+  - id: none
+    text: Ik doe het later.
+    gloss: a plain statement
+  - id: wel
+    text: Ik doe het later wel.
+    gloss: I'll take care of it, don't worry
+    function: wel.reassure_suppose
+  - id: maar
+    text: Ik doe het later maar.
+    gloss: well, then I'll just do it later (settling)
+    function: maar.resigned
+  - id: gewoon
+    text: Ik doe het later gewoon.
+    gloss: I'll simply do it later, no fuss
+    function: gewoon.just_simply
+  questions:
+  - q: 'Which version reassures: ''I''ll take care of it, don''t worry''?'
+    answer: wel
+    explanation: Unstressed 'wel' adds calm confidence.
+  - q: 'Which version settles for a second-best: ''well, then I''ll do it later''?'
+    answer: maar
+    explanation: '''maar'' marks the speaker''s acceptance.'
+  - q: Which version says 'I'll simply do it later, no fuss'?
+    answer: gewoon
+    explanation: '''gewoon'' removes the fuss.'
+- id: huis
+  confidence: medium
+  why_unsure: The contrast depends on intonation.
+  variants:
+  - id: none
+    text: Ga naar huis.
+    gloss: a plain command
+  - id: maar
+    text: Ga maar naar huis.
+    gloss: 'permission: you may go home'
+    function: maar.go_ahead
+  - id: toch
+    text: Ga toch naar huis!
+    gloss: urging, with a hint of impatience
+    function: toch.urge
+  questions:
+  - q: Which version gives permission, 'you may go home'?
+    answer: maar
+    explanation: '''maar'' is hearer-directed permission.'
+  - q: Which version urges the listener, with a hint of impatience?
+    answer: toch
+    explanation: '''toch'' in an imperative urges or reproaches.'
+- id: eerlijk
+  confidence: medium
+  why_unsure: The eigenlijk version could also be read as a hedge.
+  variants:
+  - id: none
+    text: Dat is niet eerlijk.
+    gloss: a plain statement
+  - id: toch
+    text: Dat is toch niet eerlijk!
+    gloss: 'protest: surely that''s not fair'
+    function: toch.surely_obvious
+  - id: gewoon
+    text: Dat is gewoon niet eerlijk!
+    gloss: 'blunt: flat-out not fair'
+    function: gewoon.plainly_really
+  - id: eigenlijk
+    text: Dat is eigenlijk niet eerlijk.
+    gloss: 'a candid, mild admission: actually it isn''t fair'
+    function: eigenlijk.reveal
+  questions:
+  - q: Which version protests, as if the speaker can't accept it?
+    answer: toch
+    explanation: '''toch'' appeals to what should be obvious.'
+  - q: Which version is blunt and insists flat-out?
+    answer: gewoon
+    explanation: '''gewoon'' intensifies: plainly not fair.'
+  - q: Which version mildly admits what the speaker really thinks?
+    answer: eigenlijk
+    explanation: '''eigenlijk'' reveals the real view, gently.'
+- id: komen
+  confidence: high
+  why_unsure: ''
+  variants:
+  - id: none
+    text: Hij komt vanavond.
+    gloss: a plain statement
+  - id: toch
+    text: Hij komt vanavond, toch?
+    gloss: asks the listener to confirm
+    function: toch.confirm_tag
+  - id: wel
+    text: Hij komt vanavond wel.
+    gloss: he'll come, don't worry
+    function: wel.reassure_suppose
+  questions:
+  - q: Which version asks the listener to confirm?
+    answer: toch
+    explanation: A tag 'toch?' seeks confirmation.
+  - q: Which version reassures that he will come?
+    answer: wel
+    explanation: 'Unstressed ''wel'': he''ll come, no need to worry.'
+- id: proberen
+  confidence: medium
+  why_unsure: These three are close in meaning; context decides.
+  variants:
+  - id: none
+    text: Probeer het.
+    gloss: a plain command
+  - id: eens
+    text: Probeer het eens.
+    gloss: 'why not try it once: a friendly invitation'
+    function: eens.invite_soften
+  - id: maar
+    text: Probeer het maar.
+    gloss: go ahead and try, if you dare
+    function: maar.go_ahead
+  - id: gewoon
+    text: Probeer het gewoon.
+    gloss: just try, it's simple
+    function: gewoon.just_simply
+  questions:
+  - q: 'Which version is a friendly invitation: ''why not try it once''?'
+    answer: eens
+    explanation: '''eens'' makes it a small one-off to try.'
+  - q: 'Which version gives the go-ahead, even as a challenge: ''go ahead and try''?'
+    answer: maar
+    explanation: '''maar'' is permission or challenge.'
+  - q: Which version says 'just try it, it's easy'?
+    answer: gewoon
+    explanation: '''gewoon'' downplays the effort.'
+- id: wachten
+  confidence: medium
+  why_unsure: '''Wacht maar'' as a threat is idiomatic.'
+  variants:
+  - id: none
+    text: Wacht.
+    gloss: a plain command
+  - id: even
+    text: Wacht even.
+    gloss: wait a moment (light request)
+    function: even.softener
+  - id: maar
+    text: Wacht maar!
+    gloss: 'a warning: just you wait'
+    function: maar.go_ahead
+  questions:
+  - q: Which version is a light request to wait a moment?
+    answer: even
+    explanation: '''even'' keeps the request small.'
+  - q: 'Which version is a warning or challenge: ''just you wait''?'
+    answer: maar
+    explanation: '''Wacht maar!'' uses ''maar'' as a challenge.'
+- id: lekker
+  confidence: medium
+  why_unsure: Several close nuances; wel and gewoon depend on stress.
+  variants:
+  - id: none
+    text: Dat is lekker.
+    gloss: a plain statement
+  - id: wel
+    text: Dat is wel lekker.
+    gloss: 'quite nice: a moderate affirmation'
+    function: wel.moderate_concession
+  - id: gewoon
+    text: Dat is gewoon lekker!
+    gloss: 'emphatic: simply delicious'
+    function: gewoon.plainly_really
+  - id: hoor
+    text: Dat is lekker, hoor.
+    gloss: 'a warm assertion: I''m telling you'
+    function: hoor.assert_reassure
+  - id: he
+    text: Dat is lekker, hè?
+    gloss: invites the listener to agree
+    function: hè.tag_agree
+  questions:
+  - q: Which version invites the listener to agree?
+    answer: he
+    explanation: Tag 'hè?' asks for agreement.
+  - q: 'Which version is a warm assertion: ''I''m telling you, it''s good''?'
+    answer: hoor
+    explanation: 'Final ''hoor'': take note.'
+  - q: 'Which version is emphatic: ''it is simply delicious''?'
+    answer: gewoon
+    explanation: '''gewoon'' intensifies the judgment.'
+  - q: 'Which version is moderate: ''it is quite nice''?'
+    answer: wel
+    explanation: Unstressed 'wel' moderates the claim.
+- id: praten
+  confidence: medium
+  why_unsure: even and eens are close here.
+  variants:
+  - id: none
+    text: Laten we praten.
+    gloss: a plain suggestion
+  - id: even
+    text: Laten we even praten.
+    gloss: let's have a quick chat
+    function: even.softener
+  - id: eens
+    text: Laten we eens praten.
+    gloss: let's talk (for a change / about this)
+    function: eens.invite_soften
+  - id: maar
+    text: Laten we maar praten.
+    gloss: well, then let's talk (settling for it)
+    function: maar.resigned
+  questions:
+  - q: 'Which version settles for talking: ''well, then let''s talk''?'
+    answer: maar
+    explanation: '''maar'' marks the speaker''s acceptance.'
+  - q: Which version suggests only a quick chat?
+    answer: even
+    explanation: '''even'' keeps it small and brief.'
