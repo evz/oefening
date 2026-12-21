@@ -21,6 +21,7 @@ import build_vocab as bv  # noqa: E402
 
 OUT = bv.ROOT / "public" / "data" / "separable.json"
 PER_KIND = 2
+MAX_INFINITIVE = 1  # "attached" sentences that only need the infinitive give the least practice: at most one per verb, last
 AUX = {"heb", "hebt", "heeft", "hebben", "had", "hadden", "ben", "bent", "is", "zijn", "was", "waren", "word", "wordt", "worden", "werd", "werden"}
 TOKEN = re.compile(r"[\w’']+")
 
@@ -141,7 +142,7 @@ def main():
     items = []
     weak = []
     for (vid, kind), cands in sorted(best.items()):
-        cands.sort(key=lambda c: c[0])
+        cands.sort(key=lambda c: (c[4] == "infinitief", c[0]))  # finite subordinate forms before infinitives
         if cands[0][0][0] == 0:  # at least one sentence matches the verb's meaning: drop the doubtful ones
             cands = [c for c in cands if c[0][0] == 0]
         seen = set()
@@ -149,8 +150,11 @@ def main():
             if sid in seen:
                 continue
             seen.add(sid)
-            if len([i for i in items if i["verbId"] == vid and i["kind"] == kind]) >= PER_KIND:
+            mine = [i for i in items if i["verbId"] == vid and i["kind"] == kind]
+            if len(mine) >= PER_KIND:
                 break
+            if hint == "infinitief" and sum(1 for i in mine if i.get("hint") == "infinitief") >= MAX_INFINITIVE:
+                continue
             e = next(eng[b] for b in links[sid] if b in eng)
             spec = by_id[vid]
             if _ >= (1,):

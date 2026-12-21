@@ -325,4 +325,6 @@ phrases:
   zo snel mogelijk: [as soon as possible]
 
 # Tatoeba sentence ids to leave out of the separable-verb gap exercise (wrong sense of a homograph, idioms)
-separable_exclude: [1101554, 11028577, 10743520, 3045906]
+# bad Tatoeba translations, noun/adjective uses of the verb stem (afwas, afspraken, opgeruimd), non-matching or unnatural sentences
+separable_exclude: [1101554, 11028577, 10743520, 3045906,
+  3565174, 9698652, 9818734, 377987, 1496770, 10740470, 10159373, 8261504, 397275, 722738, 8342776, 11526697, 4523963, 11522477]

@@ -1,37 +1,37 @@
 [
  {
-  "id": "sep-aanbieden-attached-3560519",
+  "id": "sep-aanbieden-attached-8434148",
   "verbId": "aanbieden",
   "verb": "aanbieden",
   "en": "to offer",
   "kind": "attached",
   "segments": [
-   "Kan ik u een kopje thee ",
-   "?"
+   "Ze weigerde het voedsel dat ik haar ",
+   "."
   ],
   "answers": [
-   "aanbieden"
+   "aanbood"
   ],
-  "hint": "infinitief",
-  "translation": "May I offer you a cup of tea?",
-  "src": "tatoeba:3560519"
+  "hint": "o.v.t.",
+  "translation": "She refused the food I offered her.",
+  "src": "tatoeba:8434148"
  },
  {
-  "id": "sep-aanbieden-attached-910354",
+  "id": "sep-aanbieden-attached-10652607",
   "verbId": "aanbieden",
   "verb": "aanbieden",
   "en": "to offer",
   "kind": "attached",
   "segments": [
-   "Mag ik u nog een stukje gebak ",
-   "?"
+   "Tom is de enige die ",
+   " te helpen."
   ],
   "answers": [
-   "aanbieden"
+   "aanbood"
   ],
-  "hint": "infinitief",
-  "translation": "Can I offer you another piece of cake?",
-  "src": "tatoeba:910354"
+  "hint": "o.v.t.",
+  "translation": "Tom is the only one who volunteered to help.",
+  "src": "tatoeba:10652607"
  },
  {
   "id": "sep-aanbieden-main-9738820",
@@ -106,23 +106,6 @@
   "src": "tatoeba:8438644"
  },
  {
-  "id": "sep-aandoen-attached-417356",
-  "verbId": "aandoen",
-  "verb": "aandoen",
-  "en": "to turn on",
-  "kind": "attached",
-  "segments": [
-   "Zou u alstublieft het licht willen ",
-   "?"
-  ],
-  "answers": [
-   "aandoen"
-  ],
-  "hint": "infinitief",
-  "translation": "Could you turn the light on, please?",
-  "src": "tatoeba:417356"
- },
- {
   "id": "sep-aandoen-attached-6218968",
   "verbId": "aandoen",
   "verb": "aandoen",
@@ -138,6 +121,23 @@
   "hint": "o.t.t.",
   "translation": "Do you want me to turn on the light?",
   "src": "tatoeba:6218968"
+ },
+ {
+  "id": "sep-aandoen-attached-417356",
+  "verbId": "aandoen",
+  "verb": "aandoen",
+  "en": "to turn on",
+  "kind": "attached",
+  "segments": [
+   "Zou u alstublieft het licht willen ",
+   "?"
+  ],
+  "answers": [
+   "aandoen"
+  ],
+  "hint": "infinitief",
+  "translation": "Could you turn the light on, please?",
+  "src": "tatoeba:417356"
  },
  {
   "id": "sep-aandoen-main-7484243",
@@ -212,23 +212,6 @@
   "src": "tatoeba:10303582"
  },
  {
-  "id": "sep-aankomen-attached-6111969",
-  "verbId": "aankomen",
-  "verb": "aankomen",
-  "en": "to arrive",
-  "kind": "attached",
-  "segments": [
-   "Hij zal vanavond zeker in Hakodate ",
-   "."
-  ],
-  "answers": [
-   "aankomen"
-  ],
-  "hint": "infinitief",
-  "translation": "He will surely arrive at Hakodate tonight.",
-  "src": "tatoeba:6111969"
- },
- {
   "id": "sep-aankomen-attached-6699372",
   "verbId": "aankomen",
   "verb": "aankomen",
@@ -244,6 +227,23 @@
   "hint": "o.t.t.",
   "translation": "I will contact you as soon as I arrive.",
   "src": "tatoeba:6699372"
+ },
+ {
+  "id": "sep-aankomen-attached-10040581",
+  "verbId": "aankomen",
+  "verb": "aankomen",
+  "en": "to arrive",
+  "kind": "attached",
+  "segments": [
+   "Hoelang duurt het voordat de brief ",
+   "?"
+  ],
+  "answers": [
+   "aankomt"
+  ],
+  "hint": "o.t.t.",
+  "translation": "How long will it take for the letter to arrive?",
+  "src": "tatoeba:10040581"
  },
  {
   "id": "sep-aankomen-main-811668",
@@ -335,23 +335,6 @@
   "src": "tatoeba:8230092"
  },
  {
-  "id": "sep-aannemen-attached-3145674",
-  "verbId": "aannemen",
-  "verb": "aannemen",
-  "en": "to assume",
-  "kind": "attached",
-  "segments": [
-   "Ik zal jouw uitnodiging graag ",
-   "."
-  ],
-  "answers": [
-   "aannemen"
-  ],
-  "hint": "infinitief",
-  "translation": "I will be very happy to accept your invitation.",
-  "src": "tatoeba:3145674"
- },
- {
   "id": "sep-aannemen-main-2886299",
   "verbId": "aannemen",
   "verb": "aannemen",
@@ -441,23 +424,6 @@
   "src": "tatoeba:1111273"
  },
  {
-  "id": "sep-aanspreken-attached-7304236",
-  "verbId": "aanspreken",
-  "verb": "aanspreken",
-  "en": "to appeal to",
-  "kind": "attached",
-  "segments": [
-   "Je kunt me zo niet ",
-   "."
-  ],
-  "answers": [
-   "aanspreken"
-  ],
-  "hint": "infinitief",
-  "translation": "You can't address me like that.",
-  "src": "tatoeba:7304236"
- },
- {
   "id": "sep-aanspreken-main-794609",
   "verbId": "aanspreken",
   "verb": "aanspreken",
@@ -494,6 +460,23 @@
   "src": "tatoeba:4225844"
  },
  {
+  "id": "sep-aanzetten-attached-9762983",
+  "verbId": "aanzetten",
+  "verb": "aanzetten",
+  "en": "to turn on",
+  "kind": "attached",
+  "segments": [
+   "Wat zou ",
+   " kunnen geven tot dergelijk gedrag?"
+  ],
+  "answers": [
+   "aanzet"
+  ],
+  "hint": "o.t.t.",
+  "translation": "What could give rise to such behavior?",
+  "src": "tatoeba:9762983"
+ },
+ {
   "id": "sep-aanzetten-attached-2088926",
   "verbId": "aanzetten",
   "verb": "aanzetten",
@@ -509,23 +492,6 @@
   "hint": "infinitief",
   "translation": "Can I turn on the TV?",
   "src": "tatoeba:2088926"
- },
- {
-  "id": "sep-aanzetten-attached-2795369",
-  "verbId": "aanzetten",
-  "verb": "aanzetten",
-  "en": "to turn on",
-  "kind": "attached",
-  "segments": [
-   "Ik kan het niet ",
-   ", omdat de schakelaar kapot is."
-  ],
-  "answers": [
-   "aanzetten"
-  ],
-  "hint": "infinitief",
-  "translation": "I can't turn it on, because the switch is broken.",
-  "src": "tatoeba:2795369"
  },
  {
   "id": "sep-aanzetten-main-4202080",
@@ -759,57 +725,38 @@
   "src": "tatoeba:10788006"
  },
  {
-  "id": "sep-afmaken-attached-10871825",
+  "id": "sep-afmaken-attached-9364121",
   "verbId": "afmaken",
   "verb": "afmaken",
   "en": "to finish",
   "kind": "attached",
   "segments": [
-   "Hij is zijn werk aan het ",
-   "."
+   "Ik hoop dat je met succes ",
+   " waaraan je begonnen bent."
   ],
   "answers": [
-   "afmaken"
-  ],
-  "hint": "infinitief",
-  "translation": "He's finishing his work.",
-  "src": "tatoeba:10871825"
- },
- {
-  "id": "sep-afmaken-attached-13375527",
-  "verbId": "afmaken",
-  "verb": "afmaken",
-  "en": "to finish",
-  "kind": "attached",
-  "segments": [
-   "Kunt u het binnen drie dagen ",
-   "?"
-  ],
-  "answers": [
-   "afmaken"
-  ],
-  "hint": "infinitief",
-  "translation": "Can you finish this in three days?",
-  "src": "tatoeba:13375527"
- },
- {
-  "id": "sep-afmaken-main-3565174",
-  "verbId": "afmaken",
-  "verb": "afmaken",
-  "en": "to finish",
-  "kind": "main",
-  "segments": [
-   "Ik ",
-   " hem ",
-   "."
-  ],
-  "answers": [
-   "maak",
-   "af"
+   "afmaakt"
   ],
   "hint": "o.t.t.",
-  "translation": "I'll kill him.",
-  "src": "tatoeba:3565174"
+  "translation": "I hope you will successfully finish what you started.",
+  "src": "tatoeba:9364121"
+ },
+ {
+  "id": "sep-afmaken-attached-10363046",
+  "verbId": "afmaken",
+  "verb": "afmaken",
+  "en": "to finish",
+  "kind": "attached",
+  "segments": [
+   "Waarom wacht je niet hier terwijl ik ",
+   " waar ik mee bezig ben?"
+  ],
+  "answers": [
+   "afmaak"
+  ],
+  "hint": "o.t.t.",
+  "translation": "Why don't you wait here while I finish what I'm doing?",
+  "src": "tatoeba:10363046"
  },
  {
   "id": "sep-afmaken-main-10734889",
@@ -829,6 +776,25 @@
   "hint": "o.t.t.",
   "translation": "I'm just finishing up the report.",
   "src": "tatoeba:10734889"
+ },
+ {
+  "id": "sep-afmaken-main-11521190",
+  "verbId": "afmaken",
+  "verb": "afmaken",
+  "en": "to finish",
+  "kind": "main",
+  "segments": [
+   "Ik ",
+   " dit later wel ",
+   "."
+  ],
+  "answers": [
+   "maak",
+   "af"
+  ],
+  "hint": "o.t.t.",
+  "translation": "I can finish this later.",
+  "src": "tatoeba:11521190"
  },
  {
   "id": "sep-afmaken-perfect-4639574",
@@ -899,23 +865,6 @@
   "src": "tatoeba:12378319"
  },
  {
-  "id": "sep-afsluiten-attached-13430712",
-  "verbId": "afsluiten",
-  "verb": "afsluiten",
-  "en": "to close off",
-  "kind": "attached",
-  "segments": [
-   "De elektricien moest de stroom in het gebouw ",
-   "."
-  ],
-  "answers": [
-   "afsluiten"
-  ],
-  "hint": "infinitief",
-  "translation": "The electrician was forced to cut off power to the building.",
-  "src": "tatoeba:13430712"
- },
- {
   "id": "sep-afsluiten-main-7447464",
   "verbId": "afsluiten",
   "verb": "afsluiten",
@@ -971,38 +920,38 @@
   "src": "tatoeba:12146686"
  },
  {
-  "id": "sep-afspreken-attached-9698652",
+  "id": "sep-afspreken-attached-10733202",
   "verbId": "afspreken",
   "verb": "afspreken",
   "en": "to make an appointment",
   "kind": "attached",
   "segments": [
-   "Ik kan niet meer met u ",
-   "."
-  ],
-  "answers": [
-   "afspreken"
-  ],
-  "hint": "infinitief",
-  "translation": "I cannot agree with you anymore.",
-  "src": "tatoeba:9698652"
- },
- {
-  "id": "sep-afspreken-attached-9818734",
-  "verbId": "afspreken",
-  "verb": "afspreken",
-  "en": "to make an appointment",
-  "kind": "attached",
-  "segments": [
-   "Ze waren laat voor hun ",
+   "Hij is altijd op tijd voor haar ",
    "."
   ],
   "answers": [
    "afspraken"
   ],
   "hint": "o.v.t.",
-  "translation": "They were late for their appointments.",
-  "src": "tatoeba:9818734"
+  "translation": "He's always on time for her appointments.",
+  "src": "tatoeba:10733202"
+ },
+ {
+  "id": "sep-afspreken-attached-432511",
+  "verbId": "afspreken",
+  "verb": "afspreken",
+  "en": "to make an appointment",
+  "kind": "attached",
+  "segments": [
+   "",
+   " moeten worden gerespecteerd."
+  ],
+  "answers": [
+   "Afspraken"
+  ],
+  "hint": "o.v.t.",
+  "translation": "Agreements must be kept.",
+  "src": "tatoeba:432511"
  },
  {
   "id": "sep-afspreken-main-9683631",
@@ -1060,38 +1009,38 @@
   "src": "tatoeba:8378948"
  },
  {
-  "id": "sep-afwassen-attached-377987",
+  "id": "sep-afwassen-attached-3638108",
   "verbId": "afwassen",
   "verb": "afwassen",
   "en": "to wash up",
   "kind": "attached",
   "segments": [
-   "Na het avondeten deed ik de ",
-   "."
+   "Kun je me helpen met de ",
+   "?"
   ],
   "answers": [
    "afwas"
   ],
   "hint": "o.t.t.",
-  "translation": "I washed the dishes after supper.",
-  "src": "tatoeba:377987"
+  "translation": "Can you help me wash the dishes?",
+  "src": "tatoeba:3638108"
  },
  {
-  "id": "sep-afwassen-attached-1496770",
+  "id": "sep-afwassen-attached-8096045",
   "verbId": "afwassen",
   "verb": "afwassen",
   "en": "to wash up",
   "kind": "attached",
   "segments": [
-   "Ik ben de ",
-   " aan het doen."
+   "Zal ik je helpen bij de ",
+   "?"
   ],
   "answers": [
    "afwas"
   ],
   "hint": "o.t.t.",
-  "translation": "I'm washing the dishes.",
-  "src": "tatoeba:1496770"
+  "translation": "Shall I help you with the washing-up?",
+  "src": "tatoeba:8096045"
  },
  {
   "id": "sep-afwassen-main-7973369",
@@ -1166,21 +1115,21 @@
   "src": "tatoeba:844850"
  },
  {
-  "id": "sep-binnenkomen-attached-2255481",
+  "id": "sep-binnenkomen-attached-10749780",
   "verbId": "binnenkomen",
   "verb": "binnenkomen",
   "en": "to come in",
   "kind": "attached",
   "segments": [
-   "\"Je zou beter ",
-   "\", zei de man."
+   "Klop alsjeblieft eerst aan voor je ",
+   "."
   ],
   "answers": [
-   "binnenkomen"
+   "binnenkomt"
   ],
-  "hint": "infinitief",
-  "translation": "\"You'd better come in,\" the man said.",
-  "src": "tatoeba:2255481"
+  "hint": "o.t.t.",
+  "translation": "Please knock on the door before you enter.",
+  "src": "tatoeba:10749780"
  },
  {
   "id": "sep-binnenkomen-main-6766367",
@@ -1255,6 +1204,23 @@
   "src": "tatoeba:10026233"
  },
  {
+  "id": "sep-doorgaan-attached-10647247",
+  "verbId": "doorgaan",
+  "verb": "doorgaan",
+  "en": "to continue",
+  "kind": "attached",
+  "segments": [
+   "Wil je dat ik ",
+   "?"
+  ],
+  "answers": [
+   "doorga"
+  ],
+  "hint": "o.t.t.",
+  "translation": "Do you want me to continue?",
+  "src": "tatoeba:10647247"
+ },
+ {
   "id": "sep-doorgaan-attached-5965775",
   "verbId": "doorgaan",
   "verb": "doorgaan",
@@ -1270,23 +1236,6 @@
   "hint": "infinitief",
   "translation": "We can't continue doing this.",
   "src": "tatoeba:5965775"
- },
- {
-  "id": "sep-doorgaan-attached-12802827",
-  "verbId": "doorgaan",
-  "verb": "doorgaan",
-  "en": "to continue",
-  "kind": "attached",
-  "segments": [
-   "Je kan zo nog wel even ",
-   "."
-  ],
-  "answers": [
-   "doorgaan"
-  ],
-  "hint": "infinitief",
-  "translation": "You could go on like this for a while.",
-  "src": "tatoeba:12802827"
  },
  {
   "id": "sep-doorgaan-main-2416228",
@@ -1359,23 +1308,6 @@
   "hint": "infinitief",
   "translation": "Would you pass the peas, Tom?",
   "src": "tatoeba:4927458"
- },
- {
-  "id": "sep-doorgeven-attached-10672462",
-  "verbId": "doorgeven",
-  "verb": "doorgeven",
-  "en": "to pass on",
-  "kind": "attached",
-  "segments": [
-   "Wij zullen het ",
-   "."
-  ],
-  "answers": [
-   "doorgeven"
-  ],
-  "hint": "infinitief",
-  "translation": "We'll pass it on.",
-  "src": "tatoeba:10672462"
  },
  {
   "id": "sep-doorgeven-main-8545796",
@@ -1467,23 +1399,6 @@
   "src": "tatoeba:818233"
  },
  {
-  "id": "sep-hardlopen-attached-11522027",
-  "verbId": "hardlopen",
-  "verb": "hardlopen",
-  "en": "to run",
-  "kind": "attached",
-  "segments": [
-   "Ik ga vandaag vijftien kilometer ",
-   "!"
-  ],
-  "answers": [
-   "hardlopen"
-  ],
-  "hint": "infinitief",
-  "translation": "I'm going to run fifteen kilometers today!",
-  "src": "tatoeba:11522027"
- },
- {
   "id": "sep-hardlopen-main-11173318",
   "verbId": "hardlopen",
   "verb": "hardlopen",
@@ -1520,55 +1435,38 @@
   "src": "tatoeba:950852"
  },
  {
-  "id": "sep-inchecken-attached-3128912",
-  "verbId": "inchecken",
-  "verb": "inchecken",
-  "en": "to check in",
-  "kind": "attached",
-  "segments": [
-   "Vanaf hoe laat kunnen we ",
-   "?"
-  ],
-  "answers": [
-   "inchecken"
-  ],
-  "hint": "infinitief",
-  "translation": "What time do you start check-in?",
-  "src": "tatoeba:3128912"
- },
- {
-  "id": "sep-indienen-attached-3351462",
+  "id": "sep-indienen-attached-4436782",
   "verbId": "indienen",
   "verb": "indienen",
   "en": "to submit",
   "kind": "attached",
   "segments": [
-   "Ik zou graag een klacht ",
-   "."
+   "",
+   " het morgen regent, dan ga ik niet."
   ],
   "answers": [
-   "indienen"
+   "Indien"
   ],
-  "hint": "infinitief",
-  "translation": "I would lodge a complaint.",
-  "src": "tatoeba:3351462"
+  "hint": "o.t.t.",
+  "translation": "If it rains tomorrow, I will not be going.",
+  "src": "tatoeba:4436782"
  },
  {
-  "id": "sep-indienen-attached-11173142",
+  "id": "sep-indienen-attached-764591",
   "verbId": "indienen",
   "verb": "indienen",
   "en": "to submit",
   "kind": "attached",
   "segments": [
-   "Zeg hem dat hij onmiddelijk zijn ontslag moet ",
-   "."
+   "",
+   " mogelijk, zou ik nu naar huis willen gaan."
   ],
   "answers": [
-   "indienen"
+   "Indien"
   ],
-  "hint": "infinitief",
-  "translation": "Tell him he should submit his immediate resignation.",
-  "src": "tatoeba:11173142"
+  "hint": "o.t.t.",
+  "translation": "If possible, I'd like to go home now.",
+  "src": "tatoeba:764591"
  },
  {
   "id": "sep-indienen-main-2430721",
@@ -1624,6 +1522,23 @@
   "src": "tatoeba:11555934"
  },
  {
+  "id": "sep-ingaan-attached-9577478",
+  "verbId": "ingaan",
+  "verb": "ingaan",
+  "en": "to enter",
+  "kind": "attached",
+  "segments": [
+   "Zorg ervoor dat elke opening bedekt is voordat je de zandstorm ",
+   "."
+  ],
+  "answers": [
+   "ingaat"
+  ],
+  "hint": "o.t.t.",
+  "translation": "Make sure every orifice is covered before you enter the sandstorm.",
+  "src": "tatoeba:9577478"
+ },
+ {
   "id": "sep-ingaan-attached-1312511",
   "verbId": "ingaan",
   "verb": "ingaan",
@@ -1639,23 +1554,6 @@
   "hint": "infinitief",
   "translation": "This day will go down in history.",
   "src": "tatoeba:1312511"
- },
- {
-  "id": "sep-ingaan-attached-11085407",
-  "verbId": "ingaan",
-  "verb": "ingaan",
-  "en": "to enter",
-  "kind": "attached",
-  "segments": [
-   "Ik zag hem het huis ",
-   "."
-  ],
-  "answers": [
-   "ingaan"
-  ],
-  "hint": "infinitief",
-  "translation": "I saw him enter the house.",
-  "src": "tatoeba:11085407"
  },
  {
   "id": "sep-ingaan-main-1792241",
@@ -1728,23 +1626,6 @@
   "hint": "voltooid deelwoord",
   "translation": "I went into the tunnel.",
   "src": "tatoeba:12219383"
- },
- {
-  "id": "sep-instappen-attached-10740470",
-  "verbId": "instappen",
-  "verb": "instappen",
-  "en": "to get in",
-  "kind": "attached",
-  "segments": [
-   "Ik wil dat je je auto ",
-   "."
-  ],
-  "answers": [
-   "instapt"
-  ],
-  "hint": "o.t.t.",
-  "translation": "I want you to get in your car.",
-  "src": "tatoeba:10740470"
  },
  {
   "id": "sep-instappen-attached-11520751",
@@ -1872,23 +1753,6 @@
   "src": "tatoeba:10742618"
  },
  {
-  "id": "sep-kennismaken-attached-1383146",
-  "verbId": "kennismaken",
-  "verb": "kennismaken",
-  "en": "to get to know",
-  "kind": "attached",
-  "segments": [
-   "Ik zou je willen laten ",
-   " met een vriend van mij."
-  ],
-  "answers": [
-   "kennismaken"
-  ],
-  "hint": "infinitief",
-  "translation": "I would like you to meet a friend of mine.",
-  "src": "tatoeba:1383146"
- },
- {
   "id": "sep-kennismaken-attached-8096012",
   "verbId": "kennismaken",
   "verb": "kennismaken",
@@ -1904,6 +1768,23 @@
   "hint": "o.v.t.",
   "translation": "It was through a first short sentence that Tom got acquainted to Mary.",
   "src": "tatoeba:8096012"
+ },
+ {
+  "id": "sep-kennismaken-attached-1383146",
+  "verbId": "kennismaken",
+  "verb": "kennismaken",
+  "en": "to get to know",
+  "kind": "attached",
+  "segments": [
+   "Ik zou je willen laten ",
+   " met een vriend van mij."
+  ],
+  "answers": [
+   "kennismaken"
+  ],
+  "hint": "infinitief",
+  "translation": "I would like you to meet a friend of mine.",
+  "src": "tatoeba:1383146"
  },
  {
   "id": "sep-kennismaken-perfect-8487130",
@@ -1940,6 +1821,23 @@
   "src": "tatoeba:8487131"
  },
  {
+  "id": "sep-klaarmaken-attached-10746340",
+  "verbId": "klaarmaken",
+  "verb": "klaarmaken",
+  "en": "to prepare",
+  "kind": "attached",
+  "segments": [
+   "Zeg Tom dat hij zich ",
+   "."
+  ],
+  "answers": [
+   "klaarmaakt"
+  ],
+  "hint": "o.t.t.",
+  "translation": "Tell Tom to get ready.",
+  "src": "tatoeba:10746340"
+ },
+ {
   "id": "sep-klaarmaken-attached-5046144",
   "verbId": "klaarmaken",
   "verb": "klaarmaken",
@@ -1955,23 +1853,6 @@
   "hint": "infinitief",
   "translation": "Shouldn't you be getting ready for school?",
   "src": "tatoeba:5046144"
- },
- {
-  "id": "sep-klaarmaken-attached-7988430",
-  "verbId": "klaarmaken",
-  "verb": "klaarmaken",
-  "en": "to prepare",
-  "kind": "attached",
-  "segments": [
-   "Weet jij hoe je vis moet ",
-   "?"
-  ],
-  "answers": [
-   "klaarmaken"
-  ],
-  "hint": "infinitief",
-  "translation": "Do you know how to prepare fish?",
-  "src": "tatoeba:7988430"
  },
  {
   "id": "sep-klaarmaken-main-683710",
@@ -2101,23 +1982,6 @@
   "src": "tatoeba:9816633"
  },
  {
-  "id": "sep-meedoen-attached-12316153",
-  "verbId": "meedoen",
-  "verb": "meedoen",
-  "en": "to take part",
-  "kind": "attached",
-  "segments": [
-   "Laat me ",
-   " aan het spel."
-  ],
-  "answers": [
-   "meedoen"
-  ],
-  "hint": "infinitief",
-  "translation": "Let me join in the game.",
-  "src": "tatoeba:12316153"
- },
- {
   "id": "sep-meedoen-main-7465951",
   "verbId": "meedoen",
   "verb": "meedoen",
@@ -2137,23 +2001,23 @@
   "src": "tatoeba:7465951"
  },
  {
-  "id": "sep-meedoen-main-10159373",
+  "id": "sep-meedoen-main-9327884",
   "verbId": "meedoen",
   "verb": "meedoen",
   "en": "to take part",
   "kind": "main",
   "segments": [
-   "",
-   " je nog steeds ",
-   "?"
+   "Ik ",
+   " niet ",
+   "."
   ],
   "answers": [
-   "Doe",
+   "doe",
    "mee"
   ],
   "hint": "o.t.t.",
-  "translation": "Are you still with me?",
-  "src": "tatoeba:10159373"
+  "translation": "I'll pass.",
+  "src": "tatoeba:9327884"
  },
  {
   "id": "sep-meedoen-perfect-12345824",
@@ -2190,21 +2054,21 @@
   "src": "tatoeba:1484104"
  },
  {
-  "id": "sep-meegaan-attached-9734993",
+  "id": "sep-meegaan-attached-10784119",
   "verbId": "meegaan",
   "verb": "meegaan",
   "en": "to go along",
   "kind": "attached",
   "segments": [
-   "Ik zou maar beter met Tom ",
+   "Ik wil dat je met ons ",
    "."
   ],
   "answers": [
-   "meegaan"
+   "meegaat"
   ],
-  "hint": "infinitief",
-  "translation": "I'd better go with Tom.",
-  "src": "tatoeba:9734993"
+  "hint": "o.t.t.",
+  "translation": "I want you to go with us.",
+  "src": "tatoeba:10784119"
  },
  {
   "id": "sep-meegaan-main-8207165",
@@ -2472,57 +2336,38 @@
   "src": "tatoeba:11520652"
  },
  {
-  "id": "sep-nadenken-attached-929023",
+  "id": "sep-nadenken-attached-10647259",
   "verbId": "nadenken",
   "verb": "nadenken",
   "en": "to think (about)",
   "kind": "attached",
   "segments": [
-   "Ge moet altijd ",
-   " alvorens te spreken."
-  ],
-  "answers": [
-   "nadenken"
-  ],
-  "hint": "infinitief",
-  "translation": "You should always think before you speak.",
-  "src": "tatoeba:929023"
- },
- {
-  "id": "sep-nadenken-attached-3372004",
-  "verbId": "nadenken",
-  "verb": "nadenken",
-  "en": "to think (about)",
-  "kind": "attached",
-  "segments": [
-   "Ik was over Boston aan het ",
+   "Ik wil dat je daarover ",
    "."
   ],
   "answers": [
-   "nadenken"
-  ],
-  "hint": "infinitief",
-  "translation": "I was thinking about Boston.",
-  "src": "tatoeba:3372004"
- },
- {
-  "id": "sep-nadenken-main-8261504",
-  "verbId": "nadenken",
-  "verb": "nadenken",
-  "en": "to think (about)",
-  "kind": "main",
-  "segments": [
-   "Je ",
-   " er te veel over ",
-   "."
-  ],
-  "answers": [
-   "denkt",
-   "na"
+   "nadenkt"
   ],
   "hint": "o.t.t.",
-  "translation": "You think a lot about it after.",
-  "src": "tatoeba:8261504"
+  "translation": "I want you to think about that.",
+  "src": "tatoeba:10647259"
+ },
+ {
+  "id": "sep-nadenken-attached-10660200",
+  "verbId": "nadenken",
+  "verb": "nadenken",
+  "en": "to think (about)",
+  "kind": "attached",
+  "segments": [
+   "Ik wil dat je hierover ",
+   "."
+  ],
+  "answers": [
+   "nadenkt"
+  ],
+  "hint": "o.t.t.",
+  "translation": "I want you to think about this.",
+  "src": "tatoeba:10660200"
  },
  {
   "id": "sep-nadenken-main-10731622",
@@ -2542,6 +2387,25 @@
   "hint": "o.t.t.",
   "translation": "Think about it for a while.",
   "src": "tatoeba:10731622"
+ },
+ {
+  "id": "sep-nadenken-main-9752353",
+  "verbId": "nadenken",
+  "verb": "nadenken",
+  "en": "to think (about)",
+  "kind": "main",
+  "segments": [
+   "Ik ",
+   " er wel over ",
+   "."
+  ],
+  "answers": [
+   "denk",
+   "na"
+  ],
+  "hint": "o.t.t.",
+  "translation": "I'll think about it.",
+  "src": "tatoeba:9752353"
  },
  {
   "id": "sep-nadenken-perfect-2367149",
@@ -2595,21 +2459,21 @@
   "src": "tatoeba:4138919"
  },
  {
-  "id": "sep-opendoen-attached-7416376",
+  "id": "sep-opendoen-attached-7764913",
   "verbId": "opendoen",
   "verb": "opendoen",
   "en": "to open",
   "kind": "attached",
   "segments": [
-   "Kan je de deur voor mij ",
+   "Wil je dat ik de ramen ",
    "?"
   ],
   "answers": [
-   "opendoen"
+   "opendoe"
   ],
-  "hint": "infinitief",
-  "translation": "Can you open the door for me?",
-  "src": "tatoeba:7416376"
+  "hint": "o.t.t.",
+  "translation": "Do you want me to open the windows?",
+  "src": "tatoeba:7764913"
  },
  {
   "id": "sep-opendoen-main-2010269",
@@ -2756,38 +2620,38 @@
   "src": "tatoeba:10784033"
  },
  {
-  "id": "sep-opgeven-attached-9341841",
+  "id": "sep-opgeven-attached-9735594",
   "verbId": "opgeven",
   "verb": "opgeven",
   "en": "to give up",
   "kind": "attached",
   "segments": [
-   "Ze zegt dat ze nooit zal ",
+   "Ik weet niet hoe je ",
    "."
   ],
   "answers": [
-   "opgeven"
+   "opgeeft"
   ],
-  "hint": "infinitief",
-  "translation": "She says she'll never give up.",
-  "src": "tatoeba:9341841"
+  "hint": "o.t.t.",
+  "translation": "I don't know how to give up.",
+  "src": "tatoeba:9735594"
  },
  {
-  "id": "sep-opgeven-attached-1118262",
+  "id": "sep-opgeven-attached-11128756",
   "verbId": "opgeven",
   "verb": "opgeven",
   "en": "to give up",
   "kind": "attached",
   "segments": [
-   "Hij zou niet zonder verzet ",
+   "Ik ben niet iemand die het snel ",
    "."
   ],
   "answers": [
-   "opgeven"
+   "opgeeft"
   ],
-  "hint": "infinitief",
-  "translation": "He would not give it up without a struggle.",
-  "src": "tatoeba:1118262"
+  "hint": "o.t.t.",
+  "translation": "I'm not the kind that gives up so easily.",
+  "src": "tatoeba:11128756"
  },
  {
   "id": "sep-opgeven-main-5161844",
@@ -2862,38 +2726,38 @@
   "src": "tatoeba:7934800"
  },
  {
-  "id": "sep-ophalen-attached-9086052",
+  "id": "sep-ophalen-attached-12334146",
   "verbId": "ophalen",
   "verb": "ophalen",
   "en": "to collect",
   "kind": "attached",
   "segments": [
-   "Ik moet Tom gaan ",
-   " van school."
-  ],
-  "answers": [
-   "ophalen"
-  ],
-  "hint": "infinitief",
-  "translation": "I have to go pick up Tom from school.",
-  "src": "tatoeba:9086052"
- },
- {
-  "id": "sep-ophalen-attached-12330133",
-  "verbId": "ophalen",
-  "verb": "ophalen",
-  "en": "to collect",
-  "kind": "attached",
-  "segments": [
-   "Hoe laat komt de bus ons ",
+   "Hoe laat wil je dat ik je ",
    "?"
   ],
   "answers": [
-   "ophalen"
+   "ophaal"
   ],
-  "hint": "infinitief",
-  "translation": "What time will the bus pick us up?",
-  "src": "tatoeba:12330133"
+  "hint": "o.t.t.",
+  "translation": "What time do you want me to pick you up?",
+  "src": "tatoeba:12334146"
+ },
+ {
+  "id": "sep-ophalen-attached-10635397",
+  "verbId": "ophalen",
+  "verb": "ophalen",
+  "en": "to collect",
+  "kind": "attached",
+  "segments": [
+   "Wil je dat ik je ",
+   " van het vliegveld?"
+  ],
+  "answers": [
+   "ophaal"
+  ],
+  "hint": "o.t.t.",
+  "translation": "Do you want me to pick you up at the airport?",
+  "src": "tatoeba:10635397"
  },
  {
   "id": "sep-ophalen-main-13680779",
@@ -2985,21 +2849,21 @@
   "src": "tatoeba:3010498"
  },
  {
-  "id": "sep-ophangen-attached-397275",
+  "id": "sep-ophangen-attached-10017993",
   "verbId": "ophangen",
   "verb": "ophangen",
   "en": "to hang up",
   "kind": "attached",
   "segments": [
-   "Mag ik Ryoko nog even voor je ",
-   "?"
+   "Ik moet nu ",
+   ". Iemand wacht om de telefoon te gebruiken."
   ],
   "answers": [
-   "ophangt"
+   "ophangen"
   ],
-  "hint": "o.t.t.",
-  "translation": "Can I talk to Ryoko again before you hang up?",
-  "src": "tatoeba:397275"
+  "hint": "infinitief",
+  "translation": "I've got to hang up now. Someone is waiting to use the phone.",
+  "src": "tatoeba:10017993"
  },
  {
   "id": "sep-ophangen-main-10326703",
@@ -3074,23 +2938,6 @@
   "src": "tatoeba:7729252"
  },
  {
-  "id": "sep-ophouden-attached-722738",
-  "verbId": "ophouden",
-  "verb": "ophouden",
-  "en": "to stop",
-  "kind": "attached",
-  "segments": [
-   "Mijnheer Koizumi spreekt maar door en weet van geen ",
-   "."
-  ],
-  "answers": [
-   "ophouden"
-  ],
-  "hint": "infinitief",
-  "translation": "Mr. Koizumi keeps going on and on and doesn't know when to stop.",
-  "src": "tatoeba:722738"
- },
- {
   "id": "sep-ophouden-attached-704239",
   "verbId": "ophouden",
   "verb": "ophouden",
@@ -3106,6 +2953,23 @@
   "hint": "o.v.t.",
   "translation": "I wish it would stop raining.",
   "src": "tatoeba:704239"
+ },
+ {
+  "id": "sep-ophouden-attached-10641743",
+  "verbId": "ophouden",
+  "verb": "ophouden",
+  "en": "to stop",
+  "kind": "attached",
+  "segments": [
+   "Ik wil dat je ",
+   " met zingen."
+  ],
+  "answers": [
+   "ophoudt"
+  ],
+  "hint": "o.t.t.",
+  "translation": "I want you to stop singing.",
+  "src": "tatoeba:10641743"
  },
  {
   "id": "sep-ophouden-main-4947930",
@@ -3180,23 +3044,6 @@
   "src": "tatoeba:13763139"
  },
  {
-  "id": "sep-oplossen-attached-6617916",
-  "verbId": "oplossen",
-  "verb": "oplossen",
-  "en": "to solve",
-  "kind": "attached",
-  "segments": [
-   "Geen enkele leerkracht kon het probleem ",
-   "."
-  ],
-  "answers": [
-   "oplossen"
-  ],
-  "hint": "infinitief",
-  "translation": "None of the teachers could solve the problem.",
-  "src": "tatoeba:6617916"
- },
- {
   "id": "sep-oplossen-attached-10743744",
   "verbId": "oplossen",
   "verb": "oplossen",
@@ -3212,6 +3059,23 @@
   "hint": "o.v.t.",
   "translation": "She was the one to solve the problem.",
   "src": "tatoeba:10743744"
+ },
+ {
+  "id": "sep-oplossen-attached-6617916",
+  "verbId": "oplossen",
+  "verb": "oplossen",
+  "en": "to solve",
+  "kind": "attached",
+  "segments": [
+   "Geen enkele leerkracht kon het probleem ",
+   "."
+  ],
+  "answers": [
+   "oplossen"
+  ],
+  "hint": "infinitief",
+  "translation": "None of the teachers could solve the problem.",
+  "src": "tatoeba:6617916"
  },
  {
   "id": "sep-oplossen-main-10634402",
@@ -3286,23 +3150,6 @@
   "src": "tatoeba:6275466"
  },
  {
-  "id": "sep-opnemen-attached-11290984",
-  "verbId": "opnemen",
-  "verb": "opnemen",
-  "en": "to record",
-  "kind": "attached",
-  "segments": [
-   "Ga jij de aflevering van vandaag ",
-   "?"
-  ],
-  "answers": [
-   "opnemen"
-  ],
-  "hint": "infinitief",
-  "translation": "Are you going to record today's episode?",
-  "src": "tatoeba:11290984"
- },
- {
   "id": "sep-opnemen-attached-7465875",
   "verbId": "opnemen",
   "verb": "opnemen",
@@ -3318,6 +3165,23 @@
   "hint": "o.t.t.",
   "translation": "You don't know who you're up against.",
   "src": "tatoeba:7465875"
+ },
+ {
+  "id": "sep-opnemen-attached-11290984",
+  "verbId": "opnemen",
+  "verb": "opnemen",
+  "en": "to record",
+  "kind": "attached",
+  "segments": [
+   "Ga jij de aflevering van vandaag ",
+   "?"
+  ],
+  "answers": [
+   "opnemen"
+  ],
+  "hint": "infinitief",
+  "translation": "Are you going to record today's episode?",
+  "src": "tatoeba:11290984"
  },
  {
   "id": "sep-opnemen-main-12967891",
@@ -3392,6 +3256,23 @@
   "src": "tatoeba:11562017"
  },
  {
+  "id": "sep-opruimen-attached-11375576",
+  "verbId": "opruimen",
+  "verb": "opruimen",
+  "en": "to tidy up",
+  "kind": "attached",
+  "segments": [
+   "Ik wil dat Tom zijn kamer ",
+   "."
+  ],
+  "answers": [
+   "opruimt"
+  ],
+  "hint": "o.t.t.",
+  "translation": "I want Tom to clean his room.",
+  "src": "tatoeba:11375576"
+ },
+ {
   "id": "sep-opruimen-attached-2676761",
   "verbId": "opruimen",
   "verb": "opruimen",
@@ -3407,23 +3288,6 @@
   "hint": "infinitief",
   "translation": "Well, are you going to clean up your room or not?",
   "src": "tatoeba:2676761"
- },
- {
-  "id": "sep-opruimen-attached-8232496",
-  "verbId": "opruimen",
-  "verb": "opruimen",
-  "en": "to tidy up",
-  "kind": "attached",
-  "segments": [
-   "Ik moet deze troep ",
-   "."
-  ],
-  "answers": [
-   "opruimen"
-  ],
-  "hint": "infinitief",
-  "translation": "I need to clean up this mess.",
-  "src": "tatoeba:8232496"
  },
  {
   "id": "sep-opruimen-main-12333168",
@@ -3481,21 +3345,21 @@
   "src": "tatoeba:4516750"
  },
  {
-  "id": "sep-opruimen-perfect-8342776",
+  "id": "sep-opruimen-perfect-13284730",
   "verbId": "opruimen",
   "verb": "opruimen",
   "en": "to tidy up",
   "kind": "perfect",
   "segments": [
-   "Toms appartement is erg ",
+   "Hij heeft de rotzooi ",
    "."
   ],
   "answers": [
    "opgeruimd"
   ],
   "hint": "voltooid deelwoord",
-  "translation": "Tom's apartment is very tidy.",
-  "src": "tatoeba:8342776"
+  "translation": "He cleaned the mess up.",
+  "src": "tatoeba:13284730"
  },
  {
   "id": "sep-opstaan-attached-4108965",
@@ -3515,21 +3379,21 @@
   "src": "tatoeba:4108965"
  },
  {
-  "id": "sep-opstaan-attached-13537431",
+  "id": "sep-opstaan-attached-412160",
   "verbId": "opstaan",
   "verb": "opstaan",
   "en": "to get up",
   "kind": "attached",
   "segments": [
-   "Ze hielp hem uit zijn stoel ",
-   "."
+   "Zodra ik ",
+   ", zet ik koffie."
   ],
   "answers": [
-   "opstaan"
+   "opsta"
   ],
-  "hint": "infinitief",
-  "translation": "She helped him get up from his seat.",
-  "src": "tatoeba:13537431"
+  "hint": "o.t.t.",
+  "translation": "As soon as I get up, I fix the coffee.",
+  "src": "tatoeba:412160"
  },
  {
   "id": "sep-opstaan-main-477196",
@@ -3621,23 +3485,6 @@
   "src": "tatoeba:11538847"
  },
  {
-  "id": "sep-opzeggen-attached-13130032",
-  "verbId": "opzeggen",
-  "verb": "opzeggen",
-  "en": "to cancel",
-  "kind": "attached",
-  "segments": [
-   "Ik moet mijn abonnement ",
-   "."
-  ],
-  "answers": [
-   "opzeggen"
-  ],
-  "hint": "infinitief",
-  "translation": "I need to cancel my subscription.",
-  "src": "tatoeba:13130032"
- },
- {
   "id": "sep-opzeggen-main-4426486",
   "verbId": "opzeggen",
   "verb": "opzeggen",
@@ -3657,23 +3504,23 @@
   "src": "tatoeba:4426486"
  },
  {
-  "id": "sep-opzeggen-main-11526697",
+  "id": "sep-opzeggen-main-12895410",
   "verbId": "opzeggen",
   "verb": "opzeggen",
   "en": "to cancel",
   "kind": "main",
   "segments": [
-   "Wat Tom ",
-   " sloeg nergens ",
+   "Wat jij ",
+   ", slaat nergens ",
    "."
   ],
   "answers": [
-   "zei",
+   "zegt",
    "op"
   ],
-  "hint": "o.v.t.",
-  "translation": "Nothing Tom said made any sense.",
-  "src": "tatoeba:11526697"
+  "hint": "o.t.t.",
+  "translation": "What you are saying does not make sense.",
+  "src": "tatoeba:12895410"
  },
  {
   "id": "sep-opzeggen-perfect-11522003",
@@ -3708,23 +3555,6 @@
   "hint": "infinitief",
   "translation": "I'll look up the expression in the dictionary.",
   "src": "tatoeba:540650"
- },
- {
-  "id": "sep-opzoeken-attached-1480396",
-  "verbId": "opzoeken",
-  "verb": "opzoeken",
-  "en": "to look up",
-  "kind": "attached",
-  "segments": [
-   "Je moet dat woord eens ",
-   "."
-  ],
-  "answers": [
-   "opzoeken"
-  ],
-  "hint": "infinitief",
-  "translation": "You should look that word up.",
-  "src": "tatoeba:1480396"
  },
  {
   "id": "sep-opzoeken-main-1474851",
@@ -3780,42 +3610,6 @@
   "src": "tatoeba:1479072"
  },
  {
-  "id": "sep-pianospelen-attached-11521244",
-  "verbId": "pianospelen",
-  "verb": "pianospelen",
-  "en": "to play piano",
-  "kind": "attached",
-  "segments": [
-   "Ik hoor haar vaak ",
-   "."
-  ],
-  "answers": [
-   "pianospelen"
-  ],
-  "hint": "infinitief",
-  "translation": "I often hear her play the piano.",
-  "src": "tatoeba:11521244"
- },
- {
-  "id": "sep-pianospelen-main-4523963",
-  "verbId": "pianospelen",
-  "verb": "pianospelen",
-  "en": "to play piano",
-  "kind": "main",
-  "segments": [
-   "Ze ",
-   " een wals op de ",
-   "."
-  ],
-  "answers": [
-   "speelde",
-   "piano"
-  ],
-  "hint": "o.v.t.",
-  "translation": "She played a waltz on the piano.",
-  "src": "tatoeba:4523963"
- },
- {
   "id": "sep-pianospelen-main-417357",
   "verbId": "pianospelen",
   "verb": "pianospelen",
@@ -3833,6 +3627,25 @@
   "hint": "o.t.t.",
   "translation": "Does she sing or play the piano?",
   "src": "tatoeba:417357"
+ },
+ {
+  "id": "sep-pianospelen-main-449429",
+  "verbId": "pianospelen",
+  "verb": "pianospelen",
+  "en": "to play piano",
+  "kind": "main",
+  "segments": [
+   "Jane en ik ",
+   " goed ",
+   "."
+  ],
+  "answers": [
+   "spelen",
+   "piano"
+  ],
+  "hint": "o.t.t.",
+  "translation": "Jane and I play the piano well.",
+  "src": "tatoeba:449429"
  },
  {
   "id": "sep-samenwonen-attached-12910694",
@@ -3907,38 +3720,38 @@
   "src": "tatoeba:7238411"
  },
  {
-  "id": "sep-terugbellen-attached-662702",
+  "id": "sep-terugbellen-attached-9870525",
   "verbId": "terugbellen",
   "verb": "terugbellen",
   "en": "to call back",
   "kind": "attached",
   "segments": [
-   "Kan ik je over twintig minuten ",
-   "?"
-  ],
-  "answers": [
-   "terugbellen"
-  ],
-  "hint": "infinitief",
-  "translation": "Can I call you back in twenty minutes?",
-  "src": "tatoeba:662702"
- },
- {
-  "id": "sep-terugbellen-attached-1372068",
-  "verbId": "terugbellen",
-  "verb": "terugbellen",
-  "en": "to call back",
-  "kind": "attached",
-  "segments": [
-   "Ik zal zo snel ik kan ",
+   "Zeg tegen Tom dat ik ",
    "."
   ],
   "answers": [
-   "terugbellen"
+   "terugbel"
   ],
-  "hint": "infinitief",
-  "translation": "I'll call back as soon as I can.",
-  "src": "tatoeba:1372068"
+  "hint": "o.t.t.",
+  "translation": "Tell Tom I'll call back.",
+  "src": "tatoeba:9870525"
+ },
+ {
+  "id": "sep-terugbellen-attached-10660084",
+  "verbId": "terugbellen",
+  "verb": "terugbellen",
+  "en": "to call back",
+  "kind": "attached",
+  "segments": [
+   "Wil Tom dat ik ",
+   "?"
+  ],
+  "answers": [
+   "terugbel"
+  ],
+  "hint": "o.t.t.",
+  "translation": "Does Tom want me to call back?",
+  "src": "tatoeba:10660084"
  },
  {
   "id": "sep-terugbellen-main-13144221",
@@ -4119,23 +3932,6 @@
   "src": "tatoeba:8188664"
  },
  {
-  "id": "sep-thuiskomen-attached-1113118",
-  "verbId": "thuiskomen",
-  "verb": "thuiskomen",
-  "en": "to come home",
-  "kind": "attached",
-  "segments": [
-   "Mijn vader zal om zeven uur ",
-   "."
-  ],
-  "answers": [
-   "thuiskomen"
-  ],
-  "hint": "infinitief",
-  "translation": "My father will come home at seven.",
-  "src": "tatoeba:1113118"
- },
- {
   "id": "sep-thuiskomen-attached-6889847",
   "verbId": "thuiskomen",
   "verb": "thuiskomen",
@@ -4151,6 +3947,23 @@
   "hint": "o.v.t.",
   "translation": "When Dad came home, I was watching TV.",
   "src": "tatoeba:6889847"
+ },
+ {
+  "id": "sep-thuiskomen-attached-8541667",
+  "verbId": "thuiskomen",
+  "verb": "thuiskomen",
+  "en": "to come home",
+  "kind": "attached",
+  "segments": [
+   "Het was behoorlijk donker toen ik ",
+   "."
+  ],
+  "answers": [
+   "thuiskwam"
+  ],
+  "hint": "o.v.t.",
+  "translation": "It was quite dark when I got home.",
+  "src": "tatoeba:8541667"
  },
  {
   "id": "sep-thuiskomen-main-415465",
@@ -4225,6 +4038,23 @@
   "src": "tatoeba:9515193"
  },
  {
+  "id": "sep-toegeven-attached-11508404",
+  "verbId": "toegeven",
+  "verb": "toegeven",
+  "en": "to admit",
+  "kind": "attached",
+  "segments": [
+   "Zij weet daar meer over dan ze ",
+   "."
+  ],
+  "answers": [
+   "toegeeft"
+  ],
+  "hint": "o.t.t.",
+  "translation": "She knows more than she's letting on.",
+  "src": "tatoeba:11508404"
+ },
+ {
   "id": "sep-toegeven-attached-5462398",
   "verbId": "toegeven",
   "verb": "toegeven",
@@ -4240,23 +4070,6 @@
   "hint": "infinitief",
   "translation": "I have to admit I'm interested.",
   "src": "tatoeba:5462398"
- },
- {
-  "id": "sep-toegeven-attached-8300097",
-  "verbId": "toegeven",
-  "verb": "toegeven",
-  "en": "to admit",
-  "kind": "attached",
-  "segments": [
-   "Mary moest ",
-   " dat ze ongelijk had."
-  ],
-  "answers": [
-   "toegeven"
-  ],
-  "hint": "infinitief",
-  "translation": "Mary had to admit she was wrong.",
-  "src": "tatoeba:8300097"
  },
  {
   "id": "sep-toegeven-main-2283714",
@@ -4331,38 +4144,38 @@
   "src": "tatoeba:10002701"
  },
  {
-  "id": "sep-uitgaan-attached-704261",
+  "id": "sep-uitgaan-attached-3369926",
   "verbId": "uitgaan",
   "verb": "uitgaan",
   "en": "to go out",
   "kind": "attached",
   "segments": [
-   "Ik zou beter niet ",
-   " vanavond."
+   "Als ik ",
+   ", neem ik een paraplu mee."
   ],
   "answers": [
-   "uitgaan"
+   "uitga"
   ],
-  "hint": "infinitief",
-  "translation": "I'd rather not go out this evening.",
-  "src": "tatoeba:704261"
+  "hint": "o.t.t.",
+  "translation": "I take an umbrella with me when I go out.",
+  "src": "tatoeba:3369926"
  },
  {
-  "id": "sep-uitgaan-attached-1620919",
+  "id": "sep-uitgaan-attached-12952640",
   "verbId": "uitgaan",
   "verb": "uitgaan",
   "en": "to go out",
   "kind": "attached",
   "segments": [
-   "Ik kan niet ",
-   ", omdat ik huiswerk heb."
+   "Ik zei Tom dat ik ",
+   "."
   ],
   "answers": [
-   "uitgaan"
+   "uitging"
   ],
-  "hint": "infinitief",
-  "translation": "I can't go out because I've got homework.",
-  "src": "tatoeba:1620919"
+  "hint": "o.v.t.",
+  "translation": "I told Tom I was going out.",
+  "src": "tatoeba:12952640"
  },
  {
   "id": "sep-uitgaan-main-10734796",
@@ -4543,38 +4356,38 @@
   "src": "tatoeba:4608940"
  },
  {
-  "id": "sep-uitleggen-attached-2033362",
+  "id": "sep-uitleggen-attached-4303587",
   "verbId": "uitleggen",
   "verb": "uitleggen",
   "en": "to explain",
   "kind": "attached",
   "segments": [
-   "Tom moet dingen ",
+   "Doe geen beklag, geef geen ",
    "."
   ],
   "answers": [
-   "uitleggen"
+   "uitleg"
   ],
-  "hint": "infinitief",
-  "translation": "Tom has some explaining to do.",
-  "src": "tatoeba:2033362"
+  "hint": "o.t.t.",
+  "translation": "Don't complain, don't explain.",
+  "src": "tatoeba:4303587"
  },
  {
-  "id": "sep-uitleggen-attached-764374",
+  "id": "sep-uitleggen-attached-7326811",
   "verbId": "uitleggen",
   "verb": "uitleggen",
   "en": "to explain",
   "kind": "attached",
   "segments": [
-   "Wie wil de les van vandaag ",
-   "?"
+   "Sami hoeft geen ",
+   " te geven."
   ],
   "answers": [
-   "uitleggen"
+   "uitleg"
   ],
-  "hint": "infinitief",
-  "translation": "Who wants to explain today's lesson?",
-  "src": "tatoeba:764374"
+  "hint": "o.t.t.",
+  "translation": "Sami doesn't need to explain himself.",
+  "src": "tatoeba:7326811"
  },
  {
   "id": "sep-uitleggen-main-10356723",
@@ -4649,38 +4462,38 @@
   "src": "tatoeba:4868596"
  },
  {
-  "id": "sep-uitnodigen-attached-3376192",
+  "id": "sep-uitnodigen-attached-12350624",
   "verbId": "uitnodigen",
   "verb": "uitnodigen",
   "en": "to invite",
   "kind": "attached",
   "segments": [
-   "Je mag iedereen ",
-   " die je wenst."
+   "Als je Tom ",
+   " komt hij waarschijnlijk wel."
   ],
   "answers": [
-   "uitnodigen"
+   "uitnodigt"
   ],
-  "hint": "infinitief",
-  "translation": "You can invite anyone you want.",
-  "src": "tatoeba:3376192"
+  "hint": "o.t.t.",
+  "translation": "If you invite Tom, he'll probably come.",
+  "src": "tatoeba:12350624"
  },
  {
-  "id": "sep-uitnodigen-attached-701412",
+  "id": "sep-uitnodigen-attached-10637153",
   "verbId": "uitnodigen",
   "verb": "uitnodigen",
   "en": "to invite",
   "kind": "attached",
   "segments": [
-   "Je mag ",
-   " wie je wilt."
+   "Heb je besloten wie je voor het feest ",
+   "?"
   ],
   "answers": [
-   "uitnodigen"
+   "uitnodigt"
   ],
-  "hint": "infinitief",
-  "translation": "You may invite anyone you like.",
-  "src": "tatoeba:701412"
+  "hint": "o.t.t.",
+  "translation": "Have you decided who you'll invite to the party?",
+  "src": "tatoeba:10637153"
  },
  {
   "id": "sep-uitnodigen-main-12333337",
@@ -4772,23 +4585,6 @@
   "src": "tatoeba:3626765"
  },
  {
-  "id": "sep-uitrusten-attached-8116197",
-  "verbId": "uitrusten",
-  "verb": "uitrusten",
-  "en": "to rest",
-  "kind": "attached",
-  "segments": [
-   "Zij kunnen ",
-   " zolang als zij willen."
-  ],
-  "answers": [
-   "uitrusten"
-  ],
-  "hint": "infinitief",
-  "translation": "They can rest as long as they want to.",
-  "src": "tatoeba:8116197"
- },
- {
   "id": "sep-uitrusten-perfect-11899773",
   "verbId": "uitrusten",
   "verb": "uitrusten",
@@ -4821,23 +4617,6 @@
   "hint": "infinitief",
   "translation": "I will postpone my trip to Scotland until it is warmer.",
   "src": "tatoeba:721889"
- },
- {
-  "id": "sep-uitstellen-attached-10734669",
-  "verbId": "uitstellen",
-  "verb": "uitstellen",
-  "en": "to postpone",
-  "kind": "attached",
-  "segments": [
-   "Ik wilde onze afspraak niet ",
-   "."
-  ],
-  "answers": [
-   "uitstellen"
-  ],
-  "hint": "infinitief",
-  "translation": "I didn't want to postpone our meeting.",
-  "src": "tatoeba:10734669"
  },
  {
   "id": "sep-uitstellen-main-5025617",
@@ -4929,23 +4708,6 @@
   "src": "tatoeba:4570025"
  },
  {
-  "id": "sep-uitzoeken-attached-4570028",
-  "verbId": "uitzoeken",
-  "verb": "uitzoeken",
-  "en": "to sort out",
-  "kind": "attached",
-  "segments": [
-   "We moeten ",
-   " waar Tom zich verschuilt."
-  ],
-  "answers": [
-   "uitzoeken"
-  ],
-  "hint": "infinitief",
-  "translation": "We need to find out where Tom is hiding.",
-  "src": "tatoeba:4570028"
- },
- {
   "id": "sep-uitzoeken-main-12868619",
   "verbId": "uitzoeken",
   "verb": "uitzoeken",
@@ -4965,38 +4727,38 @@
   "src": "tatoeba:12868619"
  },
  {
-  "id": "sep-vasthouden-attached-10773077",
+  "id": "sep-vasthouden-attached-4570515",
   "verbId": "vasthouden",
   "verb": "vasthouden",
   "en": "to hold on to",
   "kind": "attached",
   "segments": [
-   "Ik zal de ladder voor je ",
+   "Tom wilde niet dat Mary zijn hand ",
    "."
   ],
   "answers": [
-   "vasthouden"
+   "vasthield"
   ],
-  "hint": "infinitief",
-  "translation": "I'll hold the ladder for you.",
-  "src": "tatoeba:10773077"
+  "hint": "o.v.t.",
+  "translation": "Tom didn't want Mary to hold his hand.",
+  "src": "tatoeba:4570515"
  },
  {
-  "id": "sep-vasthouden-attached-847915",
+  "id": "sep-vasthouden-attached-7769394",
   "verbId": "vasthouden",
   "verb": "vasthouden",
   "en": "to hold on to",
   "kind": "attached",
   "segments": [
-   "Waarom kan ik al deze limoenen niet ",
-   "?"
+   "De fles die Tom ",
+   " had een paars etiket."
   ],
   "answers": [
-   "vasthouden"
+   "vasthield"
   ],
-  "hint": "infinitief",
-  "translation": "Why can't I hold all these limes?",
-  "src": "tatoeba:847915"
+  "hint": "o.v.t.",
+  "translation": "The bottle Tom was holding had a purple label.",
+  "src": "tatoeba:7769394"
  },
  {
   "id": "sep-vasthouden-main-813766",
@@ -5054,23 +4816,6 @@
   "src": "tatoeba:9763307"
  },
  {
-  "id": "sep-verdergaan-attached-6699449",
-  "verbId": "verdergaan",
-  "verb": "verdergaan",
-  "en": "to continue",
-  "kind": "attached",
-  "segments": [
-   "Laten we ",
-   " waar we gisteren waren gebleven."
-  ],
-  "answers": [
-   "verdergaan"
-  ],
-  "hint": "infinitief",
-  "translation": "Let's continue where we left off yesterday.",
-  "src": "tatoeba:6699449"
- },
- {
   "id": "sep-verdergaan-main-11133808",
   "verbId": "verdergaan",
   "verb": "verdergaan",
@@ -5090,38 +4835,38 @@
   "src": "tatoeba:11133808"
  },
  {
-  "id": "sep-voorbereiden-attached-1478466",
+  "id": "sep-voorbereiden-attached-8555746",
   "verbId": "voorbereiden",
   "verb": "voorbereiden",
   "en": "to prepare",
   "kind": "attached",
   "segments": [
-   "Je moet je ",
-   " op de toekomst."
+   "Je moet op het ergste ",
+   " zijn."
   ],
   "answers": [
-   "voorbereiden"
+   "voorbereid"
   ],
-  "hint": "infinitief",
-  "translation": "You should prepare for the future.",
-  "src": "tatoeba:1478466"
+  "hint": "o.t.t.",
+  "translation": "You must prepare for the worst.",
+  "src": "tatoeba:8555746"
  },
  {
-  "id": "sep-voorbereiden-attached-7729202",
+  "id": "sep-voorbereiden-attached-8075452",
   "verbId": "voorbereiden",
   "verb": "voorbereiden",
   "en": "to prepare",
   "kind": "attached",
   "segments": [
-   "We moeten ons op het ergste ",
+   "Ik heb geen toespraak ",
    "."
   ],
   "answers": [
-   "voorbereiden"
+   "voorbereid"
   ],
-  "hint": "infinitief",
-  "translation": "We have to prepare for the worst.",
-  "src": "tatoeba:7729202"
+  "hint": "o.t.t.",
+  "translation": "I didn't prepare a speech.",
+  "src": "tatoeba:8075452"
  },
  {
   "id": "sep-voorbereiden-main-12170616",
@@ -5177,38 +4922,38 @@
   "src": "tatoeba:7268458"
  },
  {
-  "id": "sep-weggaan-attached-761603",
+  "id": "sep-weggaan-attached-1566035",
   "verbId": "weggaan",
   "verb": "weggaan",
   "en": "to leave",
   "kind": "attached",
   "segments": [
-   "In april zal hij uit Japan ",
+   "Doe de deur dicht als je ",
    "."
   ],
   "answers": [
-   "weggaan"
+   "weggaat"
   ],
-  "hint": "infinitief",
-  "translation": "He will leave Japan in April.",
-  "src": "tatoeba:761603"
+  "hint": "o.t.t.",
+  "translation": "Close the door when you leave.",
+  "src": "tatoeba:1566035"
  },
  {
-  "id": "sep-weggaan-attached-881179",
+  "id": "sep-weggaan-attached-6766292",
   "verbId": "weggaan",
   "verb": "weggaan",
   "en": "to leave",
   "kind": "attached",
   "segments": [
-   "Dat zal vanzelf ",
-   " binnen twee weken."
+   "Ik dacht dat ze niet meer ",
+   "."
   ],
   "answers": [
-   "weggaan"
+   "wegging"
   ],
-  "hint": "infinitief",
-  "translation": "That will go away by itself in two weeks.",
-  "src": "tatoeba:881179"
+  "hint": "o.v.t.",
+  "translation": "I thought she'd never leave.",
+  "src": "tatoeba:6766292"
  },
  {
   "id": "sep-weggaan-main-5965666",
@@ -5300,23 +5045,6 @@
   "src": "tatoeba:3039166"
  },
  {
-  "id": "sep-weglopen-attached-12213588",
-  "verbId": "weglopen",
-  "verb": "weglopen",
-  "en": "to run away",
-  "kind": "attached",
-  "segments": [
-   "Ik zal niet meer ",
-   "."
-  ],
-  "answers": [
-   "weglopen"
-  ],
-  "hint": "infinitief",
-  "translation": "I won't run away anymore.",
-  "src": "tatoeba:12213588"
- },
- {
   "id": "sep-weglopen-main-375854",
   "verbId": "weglopen",
   "verb": "weglopen",
@@ -5336,23 +5064,23 @@
   "src": "tatoeba:375854"
  },
  {
-  "id": "sep-weglopen-main-11522477",
+  "id": "sep-weglopen-main-1372056",
   "verbId": "weglopen",
   "verb": "weglopen",
   "en": "to run away",
   "kind": "main",
   "segments": [
-   "Er ",
-   " een hek langs de ",
+   "Ze begon te schreeuwen, en ik ",
+   " ",
    "."
   ],
   "answers": [
-   "loopt",
+   "liep",
    "weg"
   ],
-  "hint": "o.t.t.",
-  "translation": "A fence runs along the road.",
-  "src": "tatoeba:11522477"
+  "hint": "o.v.t.",
+  "translation": "She started screaming, and I ran away.",
+  "src": "tatoeba:1372056"
  },
  {
   "id": "sep-weglopen-perfect-11476889",
