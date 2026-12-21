@@ -41,4 +41,4 @@ Examples come in two kinds. Human-reviewed ones (`gold.csv`) are shown everywher
 
 ## Session ordering
 
-Shared by all exercises (`src/session/buildSession.ts`): last answer wrong (most misses first) → right but fewer than 5 times (fewest first) → unseen (random) → retired (random). First session is fully random. Vocab/phrases: 50 items; conjugation: 10 verbs.
+Shared by all exercises (`src/session/buildSession.ts`): last answer wrong (most misses first) → right but fewer than 5 times (fewest first) → unseen (random) → retired (random). First session is fully random. Vocab/phrases: 50 items; conjugation: 10 verbs. An item is "retired" (and counted as mastered on the home tiles) after 5 correct answers; modal-particle skills use 3, because each correct answer comes on a different sentence (`src/session/mastery.ts`).

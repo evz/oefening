@@ -6,19 +6,30 @@ export function matchesExact(input: string, expected: string[]): boolean {
   return a !== '' && expected.some((e) => normalize(e) === a)
 }
 
-/** English answers: also accept without a leading "to ", "the " or "a ". */
-export function matchesEnglish(input: string, expected: string[]): boolean {
-  const strip = (s: string) => normalize(s).replace(/^(to|the|a|an) /, '')
-  const a = strip(input)
-  return a !== '' && expected.some((e) => strip(e) === a)
+/**
+ * An expected answer with optional parts written in brackets, such as "to take (time)": the full text, the text without the
+ * bracketed part, and the text with only the bracket characters removed all count.
+ */
+export function answerVariants(e: string): string[] {
+  const without = e.replace(/\s*\([^)]*\)/g, '').replace(/\s+/g, ' ').trim()
+  const bare = e.replace(/[()]/g, '').replace(/\s+/g, ' ').trim()
+  return [...new Set([e, without, bare].filter((x) => x !== ''))]
 }
 
-/** Phrases: like matchesExact, but punctuation is ignored. */
-export function matchesPhrase(input: string, expected: string[]): boolean {
-  const strip = (s: string) =>
-    normalize(s.replace(/[’‘]/g, "'").replace(/[.,!?;:"“”¡¿]/g, '')).replace(/\s+/g, ' ')
+const stripPunctuation = (s: string) => s.replace(/[’‘]/g, "'").replace(/[.,!?;:"“”¡¿]/g, '')
+
+/** English answers: also accept without a leading "to ", "the " or "a ", without final punctuation, and without bracketed parts. */
+export function matchesEnglish(input: string, expected: string[]): boolean {
+  const strip = (s: string) => normalize(stripPunctuation(s)).replace(/^(to|the|a|an) /, '')
   const a = strip(input)
-  return a !== '' && expected.some((e) => strip(e) === a)
+  return a !== '' && expected.flatMap(answerVariants).some((e) => strip(e) === a)
+}
+
+/** Phrases: like matchesExact, but punctuation is ignored and bracketed (optional) parts may be left out. */
+export function matchesPhrase(input: string, expected: string[]): boolean {
+  const strip = (s: string) => normalize(stripPunctuation(s)).replace(/\s+/g, ' ')
+  const a = strip(input)
+  return a !== '' && expected.flatMap(answerVariants).some((e) => strip(e) === a)
 }
 
 /** "zich concentreren (op)" -> ["zich concentreren (op)", "zich concentreren"] */

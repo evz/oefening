@@ -24,6 +24,7 @@ export function buildSession(
   stats: Record<string, Stat>,
   size: number,
   rand: () => number = Math.random,
+  retireAfter: number = RETIRE_AFTER,
 ): string[] {
   const wrong: string[] = []
   const learning: string[] = []
@@ -34,7 +35,7 @@ export function buildSession(
     const s = stats[id]
     if (!s || s.lastResult === null) unseen.push(id)
     else if (s.lastResult === 'wrong') wrong.push(id)
-    else if (s.correct < RETIRE_AFTER) learning.push(id)
+    else if (s.correct < retireAfter) learning.push(id)
     else retired.push(id)
   }
 

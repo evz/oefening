@@ -400,7 +400,8 @@ def main():
         rows.append({"nl": w["nl"], "article": "", "tier": "1", "is_phrase": "0", "reflexive": "0", "book_en": w["en"][0], "flags": ""})
         ov_entries.setdefault(w["nl"], {}).update({"en": w["en"], "pos": "verb", **({"aux": w["aux"]} if w.get("aux") else {})})
 
-    singles = [r for r in rows if r["is_phrase"] == "0"]
+    # "wassen, (zich)" only repeats the "zich wassen" row
+    singles = [r for r in rows if r["is_phrase"] == "0" and r["flags"] != "dup-reflexive"]
     phrases = [r for r in rows if r["is_phrase"] == "1"]
 
     def lookup_key(r):
@@ -486,6 +487,7 @@ def main():
         if not ex:
             review["no-example"].append(nl)
 
+        nl = re.sub(r",\s*\(het -\)$", "", nl)  # superlatives are printed "best, (het -)" in the glossary
         base = slug(nl) or "x"
         iid = base
         n = 2

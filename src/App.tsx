@@ -12,6 +12,7 @@ import { useLanguage, useT } from './i18n'
 import { About } from './pages/About'
 import { Home } from './pages/Home'
 import { Settings } from './pages/Settings'
+import { masteryBar } from './session/mastery'
 import { getStats } from './storage/progress'
 import { getOnlyFrequent, setLanguage, setOnlyFrequent } from './storage/settings'
 
@@ -55,6 +56,11 @@ function ParticlesPage() {
   if (!data) return <Loading error={error} />
   return (
     <>
+      <details className="explain">
+        <summary>{t('Hoe wordt dit geteld?')}</summary>
+        <p>{t('Je oefent onderdelen, geen losse zinnen. Een onderdeel is één vaardigheid, bijvoorbeeld de functie van “toch” herkennen of kiezen welk woord in een zin past. Bij hetzelfde onderdeel krijg je steeds een andere zin.')}</p>
+        <p>{t('Een onderdeel telt als beheerst na {bar} goede antwoorden. Antwoord je fout, dan komt het onderdeel eerder terug.', { bar: masteryBar('particles') })}</p>
+      </details>
       <div className="tabs" role="tablist">
         <button role="tab" aria-selected={tab === 'learn'} className={tab === 'learn' ? 'active' : ''} onClick={() => setTab('learn')}>
           {t('Leren')}

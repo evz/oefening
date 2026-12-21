@@ -1,5 +1,6 @@
 import type { ParticleData, ParticleExample, ParticleFunction, ParticleSet, SetQuestion } from '../../data/types'
 import { buildSession, shuffle } from '../../session/buildSession'
+import { masteryBar } from '../../session/mastery'
 import { getStats } from '../../storage/progress'
 import { getSeen, markSeen } from '../../storage/seen'
 
@@ -160,7 +161,7 @@ export function makeCard(data: ParticleData, concept: string, rand: () => number
 }
 
 export function makeSession(data: ParticleData, size: number, rand: () => number = Math.random): Card[] {
-  const concepts = buildSession(conceptIds(data), getStats('particles'), size, rand)
+  const concepts = buildSession(conceptIds(data), getStats('particles'), size, rand, masteryBar('particles'))
   const seen = getSeen()
   return concepts.map((c) => {
     const card = makeCard(data, c, rand, seen)

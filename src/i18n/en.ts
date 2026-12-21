@@ -50,7 +50,18 @@ export const EN: Record<string, string> = {
   'Wat voegen even, toch, wel en nou toe aan een zin?': 'What do even, toch, wel and nou add to a sentence?',
   'Handige alledaagse uitdrukkingen.': 'Useful everyday phrases.',
   'Beantwoord werkwoorden goed bij Woordenschat om dit te ontgrendelen': 'Answer verbs correctly in Vocabulary to unlock this',
-  '{seen}/{total} geoefend · {mastered} beheerst · {review} te herhalen': '{seen}/{total} practised · {mastered} mastered · {review} to review',
+  '{seen}/{total} {unit} geoefend · {mastered} beheerst · {review} te herhalen': '{seen}/{total} {unit} practised · {mastered} mastered · {review} to review',
+  woorden: 'words',
+  werkwoorden: 'verbs',
+  zinnen: 'sentences',
+  onderdelen: 'skills',
+  uitdrukkingen: 'phrases',
+  '{total} van {all} werkwoorden ontgrendeld': '{total} of {all} verbs unlocked',
+  'Hoe wordt dit geteld?': 'How is this counted?',
+  'Je oefent onderdelen, geen losse zinnen. Een onderdeel is één vaardigheid, bijvoorbeeld de functie van “toch” herkennen of kiezen welk woord in een zin past. Bij hetzelfde onderdeel krijg je steeds een andere zin.':
+    'You practise skills, not individual sentences. A skill is one ability, for example recognising what “toch” does, or choosing which word fits a sentence. For the same skill you get a different sentence each time.',
+  'Een onderdeel telt als beheerst na {bar} goede antwoorden. Antwoord je fout, dan komt het onderdeel eerder terug.':
+    'A skill counts as mastered after {bar} correct answers. If you answer wrongly, the skill comes back sooner.',
   // conjugation
   'Tegenwoordige tijd (o.t.t.)': 'Present tense (o.t.t.)',
   'Verleden tijd (o.v.t.)': 'Simple past (o.v.t.)',

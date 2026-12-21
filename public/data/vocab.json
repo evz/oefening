@@ -2277,8 +2277,8 @@
   }
  },
  {
-  "id": "best-het",
-  "nl": "best, (het -)",
+  "id": "best",
+  "nl": "best",
   "pos": "adj",
   "en": [
    "best"
@@ -10396,8 +10396,8 @@
   "nl": "kosten",
   "pos": "verb",
   "en": [
-   "costs",
-   "expenses"
+   "to cost",
+   "to take"
   ],
   "common": true,
   "example": {
@@ -11146,8 +11146,8 @@
   }
  },
  {
-  "id": "liefst-het",
-  "nl": "liefst, (het -)",
+  "id": "liefst",
+  "nl": "liefst",
   "pos": "adv",
   "en": [
    "preferably",
@@ -12070,8 +12070,8 @@
   }
  },
  {
-  "id": "meest-het",
-  "nl": "meest, (het -)",
+  "id": "meest",
+  "nl": "meest",
   "pos": "det",
   "en": [
    "most"
@@ -12354,8 +12354,8 @@
   }
  },
  {
-  "id": "minst-het",
-  "nl": "minst, (het -)",
+  "id": "minst",
+  "nl": "minst",
   "pos": "other",
   "en": [
    "least"
@@ -21933,47 +21933,6 @@
    "nl": "Ik zal mijn reis naar Schotland uitstellen tot het warmer is.",
    "en": "I will postpone my trip to Scotland until it is warmer.",
    "src": "tatoeba:721889"
-  }
- },
- {
-  "id": "wassen-zich",
-  "nl": "wassen, (zich)",
-  "pos": "verb",
-  "en": [
-   "to wash",
-   "to clean"
-  ],
-  "common": true,
-  "example": {
-   "nl": "De stad was verlaten door z'n inwoners.",
-   "en": "The town was deserted by its inhabitants.",
-   "src": "tatoeba:1056712"
-  },
-  "conj": {
-   "present": {
-    "ik": "was",
-    "jij": "wast",
-    "u": "wast",
-    "hij/zij/het": "wast",
-    "wij": "wassen",
-    "jullie": "wassen",
-    "zij": "wassen"
-   },
-   "past": {
-    "ik": "waste",
-    "jij": "waste",
-    "u": "waste",
-    "hij/zij/het": "waste",
-    "wij": "wasten",
-    "jullie": "wasten",
-    "zij": "wasten"
-   },
-   "perfect": {
-    "aux": [
-     "hebben"
-    ],
-    "participle": "gewassen"
-   }
   }
  },
  {

@@ -38,6 +38,12 @@ describe('buildSession', () => {
     expect(out).not.toContain('w0')
   })
 
+  it('retires items at a custom threshold', () => {
+    const stats = { w0: stat(3, 0, 'correct') }
+    expect(buildSession(ids(3), stats, 2, () => 0.5, 3)).not.toContain('w0') // retired at 3
+    expect(buildSession(ids(3), stats, 3, () => 0.5)).toContain('w0') // still learning at the default of 5
+  })
+
   it('truncates to the session size', () => {
     const stats = Object.fromEntries(ids(10).map((id) => [id, stat(0, 1, 'wrong')]))
     expect(buildSession(ids(10), stats, 4)).toHaveLength(4)

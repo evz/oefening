@@ -156,7 +156,8 @@ entries:
   website: {en: [website, web site]}
   zijn: {en: [to be, his]}
   zich omkleden: {en: [to change, to change clothes]}
-  kosten: {en: [costs, expenses]}
+  kosten|de: {en: [costs, expenses]}
+  kosten: {en: [to cost, to take]}
   beginnen: {en: [to begin, to start], aux: [hebben, zijn]}
   hoor: {en: [you know, indeed]}
   meubels: {en: [furniture]}

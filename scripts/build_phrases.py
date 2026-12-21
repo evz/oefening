@@ -37,11 +37,16 @@ SKIP_CATEGORIES = {
 }
 
 
+COLON = "\ue000"  # stands in for <nowiki>:</nowiki> while the line is split at its real separator
+
+
 def clean(s):
     s = re.sub(r"\[\[(?:[^|\]]*\|)?([^\]]*)\]\]", r"\1", s)  # wiki links
-    s = re.sub(r"\(''[^)]*''\)", "", s)  # (''pronunciation'')
+    s = re.sub(r"\(''.*?''\)|\(''[^()]*\)''", "", s)  # (''pronunciation''), also with nested or misplaced markup
+    s = re.sub(r"</?abbr[^>]*>", "", s)  # keep the text, drop the hover explanation
+    s = s.replace(COLON, ":")
     s = s.replace("'''", "").replace("''", "")
-    return re.sub(r"\s+", " ", s).strip()
+    return re.sub(r"\s+", " ", s).strip().rstrip(":").strip()
 
 
 def split_alternatives(dutch):
@@ -59,6 +64,7 @@ def parse_wikivoyage():
     text = json.loads(WV.read_text())["parse"]["wikitext"]
     items, category, last_en, last_note = [], "General", None, None
     for raw in text.splitlines():
+        raw = raw.replace("<nowiki>:</nowiki>", COLON)
         h = re.match(r"^=+\s*(.+?)\s*=+\s*$", raw)
         if h:
             category = clean(h.group(1))
@@ -75,9 +81,12 @@ def parse_wikivoyage():
         else:
             continue
         nl_raw = clean(nl_raw)
+        if nl_raw.startswith("{Flanders}"):
+            continue  # the Dutch variant of the same phrase is kept
+        nl_raw = nl_raw.replace("{Netherlands}", "").strip()
         note_en = None
         m = re.search(r"\(([^)]*)\)\s*$", en_raw)
-        if m:
+        if m and not re.search(r"\d", m.group(1)):  # "(2:15)" belongs to the phrase, not a note
             note_en = m.group(1)
             en_raw = en_raw[: m.start()].strip()
         if "_" in nl_raw or "_" in en_raw or not nl_raw or not en_raw:

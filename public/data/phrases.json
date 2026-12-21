@@ -326,8 +326,8 @@
   "category": "Problems"
  },
  {
-  "id": "p-er-is-brand-uhr-is-brahnt",
-  "nl": "(Er is) brand! ((uhr is) BRAHNT!)",
+  "id": "p-er-is-brand",
+  "nl": "(Er is) brand!",
   "en": [
    "(There's a) fire!"
   ],
@@ -396,26 +396,26 @@
   "note": "up to eleven"
  },
  {
-  "id": "p-nowiki-15-kwart-over-twee",
-  "nl": "</nowiki>15) : kwart over twee",
+  "id": "p-kwart-over-twee",
+  "nl": "kwart over twee",
   "en": [
-   "a quarter past two (2<nowiki>"
+   "a quarter past two (2:15)"
   ],
   "category": "Clock time"
  },
  {
-  "id": "p-nowiki-45-kwart-voor-vier",
-  "nl": "</nowiki>45) : kwart voor vier",
+  "id": "p-kwart-voor-vier",
+  "nl": "kwart voor vier",
   "en": [
-   "a quarter to four (3<nowiki>"
+   "a quarter to four (3:45)"
   ],
   "category": "Clock time"
  },
  {
-  "id": "p-nowiki-30-abbr-title-translates-back-as-",
-  "nl": "</nowiki>30) : <abbr title=\"Translates back as 'Half to ten'\">half tien</abbr>",
+  "id": "p-half-tien",
+  "nl": "half tien",
   "en": [
-   "half past nine (9<nowiki>"
+   "half past nine (9:30)"
   ],
   "category": "Clock time"
  },
@@ -428,16 +428,8 @@
   "category": "Bus and Train"
  },
  {
-  "id": "p-flanders-heen-en-terug-graag",
-  "nl": "{Flanders} Heen-en-terug, graag",
-  "en": [
-   "A round trip, please."
-  ],
-  "category": "Bus and Train"
- },
- {
-  "id": "p-netherlands-een-retourtje-graag",
-  "nl": "{Netherlands} Een retourtje, graag",
+  "id": "p-een-retourtje-graag",
+  "nl": "Een retourtje, graag",
   "en": [
    "A round trip, please."
   ],
@@ -488,22 +480,6 @@
   "nl": "Sla rechts af.",
   "en": [
    "Turn right."
-  ],
-  "category": "Directions"
- },
- {
-  "id": "p-netherlands-rotonde",
-  "nl": "{Netherlands} rotonde",
-  "en": [
-   "roundabout"
-  ],
-  "category": "Directions"
- },
- {
-  "id": "p-flanders-rondpunt",
-  "nl": "{Flanders} rondpunt",
-  "en": [
-   "roundabout"
   ],
   "category": "Directions"
  },
@@ -668,16 +644,8 @@
   "category": "Money"
  },
  {
-  "id": "p-flanders-kan-ik-met-een-kredietkaart-bet",
-  "nl": "{Flanders} Kan ik met een kredietkaart betalen?",
-  "en": [
-   "Do you accept credit cards?"
-  ],
-  "category": "Money"
- },
- {
-  "id": "p-netherlands-kan-ik-met-een-credit-card-b",
-  "nl": "{Netherlands} Kan ik met een credit card betalen?",
+  "id": "p-kan-ik-met-een-credit-card-betalen",
+  "nl": "Kan ik met een credit card betalen?",
   "en": [
    "Do you accept credit cards?"
   ],
@@ -732,24 +700,16 @@
   "category": "Money"
  },
  {
-  "id": "p-netherlands-waar-kan-ik-geld-abbr-title-",
-  "nl": "{Netherlands} Waar kan ik geld <abbr title=\"Verb made after PIN-code of bank card\">pinnen</abbr> / opnemen?",
+  "id": "p-waar-kan-ik-geld-pinnen-opnemen",
+  "nl": "Waar kan ik geld pinnen / opnemen?",
   "en": [
    "Where is an automatic teller machine (ATM)?"
   ],
   "category": "Money"
  },
  {
-  "id": "p-netherlands-waar-is-hier-ergens-een-abbr",
-  "nl": "{Netherlands} Waar is hier ergens een <abbr title=\"Band name for Dutch ATM machines\">Geldmaat</abbr>?",
-  "en": [
-   "Where is an automatic teller machine (ATM)?"
-  ],
-  "category": "Money"
- },
- {
-  "id": "p-flanders-is-hier-ergens-een-abbr-title-b",
-  "nl": "{Flanders} Is hier ergens een <abbr title=\"Band name for Belgian ATM machines\">BancContact MisterCash</abbr>?",
+  "id": "p-waar-is-hier-ergens-een-geldmaat",
+  "nl": "Waar is hier ergens een Geldmaat?",
   "en": [
    "Where is an automatic teller machine (ATM)?"
   ],
@@ -836,34 +796,18 @@
   "category": "Eating"
  },
  {
-  "id": "p-verse-groenten-vehr-suh-groon-tun",
-  "nl": "(verse) groenten ((VEHR-suh) GROON-tun)",
+  "id": "p-verse-groenten",
+  "nl": "(verse) groenten",
   "en": [
    "(fresh) vegetables"
   ],
   "category": "Eating"
  },
  {
-  "id": "p-vers-fruit-vehrs-fruyt",
-  "nl": "(vers) fruit ((vehrs) fruyt)",
+  "id": "p-vers-fruit",
+  "nl": "(vers) fruit",
   "en": [
    "(fresh) fruit"
-  ],
-  "category": "Eating"
- },
- {
-  "id": "p-rijst-raiyst",
-  "nl": "rijst (raiyst)",
-  "en": [
-   "rice"
-  ],
-  "category": "Eating"
- },
- {
-  "id": "p-bonen-bow-nun",
-  "nl": "bonen (BOW-nun):",
-  "en": [
-   "beans"
   ],
   "category": "Eating"
  },
@@ -1076,8 +1020,8 @@
   "category": "Shopping"
  },
  {
-  "id": "p-doet-u-leveringen-naar-het-buitenland-do",
-  "nl": "Doet u leveringen (naar het buitenland)? (doot uu LAY-vuh-ring-un (nahr hut BUY-tun-lahnt))",
+  "id": "p-doet-u-leveringen-naar-het-buitenland",
+  "nl": "Doet u leveringen (naar het buitenland)?",
   "en": [
    "Do you ship (overseas)?"
   ],

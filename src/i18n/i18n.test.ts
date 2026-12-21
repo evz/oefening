@@ -21,7 +21,7 @@ function sourceKeys(): Map<string, string> {
   for (const f of files('src')) {
     const src = readFileSync(f, 'utf-8')
     for (const m of src.matchAll(/\bt\('((?:[^'\\]|\\.)*)'/g)) add(m[1], f)
-    for (const m of src.matchAll(/\b(?:title|blurb)="([^"]+)"/g)) add(m[1], f)
+    for (const m of src.matchAll(/\b(?:title|blurb|unit)="([^"]+)"/g)) add(m[1], f)
     for (const m of src.matchAll(/\blabel: '((?:[^'\\]|\\.)*)'/g)) if (f.endsWith('Settings.tsx')) add(m[1], f)
     for (const m of src.matchAll(/\btitle: '((?:[^'\\]|\\.)*)'/g)) if (f.endsWith('decks.ts')) add(m[1], f)
     // constant tables: either on one line, or a block closed by a line starting with }

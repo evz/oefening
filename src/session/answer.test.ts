@@ -42,6 +42,23 @@ describe('answer matching', () => {
     expect(perfectAnswers(['hebben', 'zijn'], 'gezwommen', 3)).toEqual(['heeft gezwommen', 'is gezwommen'])
   })
 
+  it('ignores final punctuation and bracketed parts in English answers', () => {
+    expect(matchesEnglish('congratulations', ['congratulations!'])).toBe(true)
+    expect(matchesEnglish('right', ['right?'])).toBe(true)
+    expect(matchesEnglish('to take', ['to take (time)'])).toBe(true)
+    expect(matchesEnglish('take time', ['to take (time)'])).toBe(true)
+    expect(matchesEnglish('to take (time)', ['to take (time)'])).toBe(true)
+    expect(matchesEnglish('to think', ['to think (about)'])).toBe(true)
+  })
+
+  it('accepts phrases with the optional bracketed part left out or the brackets dropped', () => {
+    expect(matchesPhrase('er is brand', ['(Er is) brand!'])).toBe(true)
+    expect(matchesPhrase('brand', ['(Er is) brand!'])).toBe(true)
+    expect(matchesPhrase('dank je', ['dank je (wel)'])).toBe(true)
+    expect(matchesPhrase('dank je wel', ['dank je (wel)'])).toBe(true)
+    expect(matchesPhrase('dank', ['dank je (wel)'])).toBe(false)
+  })
+
   it('rejects empty input', () => {
     expect(matchesExact('   ', ['x'])).toBe(false)
   })
