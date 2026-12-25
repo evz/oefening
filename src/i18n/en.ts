@@ -168,6 +168,8 @@ export const EN: Record<string, string> = {
     'Translations, noun genders and verb conjugations: {kaikki} extracts of {wiktionary}, under {license}, with some manual corrections.',
   'Engelse Wiktionary': 'English Wiktionary',
   'Voorbeeldzinnen: bijdragers van {tatoeba}, onder {license}; enkele uit Wiktionary.': 'Example sentences: contributors to {tatoeba}, under {license}; a few from Wiktionary.',
+  'Gesprekszinnen: losse regels uit de ondertitels (TT888) van Flikken Maastricht en Flikken Rotterdam, © AVROTROS / NPO. Ze worden hier als korte citaten getoond, steeds met de aflevering erbij.':
+    'Conversational sentences: single lines from the subtitles (TT888) of Flikken Maastricht and Flikken Rotterdam, © AVROTROS / NPO. They are shown here as short quotations, always with the episode they come from.',
   'Modale partikels: voorbeeldzinnen van {tatoeba} en van de door gebruikers ingezonden zinnen van {commonvoice} (CC0), met functies en toelichting in het Engels die handmatig zijn nagekeken; een paar zinnen zijn zelf geschreven.':
     'Modal particles: example sentences from {tatoeba} and from the user-submitted sentences of {commonvoice} (CC0), with functions and explanations in English that were checked by hand; a few sentences were written for this site.',
   'Uitdrukkingen: de {wikivoyage}, onder {license}, plus veelgebruikte uitdrukkingen uit de cursuswoordenlijst.':

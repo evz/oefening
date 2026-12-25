@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Collect candidate sentences for the modal-particle exercise into data/private/particle_pool.jsonl.
 
-Sources: Tatoeba Dutch sentences (with or without an English translation) and the Common Voice user-submitted
-sentences (CC0, no translation). Flemish-tagged and proverb/idiom/quote-tagged Tatoeba sentences are dropped.
+Sources: Tatoeba Dutch sentences (with or without an English translation), the Common Voice user-submitted
+sentences (CC0, no translation) and, if data/private/npo_corpus.jsonl exists (scripts/npo/), Flikken subtitle
+lines tagged particle:* without q: flags (src "npo:<MID>:<cue>", dialect "nl-tv", plus the previous line as `context`). Flemish-tagged and proverb/idiom/quote-tagged Tatoeba sentences are dropped.
 
 One record per (sentence, particle). Clear non-particle uses of "maar" (conjunction after a comma / at the start) and of
 "hoor" (the verb) are skipped to save labeling time; everything else is left for the labeler to judge.
@@ -20,6 +21,7 @@ PARTICLES = ["even", "eens", "maar", "toch", "wel", "nou", "hoor", "gewoon", "ei
 TOKEN = re.compile(r"[\wèéëï']+")
 SUBJECT = {"ik", "je", "jij", "u", "we", "wij", "jullie", "ze", "zij", "hij", "men", "het"}
 OUT = bv.PRIV / "particle_pool.jsonl"
+NPO_CORPUS = bv.PRIV / "npo_corpus.jsonl"
 
 
 def candidate(particle, text, toks):
@@ -44,7 +46,7 @@ def main():
     nld, links, eng, _ = bv.load_tatoeba()  # fills bv.TAGS
     records, seen = [], set()
 
-    def add(src, sid, text, translation, dialect):
+    def add(src, sid, text, translation, dialect, context=None):
         toks = [(m.group().lower(), m.start(), m.end()) for m in TOKEN.finditer(text)]
         if not 4 <= len(toks) <= 14 or text[-1] not in ".?!":
             return
@@ -57,7 +59,8 @@ def main():
                 seen.add(key)
                 records.append({"id": f"{src}:{sid}:{particle}", "particle": particle, "text": text,
                                 "translation": translation, "src": f"{src}:{sid}", "dialect": dialect,
-                                "tagged_modal": "modal particle" in bv.TAGS.get(sid, ()) if src == "tatoeba" else False})
+                                "tagged_modal": "modal particle" in bv.TAGS.get(sid, ()) if src == "tatoeba" else False,
+                                **({"context": context} if context else {})})
 
     for sid, text in nld.items():
         tags = bv.TAGS.get(sid, set())
@@ -71,6 +74,13 @@ def main():
         for n, line in enumerate(cv.read_text(encoding="utf-8").splitlines(), 1):
             if line.strip():
                 add("cv", n, line.strip(), None, "untagged")
+
+    if NPO_CORPUS.exists():
+        npo = {r["id"]: r for r in map(json.loads, NPO_CORPUS.read_text(encoding="utf-8").splitlines())}
+        for r in npo.values():
+            if any(t.startswith("particle:") for t in r["tags"]) and not any(t.startswith("q:") for t in r["tags"]):
+                prev = npo.get(r["prev"])
+                add("npo", r["id"][len("npo:"):], r["text"], None, "nl-tv", prev["text"] if prev else None)
 
     OUT.write_text("\n".join(json.dumps(r, ensure_ascii=False) for r in records) + "\n", encoding="utf-8")
     by = defaultdict(lambda: [0, 0, 0])

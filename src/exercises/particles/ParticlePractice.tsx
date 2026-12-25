@@ -4,6 +4,8 @@ import type { ParticleData } from '../../data/types'
 import { useT } from '../../i18n'
 import { recordResult } from '../../storage/progress'
 import { type Card, makeSession } from './cards'
+import { isNpo } from '../../data/credit'
+import { Credit } from '../Credit'
 import { Highlighted } from './Highlighted'
 
 const SESSION_SIZE = 12
@@ -64,6 +66,12 @@ function Explanation({ card }: { card: Card }) {
             <>
               <br />
               <span className="muted">→ {card.example.note}</span>
+            </>
+          )}
+          {isNpo(card.example.src) && (
+            <>
+              <br />
+              <Credit src={card.example.src} />
             </>
           )}
         </p>

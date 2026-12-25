@@ -1,5 +1,7 @@
 import type { ParticleData, ParticleFunction } from '../../data/types'
+import { isNpo } from '../../data/credit'
 import { useT } from '../../i18n'
+import { Credit } from '../Credit'
 import { Highlighted } from './Highlighted'
 
 const KIND: Record<ParticleFunction['kind'], string> = { particle: 'partikel', adverb: 'bijwoord', not_particle: 'geen partikel' }
@@ -39,6 +41,11 @@ export function ParticleLearn({ data }: { data: ParticleData }) {
                     <Highlighted sentence={e.sentence} particle={e.particle} />
                     {e.translation && <div className="muted">{e.translation}</div>}
                     {e.note && <div className="muted">→ {e.note}</div>}
+                    {isNpo(e.src) && (
+                      <div>
+                        <Credit src={e.src} />
+                      </div>
+                    )}
                   </blockquote>
                 ))}
               </section>

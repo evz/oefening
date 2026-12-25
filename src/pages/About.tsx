@@ -36,6 +36,9 @@ export function About() {
           })}
         </li>
         <li>
+          {t('Gesprekszinnen: losse regels uit de ondertitels (TT888) van Flikken Maastricht en Flikken Rotterdam, © AVROTROS / NPO. Ze worden hier als korte citaten getoond, steeds met de aflevering erbij.')}
+        </li>
+        <li>
           {rich(t('Uitdrukkingen: de {wikivoyage}, onder {license}, plus veelgebruikte uitdrukkingen uit de cursuswoordenlijst.'), {
             wikivoyage: a('https://en.wikivoyage.org/wiki/Dutch_phrasebook', 'Wikivoyage Dutch phrasebook'),
             license: cc.by3,

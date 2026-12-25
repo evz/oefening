@@ -1,0 +1,8 @@
+# NPO series mined for conversational Dutch (see scripts/npo/). Add a series by its npo.nl/start/serie/<slug>.
+# Subtitles come from the NPO POMS subtitles route (TT888 captions); only episodes that have them are used.
+- slug: flikken-maastricht
+  show: Flikken Maastricht
+  broadcaster: AVROTROS / NPO
+- slug: flikken-rotterdam
+  show: Flikken Rotterdam
+  broadcaster: AVROTROS / NPO

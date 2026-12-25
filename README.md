@@ -29,6 +29,20 @@ python3 -m venv .venv && .venv/bin/pip install pdfplumber pyyaml
 .venv/bin/python scripts/particles/build_particles.py          # -> public/data/particles.json (modal particles; see content/particles/)
 ```
 
+## Conversational corpus (NPO subtitles)
+
+`scripts/npo/` builds a tagged sentence corpus from the TT888 subtitles of the series in `content/npo/series.yaml` (Flikken Maastricht and Flikken Rotterdam; ~195 episodes have subtitles, ~140k sentences):
+
+```
+python3 scripts/npo/fetch_subtitles.py   # NPO Start episode lists + POMS subtitles route -> data/raw/npo/ (cached; rerun is free)
+python3 scripts/npo/build_corpus.py      # clean + split into sentences -> data/private/npo_corpus.jsonl
+python3 scripts/npo/tag_corpus.py        # add tags (below), in place
+```
+
+Each row has `id` (`npo:<MID>:<cue>`), `text`, episode info, `speaker` (only when the subtitle labels one, mostly off-screen voices), `prev`/`next` ids for context and `tags`. Builders filter on tags instead of re-parsing: `particle:<p>`, `sep:<verb id>`, `vocab:<id>`, `form:question|imperative|exclamation|statement`, `len:short|medium|long`, `chunk` (short and recurring in 3+ episodes: a phrase-card candidate), and the quality flags `q:fragment|ellipsis|name_heavy|long` (skip these). `build_pool.py` already feeds the clean `particle:*` rows into the modal-particle labeling pipeline (`dialect: "nl-tv"`).
+
+The subtitles are © AVROTROS / NPO, not open data. They stay in git-ignored folders; only single sentences that an exercise ships are published, each with `src: "npo:<MID>:<cue>"`. A builder that ships such sentences must call `write_sources(srcs)` from `scripts/npo/common.py`, which writes `public/data/sources.json` (show, season, episode, title) so the app can show the credit (`src/data/credit.ts`, `src/exercises/Credit.tsx`).
+
 `data/raw/` and `data/private/` are git-ignored. The book is used only to choose the words and their de/het; translations, examples and conjugations come from Wiktionary (CC BY-SA), Tatoeba (CC BY 2.0 FR) and the Wikivoyage phrasebook (CC BY-SA). Example sentences prefer Tatoeba's `Dutch - Netherlands`-tagged and reviewed (`OK`) sentences over Flemish ones; proverbs, idioms and quotes are never used as word examples. Hand fixes live in `scripts/overrides.yaml`; check `data/private/review.md` after a rebuild.
 
 ## Modal particles

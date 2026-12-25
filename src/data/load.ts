@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import type { Sources } from './credit'
 import type { ParticleData, PhraseItem, SeparableItem, VocabItem } from './types'
 
 const cache = new Map<string, Promise<unknown>>()
@@ -34,3 +35,4 @@ export const useVocab = () => useData<VocabItem[]>('vocab')
 export const usePhrases = () => useData<PhraseItem[]>('phrases')
 export const useSeparable = () => useData<SeparableItem[]>('separable')
 export const useParticles = () => useData<ParticleData>('particles')
+export const useSources = () => useData<Sources>('sources')
